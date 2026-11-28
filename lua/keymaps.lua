@@ -171,6 +171,7 @@ M.telescope = {
   key("<leader>fr", "<cmd>Telescope oldfiles<CR>", "Find recent files"),
   key("<leader>fs", "<cmd>Telescope live_grep<CR>", "Search project text"),
   key("<leader>fc", "<cmd>Telescope grep_string<CR>", "Find word under cursor"),
+  key("<leader>fb", "<cmd>Telescope buffers<CR>", "Find open buffers"),
   key("<leader>ft", "<cmd>TodoTelescope<CR>", "Find TODO comments"),
 }
 ---  --------------------- Docpair: source/document pair ----------------------
