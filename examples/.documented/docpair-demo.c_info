@@ -1,0 +1,7 @@
+# examples/docpair-demo.c
+
+C-Beispiel mit äußeren und inneren Kommentaren für die Zuordnung von Docpair-Ansichten.
+
+Diese Datei gehört zur mitgelieferten Konfiguration, ihren Beispielen oder ihrer Wartung. Sie ist kein zusätzlicher Plugin-Einstieg. Bei Änderungen die zugehörigen Quelloptionen und die aktuelle Prüfung gemeinsam betrachten; ein früherer Ergebnistext ist kein Ersatz für einen neuen Testlauf.
+
+[Datei öffnen](../docpair-demo.c)

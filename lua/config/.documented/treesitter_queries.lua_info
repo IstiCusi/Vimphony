@@ -1,0 +1,11 @@
+# lua/config/treesitter_queries.lua
+
+Query-Kompatibilität für den bisherigen Treesitter-Branch
+
+Neovim 0.12 übergibt bei mehreren Query-Prädikaten beziehungsweise Direktiven Listen von Knoten statt eines einzelnen Knotens. Der beibehaltene Treesitter-master-Branch wird weiterhin von Neorg und der inkrementellen Auswahl gebraucht. Dieses Modul registriert deshalb gezielte Adapter für die sechs betroffenen Handler; auf älteren Editoren bleibt der vorhandene Weg erhalten.
+
+Die Adapter betreffen die Auswertung von Query-Captures, etwa Knotentyp, Textumwandlung, Kindposition und Sprachinjektion. Sie beeinflussen unter anderem C-Codeblöcke in Markdown und JavaScript innerhalb von HTML. Eine erfolgreich geladene Highlight-Datei allein beweist ihre Funktion nicht: tests/treesitter.lua lässt echte Parser laufen und prüft die eingebetteten Sprachen sowie veränderte Capture-Metadaten.
+
+Hier wird keine globale Warnungsfunktion überschrieben. Beim Wechsel des Treesitter-Branches muss geprüft werden, ob die Adapter noch gebraucht werden und ob ihre Handler-Namen weiterhin dieselbe Bedeutung haben. [Versionsmodul](../compat.lua) und [Parser-Konfiguration](../../plugins/treesitter.lua) enthalten die übrigen Entscheidungen.
+
+[Quelldatei](../treesitter_queries.lua)

@@ -1,0 +1,37 @@
+# Locally installed plugins, parsers, servers and saved sessions
+/installations/
+/sessions/
+/backups/
+
+# Syncthing and editor state
+/.stversions/
+/.stfolder/
+*.sync-conflict-*
+*.old
+*.lua_old
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Runtime logs and fresh local test output
+*.log
+/test-results/
+/tests/results/local/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local credentials and workstation-only environment files
+.env
+.env.*
+!.env.example
+
+# Backup/delivery archives are not configuration source
+/NICHT-AKTIV-*.zip
+/Vimphony-*.tar.gz
+/Vimphony-*.zip
+/*.bundle
+
+# Uploaded historical reports and config-manifest.json are versioned.
+# New test reports should use /tmp or tests/results/local/.

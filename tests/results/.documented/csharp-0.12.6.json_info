@@ -1,0 +1,7 @@
+# tests/results/csharp-0.12.6.json
+
+Echte C#-Installation und Sprachserverprüfung unter Neovim 0.12.6
+
+Dieser Bericht entsteht durch csharp_install.py mit dem echten .NET-SDK 8.0.407 und Runtime 8.0.14. Er dokumentiert heruntergeladene Paketversionen, erhaltene Servereinträge, beide Serverstarts und C#-Anfragen über LSP. Die Erfolgsaussage bezieht sich auf die genannten checks. mason_log_notes hält auch nicht abbrechende Hinweise der Registry-Abfrage fest; sie werden nicht verschwiegen. Pop!_OS und Snap sind nicht Teil der Testumgebung.
+
+[Test](../../csharp_install.py) · [Einordnung](../../../doc/guides/CSHARP.md) · [Bericht](../csharp-0.12.6.json)

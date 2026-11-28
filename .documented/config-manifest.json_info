@@ -1,0 +1,13 @@
+# config-manifest.json
+
+Prüfsummenverzeichnis der Repository-Dateien; enthält Pfad, Größe und SHA-256 ohne eigene Prüfsumme.
+
+Die Liste wird für den vorbereiteten Repository-Stand erstellt. Git-Metadaten,
+installations, Sitzungen und das große inaktive Sicherungsarchiv sind nicht
+enthalten. Der ursprüngliche Upload wird mit seiner eigenen SHA-256 benannt.
+
+Die Prüfsummen belegen identische Dateiinhalte; Funktionsnachweise sind die
+getrennten Tests. Historische Protokolle werden nicht als neue Tests ausgegeben.
+
+- [Dateiliste](../config-manifest.json)
+- [Git-Anleitung](../doc/guides/GIT.md)

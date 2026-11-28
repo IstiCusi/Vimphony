@@ -1,0 +1,7 @@
+# tests/results/generator-fix-necessity.json
+
+Beabsichtigte Gegenprobe zur Treesitter-Anpassung. passed=true bedeutet hier, dass ohne den Fix der erwartete --no-bindings-Fehler auftrat. expected_failure enthält den fehlgeschlagenen Originalablauf einschließlich Fehlermeldung; das ist ausdrücklich kein erfolgreicher Parserbau.
+
+Diese Datei wird nicht beim Editorstart ausgeführt. Für Bedeutung, Aufruf und Testgrenzen siehe [Prüfbericht](../../../doc/guides/VALIDATION.md).
+
+[Datei](../generator-fix-necessity.json)

@@ -1,0 +1,9 @@
+# tests/baseline/extract-original.lua
+
+Prüfdatei: baseline/extract-original.lua
+
+Extrahiert die Tastengrundlage ausschließlich aus einem ausdrücklich angegebenen Originalstand. Die Datei ist zur Nachvollziehbarkeit erhalten; beim Test eines Cleanups wird der eingefrorene Bestand nicht neu erzeugt.
+
+Die Datei ist ein Entwicklungs- und Regressionswerkzeug. Sie wird nicht beim gewöhnlichen Neovim-Start ausgeführt. Aufruf und Voraussetzungen stehen in [tests/README.md](../../README.md). Ergebnisse sind nur für den tatsächlich ausgeführten Editor- und Pluginstand gültig.
+
+[Quelldatei](../extract-original.lua)

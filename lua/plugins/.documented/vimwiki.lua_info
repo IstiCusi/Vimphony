@@ -1,0 +1,11 @@
+# lua/plugins/vimwiki.lua
+
+Vorhandenes Wiki mit eigenen lokalen Tasten
+
+Vimwiki arbeitet weiterhin im Verzeichnis ~/Development/vimwikineo mit der Vimwiki-Syntax und der Endung .wiki. Dateityperkennung und globale Wiki-Optionen werden in init gesetzt, also bevor das Plugin seine Laufzeitdateien lädt.
+
+Der bisherige Präfix kommt aus keymaps.wiki_prefix. In Wiki-Puffern bedeuten Space wr/wd weiterhin Datei umbenennen/löschen; das ist eine bewusste lokale Überlagerung der globalen Sitzungs-Tasten. Space Wr/Wd sind zusätzliche Aliase. Leerzeichen in Links werden nicht zu Unterstrichen umgewandelt. Auskommentierte Tagebuchoptionen bleiben als ursprüngliche Hinweise erhalten, sind aber nicht aktiv.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../vimwiki.lua)

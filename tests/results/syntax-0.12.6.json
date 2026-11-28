@@ -1,0 +1,119 @@
+{
+  "passed": true,
+  "steps": [
+    {
+      "language": "c",
+      "parse_error": false,
+      "highlighting": true,
+      "captures": 19
+    },
+    {
+      "language": "zig",
+      "parse_error": false,
+      "highlighting": true,
+      "captures": 19
+    },
+    {
+      "language": "lua",
+      "parse_error": false,
+      "highlighting": true,
+      "captures": 10
+    },
+    {
+      "language": "markdown",
+      "parse_error": false,
+      "highlighting": true,
+      "captures": 6
+    },
+    {
+      "language": "norg",
+      "parse_error": false,
+      "highlighting": true,
+      "captures": 6
+    },
+    "Neorg task toggled with configured Space otd",
+    {
+      "selection_start": {
+        "finish": [
+          0,
+          2,
+          13,
+          0
+        ],
+        "mode": "v",
+        "start": [
+          0,
+          2,
+          10,
+          0
+        ]
+      },
+      "selection_expanded": {
+        "finish": [
+          0,
+          2,
+          21,
+          0
+        ],
+        "mode": "v",
+        "start": [
+          0,
+          2,
+          10,
+          0
+        ]
+      },
+      "selection_shrunk": {
+        "finish": [
+          0,
+          2,
+          13,
+          0
+        ],
+        "mode": "v",
+        "start": [
+          0,
+          2,
+          10,
+          0
+        ]
+      }
+    },
+    "Markdown/C and HTML/JavaScript injections plus query predicates passed"
+  ],
+  "messages": [
+    {
+      "level": 2,
+      "message": "[LSP] Diagnostics OFF"
+    }
+  ],
+  "overrides": [
+    "Memory clipboard instead of terminal OSC52",
+    "Disable downloads: mason-lspconfig",
+    "Disable downloads: mason-tool-installer",
+    "Disable downloads: nvim-treesitter.configs",
+    "Only real clangd; other LSP toolchains use a protocol fixture",
+    "Kitty image rendering requires a real supported terminal",
+    "Unavailable test-host executable: clang-tidy",
+    "Unavailable test-host executable: luacheck",
+    "Unavailable test-host executable: clang-tidy"
+  ],
+  "plugin_path": "/workspace/scratch/4e8e994a459c/final-cleanup/nvim/installations/plugins/nvim-treesitter",
+  "nvim": "0.12.6+v0.12.6",
+  "query_test": {
+    "returncode": 0,
+    "output": "PASS Markdown/HTML injections and node-list query directives/predicates\n"
+  },
+  "deprecation_traces": [
+    "stack traceback:\n\t[string \"<nvim>\"]:5: in function 'deprecate'\n\tvim/_core/shared:1308: in function 'validate'\n\t...llations/plugins/zig-tools.nvim/lua/zig-tools/config.lua:101: in function 'set'\n\t...m/installations/plugins/zig-tools.nvim/lua/zig-tools.lua:12: in function 'setup'\n\t...nfig-test-yk9kumox/config/nvim/lua/plugins/zig-tools.lua:7: in function 'config'\n\t...installations/plugins/lazy.nvim/lua/lazy/core/loader.lua:380: in function <...installations/plugins/lazy.nvim/lua/lazy/core/loader.lua:378>\n\t[C]: in function 'xpcall'\n\t...m/installations/plugins/lazy.nvim/lua/lazy/core/util.lua:135: in function 'try'\n\t...installations/plugins/lazy.nvim/lua/lazy/core/loader.lua:395: in function 'config'\n\t...installations/plugins/lazy.nvim/lua/lazy/core/loader.lua:362: in function '_load'\n\t...installations/plugins/lazy.nvim/lua/lazy/core/loader.lua:197: in function 'load'\n\t...ations/plugins/lazy.nvim/lua/lazy/core/handler/event.lua:85: in function <...ations/plugins/lazy.nvim/lua/lazy/core/handler/event.lua:72>\n\t[C]: in function 'nvim_cmd'\n\t...0.12.6/nvim-linux-x86_64/share/nvim/runtime/filetype.lua:28: in function <...0.12.6/nvim-linux-x86_64/share/nvim/runtime/filetype.lua:27>\n\t[C]: in function 'pcall'\n\tvim/_core/shared:1648: in function <vim/_core/shared:1628>\n\t[C]: in function '_with'\n\t...0.12.6/nvim-linux-x86_64/share/nvim/runtime/filetype.lua:27: in function <...0.12.6/nvim-linux-x86_64/share/nvim/runtime/filetype.lua:10>"
+  ],
+  "deprecations": [
+    {
+      "name": "vim.validate{<table>}",
+      "alternative": "vim.validate(<params>)",
+      "version": "1.0"
+    }
+  ],
+  "deprecation_free": false,
+  "scope": "Functional compatibility, with deprecation findings retained separately"
+}

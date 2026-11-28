@@ -1,0 +1,7 @@
+# doc/licenses/toggle-lsp-diagnostics.LICENSE
+
+Lizenz des übernommenen Diagnose-Moduls
+
+Diese Datei bewahrt die MIT-Lizenz des ursprünglichen toggle-lsp-diagnostics.nvim samt Copyright-Hinweis. Sie begleitet den daraus abgeleiteten persönlichen Code in config.diagnostics, auch nachdem das Fremdplugin nicht mehr von Lazy geladen wird. Sie enthält keine Editoroptionen und wird nicht ausgeführt. [Implementierung](../../../lua/config/diagnostics.lua).
+
+[Quelldatei](../toggle-lsp-diagnostics.LICENSE)

@@ -1,0 +1,11 @@
+# lua/plugins/gitsigns.lua
+
+Git-Änderungen im aktuellen Puffer
+
+Gitsigns wird vor dem Lesen oder Anlegen einer Datei geladen. on_attach führt keymaps.git für den konkreten Puffer aus.
+
+Damit gehören Hunk-Aktionen nur in Puffer, in denen Gitsigns tatsächlich arbeitet. Die Tasten werden nicht in dieser Datei dupliziert. Das Plugin zeigt und bearbeitet Änderungen am lokalen Repository; das Setup führt keinen Push auf GitHub aus.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../gitsigns.lua)

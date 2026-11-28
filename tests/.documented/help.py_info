@@ -1,0 +1,9 @@
+# tests/help.py
+
+Prüfdatei: help.py
+
+Prüft F1, native Hilfe, LSP-Hover, Python-/venv-Auswahl, veraltete asynchrone Antworten, Browserhilfe und wirksame Tastensuche. Druck, man-Öffnung und Copilot-Schnittstelle werden an klaren Grenzen simuliert; echte Druckjobs oder Remote-Copilot-Nutzung werden damit nicht behauptet.
+
+Die Datei ist ein Entwicklungs- und Regressionswerkzeug. Sie wird nicht beim gewöhnlichen Neovim-Start ausgeführt. Aufruf und Voraussetzungen stehen in [tests/README.md](../README.md). Ergebnisse sind nur für den tatsächlich ausgeführten Editor- und Pluginstand gültig.
+
+[Quelldatei](../help.py)

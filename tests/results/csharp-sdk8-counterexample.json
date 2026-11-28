@@ -1,0 +1,7 @@
+{
+  "sdk": "8.0.407",
+  "package": "csharp-ls@0.24.0",
+  "exit_code": 1,
+  "output": "Tool 'csharp-ls' failed to update due to the following:\nThe settings file in the tool's NuGet package is invalid: Settings file 'DotnetToolSettings.xml' was not found in the package.\nTool 'csharp-ls' failed to install. Contact the tool author for assistance.\n",
+  "reproduced": true
+}

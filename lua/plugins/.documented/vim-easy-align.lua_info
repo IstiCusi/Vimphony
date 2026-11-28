@@ -1,0 +1,11 @@
+# lua/plugins/vim-easy-align.lua
+
+Text an Trennzeichen ausrichten
+
+vim-easy-align stellt das Plug-Ziel für die zentrale Belegung ga in Normal- und Visualmodus bereit. Diese Spezifikation enthält keine abweichenden Plugin-Optionen.
+
+Die eigentliche Wahl von Bereich und Trennzeichen erfolgt beim Aufruf. Die Funktion bleibt neben dem allgemeinen Codeformatter erhalten, weil Spaltenausrichtung und sprachabhängige Formatierung unterschiedliche Aufgaben sind.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../vim-easy-align.lua)

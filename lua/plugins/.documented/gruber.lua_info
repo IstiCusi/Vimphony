@@ -1,0 +1,11 @@
+# lua/plugins/gruber.lua
+
+Aktives persönliches Farbschema
+
+gruber-darker ist nicht verzögert geladen und besitzt priority=1000. Sein config-Aufruf aktiviert das Farbschema ausdrücklich.
+
+Die weiteren Farbschema-Spezifikationen bleiben erhalten, auch wenn sie nicht alle gleichzeitig aktiviert werden. Auf der Linux-Textkonsole überschreibt init.lua die Auswahl bewusst mit dem eingebauten blue. Eine Bereinigung darf die Farbauswahl nicht allein anhand der Zahl vorhandener Themes ändern.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../gruber.lua)

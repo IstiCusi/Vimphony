@@ -1,0 +1,11 @@
+# lua/plugins/bufferline.lua
+
+Reiterleiste oberhalb der Fenster
+
+bufferline.nvim wird mit Dateisymbolen eingerichtet. mode=tabs bedeutet ausdrücklich, dass die Leiste Neovim-Reiter darstellt und nicht jeden geladenen Puffer als eigenen Reiter behandelt.
+
+Das passt zur vorhandenen Trennung: Tab wechselt das Fensterlayout, Space+Tab den Puffer. Die Leiste darf beim Cleanup nicht durch eine andere Pufferdarstellung ersetzt werden, nur weil der Pluginname Bufferline lautet.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../bufferline.lua)

@@ -1,0 +1,11 @@
+# lua/plugins/lualine.lua
+
+Statuszeile mit deinen Profil- und Zustandsanzeigen
+
+Lualine übernimmt Modusfarben, Dateiinformationen, SSH-Hinweis und Update-Anzeige. Die vorhandene persönliche Farbpalette wird beibehalten. nvim-web-devicons liefert Dateisymbole; eine passende Schrift muss sie im Terminal darstellen können.
+
+filetype_with_compiler() benutzt Clectives Status nur, wenn das Modul bereits geladen ist. Eine Java-Datei lädt deshalb nicht allein zur Statusdarstellung Clective. Das Copilot-Symbol richtet sich nach dem gepflegten Aktivierungszustand, die SSH-Anzeige nach SSH_CONNECTION. Die Lazy-Anzeige erscheint bei verfügbaren Updates. Änderungen an diesen Funktionen dürfen keine zusätzlichen Dienste aus der Statuszeile starten, weil diese sehr häufig neu gezeichnet wird.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../lualine.lua)

@@ -1,0 +1,11 @@
+# lua/plugins/markdown.lua
+
+Markdown im Puffer lesbar darstellen
+
+render-markdown wird für Markdown-Dateien geladen und benötigt Treesitter. Die Konfiguration deaktiviert Setext-Überschriften sowie reale und virtuelle Überschriftsränder.
+
+win_options ist hier leer; die Datei enthält damit keine zusätzlichen persönlichen Fensteroptionen. Docpair kann dieselbe Markdown-Dateityp-Darstellung nutzen, bleibt aber selbst für Quelle, Kommentare und Fensterpaar verantwortlich. Rendering und Verweisnavigation sind unterschiedliche Aufgaben.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../markdown.lua)

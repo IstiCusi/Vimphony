@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "purpose": "Gegenprobe: ohne Generator-Anpassung muss der bekannte CLI-Fehler reproduzierbar auftreten.",
+  "expected_failure": {
+    "nvim": "0.12.6+v0.12.6",
+    "cli": "tree-sitter 0.26.3",
+    "checks": [],
+    "notifications": [],
+    "deprecations": [],
+    "arguments": [
+      "generate",
+      "--no-bindings",
+      "--abi",
+      15
+    ],
+    "messages": "Downloading tree-sitter-latex...\nCreating temporary directory\nExtracting tree-sitter-latex...\nGenerating source files from grammar.js...\nerror: unexpected argument '--no-bindings' found\n\n  tip: to pass '--no-bindings' as a value, use '-- --no-bindings'\n\nUsage: tree-sitter generate [OPTIONS] [GRAMMAR_PATH]\n\nFor more information, try '--help'.\n\nError during \"tree-sitter generate\"\nFailed to execute the following command:\n{\n  cmd = \"/tmp/phonon-parser-install-bn3wz_x3/bin/tree-sitter\",\n  err = 'Error during \"tree-sitter generate\"',\n  info = \"Generating source files from grammar.js...\",\n  opts = {\n    args = { \"generate\", \"--no-bindings\", \"--abi\", 15 },\n    cwd = \"/tmp/phonon-parser-install-bn3wz_x3/data/nvim/tree-sitter-latex\"\n  }\n}",
+    "passed": false,
+    "error": "/tmp/phonon-parser-install-bn3wz_x3/install.lua:34: parser not installed: latex\nstack traceback:\n\t[C]: in function 'assert'\n\t/tmp/phonon-parser-install-bn3wz_x3/install.lua:34: in function </tmp/phonon-parser-install-bn3wz_x3/install.lua:19>\n\t[C]: in function 'xpcall'\n\t/tmp/phonon-parser-install-bn3wz_x3/install.lua:19: in main chunk"
+  }
+}

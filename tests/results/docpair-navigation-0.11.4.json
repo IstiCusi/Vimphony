@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "Central Space pp opens the pair",
+    "Central gx follows relative link and selects target documentation",
+    "Central Space pb/pf restore link history",
+    "Source leader keys and K/F1 definitions remain installed",
+    "Central Oil Space ep reuses pair and view",
+    "Central source gx also uses Docpair navigation",
+    "No notifications, warnings or errors during integration flow"
+  ],
+  "passed": 7,
+  "failed": 0
+}

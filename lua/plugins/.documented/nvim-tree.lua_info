@@ -1,0 +1,11 @@
+# lua/plugins/nvim-tree.lua
+
+Alternativer Dateibaum
+
+Nvim-tree bleibt neben Oil erhalten. Es wird durch NvimTreeToggle geladen; Space ee ruft diesen Befehl auf. Die Breite bleibt 35 Spalten, relative Nummern und Einrückungsmarkierungen bleiben aktiv.
+
+Der on_attach-Callback aus der Tastenzentrale ergänzt die bisherigen lokalen Aktionen und Fenstertasten. Ein Fenster-Picker wird beim Dateiöffnen nicht zusätzlich eingeblendet. .DS_Store wird herausgefiltert, Git-ignorierte Dateien dagegen nicht grundsätzlich ausgeblendet. Die Pfeilsymbole der Verzeichnisse sind deine bisherigen Zeichen. Der Dateibaum und Oil sind unterschiedliche Arbeitsabläufe und werden nicht gegeneinander ausgetauscht.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../nvim-tree.lua)

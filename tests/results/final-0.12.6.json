@@ -1,0 +1,419 @@
+{
+  "passed": true,
+  "checks": [
+    "Space nd toggles display; original icons and stored diagnostic data survive",
+    "All four Ex commands, eight Plug targets and the historical Lua module work",
+    "Files without a sidecar keep the previous Text view",
+    "Space pp opens external Notes; edits preserve source bytes; gx and back/forward follow paired notes",
+    "Real configuration keymaps.lua opens its existing German sidecar immediately"
+  ],
+  "messages": [
+    {
+      "message": "[LSP] Diagnostics OFF",
+      "level": 2
+    },
+    {
+      "message": "[LSP] Diagnostics ON",
+      "level": 2
+    },
+    {
+      "message": "[LSP] Diagnostics OFF",
+      "level": 2
+    },
+    {
+      "message": "[LSP] Diagnostics ON",
+      "level": 2
+    },
+    {
+      "message": "[LSP] Diagnostics OFF",
+      "level": 2
+    },
+    {
+      "message": "[LSP] Diagnostics ON (force)",
+      "level": 2
+    },
+    {
+      "message": "[LSP] Diagnostics OFF",
+      "level": 2
+    },
+    {
+      "message": "[LSP] underline enabled",
+      "level": 2
+    },
+    {
+      "message": "[LSP] signs enabled",
+      "level": 2
+    },
+    {
+      "message": "[LSP] virtual_text enabled",
+      "level": 2
+    },
+    {
+      "message": "[LSP] update_in_insert enabled",
+      "level": 2
+    },
+    {
+      "message": "[LSP] Diagnostics ON",
+      "level": 2
+    },
+    {
+      "message": "[LSP] Diagnostics OFF",
+      "level": 2
+    },
+    {
+      "message": "[LSP] Diagnostics ON (force)",
+      "level": 2
+    },
+    {
+      "message": "[LSP] Diagnostics OFF",
+      "level": 2
+    },
+    {
+      "message": "[LSP] Diagnostics ON",
+      "level": 2
+    }
+  ],
+  "overrides": [
+    "Memory clipboard instead of terminal OSC52",
+    "Disable downloads: nvim-treesitter.configs",
+    "Disable downloads: mason-tool-installer",
+    "Disable downloads: mason-lspconfig",
+    "Only real clangd; other LSP toolchains use a protocol fixture",
+    "Unavailable test-host executable: clang-tidy",
+    "Unavailable test-host executable: luacheck",
+    "Kitty image rendering requires a real supported terminal",
+    "Unavailable test-host executable: luacheck",
+    "Unavailable test-host executable: luacheck",
+    "Unavailable test-host executable: luacheck",
+    "Unavailable test-host executable: luacheck",
+    "Unavailable test-host executable: luacheck",
+    "Unavailable test-host executable: luacheck"
+  ],
+  "nvim": "0.12.6+v0.12.6",
+  "sources": {
+    "auto-session": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/auto-session",
+      "url": "https://github.com/rmagatti/auto-session.git"
+    },
+    "mason-tool-installer.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/mason-tool-installer.nvim",
+      "url": "https://github.com/WhoIsSethDaniel/mason-tool-installer.nvim.git"
+    },
+    "kitty-scrollback.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/kitty-scrollback.nvim",
+      "url": "https://github.com/mikesmithgh/kitty-scrollback.nvim.git"
+    },
+    "kicknvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/kicknvim",
+      "url": "https://github.com/IstiCusi/kicknvim.git"
+    },
+    "godbolt.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/godbolt.nvim",
+      "url": "https://github.com/p00f/godbolt.nvim.git"
+    },
+    "cmp-path": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/cmp-path",
+      "url": "https://github.com/hrsh7th/cmp-path.git"
+    },
+    "nvim-lint": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/nvim-lint",
+      "url": "https://github.com/mfussenegger/nvim-lint.git"
+    },
+    "dressing.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/dressing.nvim",
+      "url": "https://github.com/stevearc/dressing.nvim.git"
+    },
+    "nvim-autopairs": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/nvim-autopairs",
+      "url": "https://github.com/windwp/nvim-autopairs.git"
+    },
+    "nabla.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/nabla.nvim",
+      "url": "https://github.com/jbyuki/nabla.nvim.git"
+    },
+    "lazydev.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/lazydev.nvim",
+      "url": "https://github.com/folke/lazydev.nvim.git"
+    },
+    "friendly-snippets": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/friendly-snippets",
+      "url": "https://github.com/rafamadriz/friendly-snippets.git"
+    },
+    "lspkind.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/lspkind.nvim",
+      "url": "https://github.com/onsails/lspkind.nvim.git"
+    },
+    "gruber-darker.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/gruber-darker.nvim",
+      "url": "https://github.com/blazkowolf/gruber-darker.nvim.git"
+    },
+    "nvim-cmp-buffer-lines": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/nvim-cmp-buffer-lines",
+      "url": "https://github.com/amarakon/nvim-cmp-buffer-lines.git"
+    },
+    "cmp-calc": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/cmp-calc",
+      "url": "https://github.com/hrsh7th/cmp-calc.git"
+    },
+    "nvim-lspconfig": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/nvim-lspconfig",
+      "url": "https://github.com/neovim/nvim-lspconfig.git"
+    },
+    "mini.trailspace": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/mini.trailspace",
+      "url": "https://github.com/echasnovski/mini.trailspace.git"
+    },
+    "vim-tmux-navigator": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/vim-tmux-navigator",
+      "url": "https://github.com/christoomey/vim-tmux-navigator.git"
+    },
+    "mason.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/mason.nvim",
+      "version": "^2.0.0",
+      "url": "https://github.com/mason-org/mason.nvim.git"
+    },
+    "mason-lspconfig.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/mason-lspconfig.nvim",
+      "version": "^2.0.0",
+      "url": "https://github.com/mason-org/mason-lspconfig.nvim.git"
+    },
+    "nvim-cmp": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/nvim-cmp",
+      "url": "https://github.com/hrsh7th/nvim-cmp.git"
+    },
+    "nvim-lsp-file-operations": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/nvim-lsp-file-operations",
+      "url": "https://github.com/antosha417/nvim-lsp-file-operations.git"
+    },
+    "nvim-dap": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/nvim-dap",
+      "url": "https://github.com/mfussenegger/nvim-dap.git"
+    },
+    "copilot.lua": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/copilot.lua",
+      "url": "https://github.com/zbirenbaum/copilot.lua.git"
+    },
+    "nvim-tree.lua": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/nvim-tree.lua",
+      "url": "https://github.com/nvim-tree/nvim-tree.lua.git"
+    },
+    "substitute.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/substitute.nvim",
+      "url": "https://github.com/gbprod/substitute.nvim.git"
+    },
+    "bufferline.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/bufferline.nvim",
+      "version": "*",
+      "url": "https://github.com/akinsho/bufferline.nvim.git"
+    },
+    "which-key.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/which-key.nvim",
+      "url": "https://github.com/folke/which-key.nvim.git"
+    },
+    "nvim-web-devicons": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/nvim-web-devicons",
+      "url": "https://github.com/nvim-tree/nvim-web-devicons.git"
+    },
+    "vim-move": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/vim-move",
+      "url": "https://github.com/matze/vim-move.git"
+    },
+    "vim-highlightedyank": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/vim-highlightedyank",
+      "url": "https://github.com/machakann/vim-highlightedyank.git"
+    },
+    "nvim-surround": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/nvim-surround",
+      "version": "*",
+      "url": "https://github.com/kylechui/nvim-surround.git"
+    },
+    "zig-tools.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/zig-tools.nvim",
+      "url": "https://github.com/NTBBloodbath/zig-tools.nvim.git"
+    },
+    "c64-vim-color-scheme": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/c64-vim-color-scheme",
+      "url": "https://github.com/tssm/c64-vim-color-scheme.git"
+    },
+    "Comment.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/Comment.nvim",
+      "url": "https://github.com/numToStr/Comment.nvim.git"
+    },
+    "nvim-ts-context-commentstring": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/nvim-ts-context-commentstring",
+      "url": "https://github.com/JoosepAlviste/nvim-ts-context-commentstring.git"
+    },
+    "nvim-ts-autotag": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/nvim-ts-autotag",
+      "url": "https://github.com/windwp/nvim-ts-autotag.git"
+    },
+    "nvim-treesitter": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/nvim-treesitter",
+      "url": "https://github.com/nvim-treesitter/nvim-treesitter.git",
+      "branch": "master"
+    },
+    "telescope.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/telescope.nvim",
+      "url": "https://github.com/nvim-telescope/telescope.nvim.git"
+    },
+    "trouble.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/trouble.nvim",
+      "url": "https://github.com/folke/trouble.nvim.git"
+    },
+    "nui.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/nui.nvim",
+      "url": "https://github.com/MunifTanjim/nui.nvim.git"
+    },
+    "todo-comments.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/todo-comments.nvim",
+      "url": "https://github.com/folke/todo-comments.nvim.git"
+    },
+    "clective": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/clective",
+      "url": "https://github.com/IstiCusi/Clective.nvim.git"
+    },
+    "pathlib.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/pathlib.nvim",
+      "url": "https://github.com/pysan3/pathlib.nvim.git"
+    },
+    "nvim-zoxide": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/nvim-zoxide",
+      "url": "https://github.com/IstiCusi/nvim-zoxide.git"
+    },
+    "vim-easy-align": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/vim-easy-align",
+      "url": "https://github.com/junegunn/vim-easy-align.git"
+    },
+    "indent-blankline.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/indent-blankline.nvim",
+      "url": "https://github.com/lukas-reineke/indent-blankline.nvim.git"
+    },
+    "cmp_luasnip": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/cmp_luasnip",
+      "url": "https://github.com/saadparwaiz1/cmp_luasnip.git"
+    },
+    "telescope-fzf-native.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/telescope-fzf-native.nvim",
+      "url": "https://github.com/nvim-telescope/telescope-fzf-native.nvim.git"
+    },
+    "nvim-nio": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/nvim-nio",
+      "url": "https://github.com/nvim-neotest/nvim-nio.git"
+    },
+    "vim-visual-multi": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/vim-visual-multi",
+      "url": "https://github.com/mg979/vim-visual-multi.git",
+      "branch": "master"
+    },
+    "oil.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/oil.nvim",
+      "url": "https://github.com/stevearc/oil.nvim.git"
+    },
+    "venv-selector.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/venv-selector.nvim",
+      "url": "https://github.com/linux-cultist/venv-selector.nvim.git",
+      "branch": "main"
+    },
+    "nvim-dap-ui": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/nvim-dap-ui",
+      "url": "https://github.com/rcarriga/nvim-dap-ui.git"
+    },
+    "cmake-tools.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/cmake-tools.nvim",
+      "url": "https://github.com/Civitasv/cmake-tools.nvim.git"
+    },
+    "copilot-cmp": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/copilot-cmp",
+      "url": "https://github.com/zbirenbaum/copilot-cmp.git"
+    },
+    "LuaSnip": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/LuaSnip",
+      "version": "v2.*",
+      "url": "https://github.com/L3MON4D3/LuaSnip.git"
+    },
+    "cmp-buffer": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/cmp-buffer",
+      "url": "https://github.com/hrsh7th/cmp-buffer.git"
+    },
+    "lazy.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/lazy.nvim",
+      "url": "https://github.com/folke/lazy.nvim.git"
+    },
+    "gitsigns.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/gitsigns.nvim",
+      "url": "https://github.com/lewis6991/gitsigns.nvim.git"
+    },
+    "neorg": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/neorg",
+      "version": "*",
+      "url": "https://github.com/nvim-neorg/neorg.git"
+    },
+    "leap.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/leap.nvim",
+      "url": "https://codeberg.org/andyg/leap.nvim"
+    },
+    "lua-utils.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/lua-utils.nvim",
+      "url": "https://github.com/nvim-neorg/lua-utils.nvim.git"
+    },
+    "plenary.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/plenary.nvim",
+      "url": "https://github.com/nvim-lua/plenary.nvim.git"
+    },
+    "toggleterm.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/toggleterm.nvim",
+      "version": "*",
+      "url": "https://github.com/akinsho/toggleterm.nvim.git"
+    },
+    "conform.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/conform.nvim",
+      "url": "https://github.com/stevearc/conform.nvim.git"
+    },
+    "catppuccin": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/catppuccin",
+      "url": "https://github.com/catppuccin/nvim.git"
+    },
+    "harpoon": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/harpoon",
+      "url": "https://github.com/ThePrimeagen/harpoon.git",
+      "branch": "harpoon2"
+    },
+    "lualine.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/lualine.nvim",
+      "url": "https://github.com/nvim-lualine/lualine.nvim.git"
+    },
+    "render-markdown.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/render-markdown.nvim",
+      "url": "https://github.com/MeanderingProgrammer/render-markdown.nvim.git"
+    },
+    "tokyonight.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/tokyonight.nvim",
+      "url": "https://github.com/folke/tokyonight.nvim.git"
+    },
+    "vimwiki": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/vimwiki",
+      "url": "https://github.com/vimwiki/vimwiki.git"
+    },
+    "vim-maximizer": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/vim-maximizer",
+      "url": "https://github.com/szw/vim-maximizer.git"
+    },
+    "lazygit.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/lazygit.nvim",
+      "url": "https://github.com/kdheepak/lazygit.nvim.git"
+    },
+    "cmp-nvim-lsp": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/cmp-nvim-lsp",
+      "url": "https://github.com/hrsh7th/cmp-nvim-lsp.git"
+    },
+    "docpair.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/docpair.nvim",
+      "url": "https://github.com/IstiCusi/docpair.nvim.git"
+    },
+    "image.nvim": {
+      "dir": "/tmp/phonon-config-test-xjxaf4ri/config/nvim/installations/plugins/image.nvim",
+      "url": "https://github.com/3rd/image.nvim.git"
+    }
+  },
+  "deprecations": []
+}

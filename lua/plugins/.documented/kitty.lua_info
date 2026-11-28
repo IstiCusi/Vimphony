@@ -1,0 +1,11 @@
+# lua/plugins/kitty.lua
+
+Kitty-Scrollback in Neovim bearbeiten
+
+kitty-scrollback wird nur durch die aufgeführten Kitty-Befehle oder das User-Ereignis KittyScrollbackLaunch geladen. Die vorhandenen Hinweise zu möglichen Versionsgrenzen bleiben Kommentare.
+
+Die Plugin-Konfiguration allein richtet Kitty außerhalb Neovims nicht vollständig ein. Die Befehle erzeugen beziehungsweise prüfen die nötige Integration. Der gewöhnliche Dateieditor startet dadurch keine zusätzliche Scrollback-Sitzung.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../kitty.lua)

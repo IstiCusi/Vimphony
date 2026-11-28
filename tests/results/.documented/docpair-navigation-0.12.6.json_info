@@ -1,0 +1,7 @@
+# tests/results/docpair-navigation-0.12.6.json
+
+Ergebnis des Tests docpair-navigation-0.12.6. Die vorhandenen steps beziehungsweise checks nennen tatsächlich geprüfte Abläufe. messages, deprecations und editor_errors dokumentieren beobachtete Meldungen; overrides benennt ausdrücklich Ersetzungen oder fehlende Werkzeuge. Ein erfolgreicher Lauf beweist nur die hier aufgeführten Fälle und den angegebenen Versionsstand.
+
+Diese Datei wird nicht beim Editorstart ausgeführt. Für Bedeutung, Aufruf und Testgrenzen siehe [Prüfbericht](../../../doc/guides/VALIDATION.md).
+
+[Datei](../docpair-navigation-0.12.6.json)

@@ -1,0 +1,9 @@
+# tests/tui.py
+
+Prüfdatei: tui.py
+
+Echte Terminal-Eingaben über ein Pseudoterminal. Prüft unter anderem verzögerte Leader-Sequenzen, Ctrl+h/l und F1. Der Treiber beantwortet Terminalabfragen, statt allgemeine Startwarnungen in der Produktionskonfiguration abzuschalten.
+
+Die Datei ist ein Entwicklungs- und Regressionswerkzeug. Sie wird nicht beim gewöhnlichen Neovim-Start ausgeführt. Aufruf und Voraussetzungen stehen in [tests/README.md](../README.md). Ergebnisse sind nur für den tatsächlich ausgeführten Editor- und Pluginstand gültig.
+
+[Quelldatei](../tui.py)

@@ -1,0 +1,38 @@
+# lua/config/rootmeta.lua
+
+Projektmetadaten in einem ausdrücklich angelegten .nvim-Verzeichnis
+
+Dieses Modul besitzt eine eigene Root-Erkennung: Es läuft vom Startverzeichnis nach oben bis zum nächsten .nvim-Ordner. Es verwendet dafür weder die LSP-Projektmarker noch Clectives Projektentscheidung. Ein Git-Repository ohne .nvim ist für dieses Modul daher noch kein Metadaten-Projekt.
+
+make_root() erzeugt einen solchen Ordner und verhindert einen neuen verschachtelten Root, wenn bereits darüber einer gefunden wird. load() liest dessen JSON-Dateien in Tabellen ein. Neben dem vollständigen Namen, etwa docpair.json, entsteht ein Alias ohne Endung. get() kann das ganze Objekt oder einen punktgetrennten Unterpfad zurückgeben. Bei einem Root-Wechsel werden alte Tabellen verworfen, damit Metadaten nicht ins nächste Projekt gelangen.
+
+Die Befehle MakeProjectRoot, FindProjectRoot, DeleteProjectRoot, MoveProjectRoot und ReloadProjectMeta bleiben erhalten. DeleteProjectRoot löscht den betreffenden .nvim-Ordner rekursiv; MoveProjectRoot verschiebt ihn und benötigt ein freies Ziel. Diese Funktionen sind Verwaltungsaktionen und laufen nicht allein durch die Root-Suche. Das alte require("rootmeta") bleibt durch [die Weiterleitung](../../rootmeta.lua) verfügbar.
+
+[Quelldatei](../rootmeta.lua)
+
+## Einzelne Funktionen
+
+### `RootMeta.find_root`
+
+Sucht vom angegebenen Verzeichnis nach oben nach .nvim. Beim Wechsel oder Verlust des Roots werden zuvor geladene Metadaten verworfen.
+
+### `RootMeta.make_root`
+
+Erstellt den Metadatenordner nur, wenn darüber noch kein entsprechender Root existiert. Es werden keine Git- oder Builddateien erzeugt.
+
+### `RootMeta.delete_root`
+
+Löscht den gewählten .nvim-Ordner rekursiv und entfernt gegebenenfalls dessen gespeicherten Zustand. Dies ist eine echte Löschaktion.
+
+### `RootMeta.move_root`
+
+Verschiebt .nvim an ein noch nicht belegtes Ziel. Anschließend wird der neue Root normalisiert und der vorherige geladene Zustand bereinigt.
+
+### `RootMeta.load`
+
+Liest JSON-Dateien des gewählten Metadatenordners. Syntaxfehler werden angezeigt; gültige Tabellen sind über Dateiname und Alias erreichbar.
+
+### `RootMeta.get`
+
+Liest einen Wert aus den geladenen Tabellen. Ohne Unterpfad wird die ganze Tabelle geliefert, bei unbekannten Schlüsseln nil.
+

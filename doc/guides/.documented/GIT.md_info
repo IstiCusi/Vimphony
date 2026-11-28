@@ -1,0 +1,14 @@
+# GIT.md
+
+Repository-Übergabe, erster Push und laufende Pflege von Vimphony.
+
+Die Anleitung beschreibt den vorbereiteten Branch main, das Remote origin und
+den ersten Push vom eigenen Rechner. Der Checkout enthält seine Git-Metadaten;
+ein erneutes git init ist nicht erforderlich.
+
+Sie trennt versionierte Konfiguration und Dokumentation von lokal erzeugten
+Installationen, Sitzungen und Archiven. Die ausführbare Lua-Konfiguration und
+lazy-lock.json werden durch die Repository-Vorbereitung nicht geändert.
+
+- [Git-Anleitung](../GIT.md)
+- [README](../../../README.md)

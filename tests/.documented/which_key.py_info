@@ -1,0 +1,9 @@
+# tests/which_key.py
+
+Prüfdatei: which_key.py
+
+Öffnet das wirkliche Which-Key-Fenster und untersucht dargestellten Text und Symbole. Vergleicht C/C++ mit Java sowie Quell- und Dokumentationsfenster. Eine bloß vorhandene Tastentabelle reicht für diesen Test nicht aus.
+
+Die Datei ist ein Entwicklungs- und Regressionswerkzeug. Sie wird nicht beim gewöhnlichen Neovim-Start ausgeführt. Aufruf und Voraussetzungen stehen in [tests/README.md](../README.md). Ergebnisse sind nur für den tatsächlich ausgeführten Editor- und Pluginstand gültig.
+
+[Quelldatei](../which_key.py)

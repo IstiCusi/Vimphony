@@ -1,0 +1,14 @@
+# INSTALL.md
+
+Installation des Git-Repositories und Behandlung einer bestehenden Konfiguration; kein Installationsskript.
+
+Die Anleitung beschreibt Sichern, Klonen, Werkzeugvoraussetzungen, Lazy restore,
+Healthcheck und den ersten Docpair-Durchgang. Sie nennt die persönlichen SDK-
+und Debuggerpfade, die auf einem anderen Rechner angepasst werden müssen.
+
+Der Norg-Abschnitt erklärt den konkreten C++-Buildfehler ohne Compilername.
+Er deaktiviert keine Plugins und setzt für den einzelnen Build CC/CXX.
+
+- [Anleitung](../INSTALL.md)
+- [Einführung](../README.md)
+- [Pluginquellen](../doc/guides/PLUGIN-QUELLEN.md)

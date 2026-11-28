@@ -1,0 +1,11 @@
+# lua/config/oil.lua
+
+Darstellung und Bedienregeln von Oil
+
+Diese Options-Tabelle wird von der Plugin-Spezifikation an Oil übergeben. Oil übernimmt Verzeichnisse als Standard-Dateibrowser und zeigt Namen, Symbole und Berechtigungen. Die Puffer bleiben unlisted und nach dem Verlassen erhalten. Fensteroptionen verhindern störende Umbrüche, Faltspalten oder Suchzeichen im Verzeichnisfenster.
+
+Löschen verwendet den Papierkorb. Bestätigungen für einfache Änderungen bleiben aktiv, und beim Auswählen eines neuen Eintrags mit ungespeicherten Änderungen darf Oil nach dem Speichern fragen. LSP-Dateioperationen sind eingeschaltet, schreiben geänderte Projektdateien aber nicht ungefragt. Die git-Hooks geben false zurück: Das Verschieben einer Datei in Oil erzeugt dadurch keinen eigenen Git-Commit.
+
+Versteckte Dateien sind zunächst ausgeblendet, Verzeichnisse werden vor Dateien sortiert. Vorschau-, Float-, Fortschritts- und SSH-Fenster besitzen hier ihre Größen und Rahmen. keymaps.lua ergänzt die persönlichen Tasten und lässt die normalen Oil-Tasten bestehen. Space ep ist die optionale Docpair-Aktion; Enter bleibt die normale Oil-Auswahl. [Tastenzentrale](../../keymaps.lua), [Lazy-Spezifikation](../../plugins/oil.lua).
+
+[Quelldatei](../oil.lua)

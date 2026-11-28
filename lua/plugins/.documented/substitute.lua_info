@@ -1,0 +1,11 @@
+# lua/plugins/substitute.lua
+
+Text durch Registerinhalt ersetzen
+
+substitute.nvim stellt die Ersetzungsoperatoren bereit. Die persönlichen Auslöser werden als Lazy-Tasten aus keymaps.substitute übernommen.
+
+Die range-Option behält den Präfix g für bereichsbezogene Operationen. Diese Funktionen sind von Surround und der normalen Zwischenablage zu unterscheiden; beim Umordnen ihrer Tasten müssen Modus und Operatorverhalten erhalten bleiben.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../substitute.lua)

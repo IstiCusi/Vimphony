@@ -1,0 +1,38 @@
+# lua/config/compat.lua
+
+Begrenzte Anpassungen an Versionsunterschiede
+
+Dieses Modul bündelt Kompatibilitätsentscheidungen. supported() und check_version() verlangen mindestens Neovim 0.11.4. Diese Untergrenze ist eine API-Voraussetzung, keine Zusage für jede zukünftige Neovim- oder Plugin-Version. Die mitgelieferten Tests werden mit konkreten Binärdateien ausgeführt; ein Update benötigt dieselben Prüfungen erneut.
+
+treesitter_generation() ersetzt über die vorgesehene Installer-Einstellung den alten Generator-Aufruf. generate --abi verwendet die vom laufenden Editor unterstützte Parser-ABI. Das entfernte --no-bindings wird nicht mehr übergeben. Diese Anpassung behebt den gemeldeten CLI-Fehler. Der separate vim.validate-Fix befindet sich im installierten Treesitter-Checkout und erhält die Validierung ohne veraltete Tabellen-Signatur.
+
+cmp_documentation() ist nur ab Neovim 0.12 aktiv und passt die Dokumentationsdarstellung der festgelegten cmp-Version an. refresh_which_key() erneuert nach Änderungen lokaler LSP-Tasten den Trigger-Cache eines geladenen Which-Key. Beide greifen gezielt auf Plugin-Interna zu und müssen bei Plugin-Updates geprüft werden. Sie ersetzen keine globalen Neovim-APIs und filtern keine allgemeinen Warnungen. format() vereinheitlicht Conform-Aufrufe mit LSP-Fallback, synchroner Ausführung und einer Sekunde Zeitlimit. [Query-Anpassung](../treesitter_queries.lua) und [Treesitter-Spezifikation](../../plugins/treesitter.lua) ergänzen dieses Modul.
+
+[Quelldatei](../compat.lua)
+
+## Einzelne Funktionen
+
+### `M.supported`
+
+Prüft die Mindestversion und gibt einen Wahrheitswert zurück. Eine Fehlermeldung erzeugt erst check_version.
+
+### `M.check_version`
+
+Bricht bei einer nicht unterstützten Version mit tatsächlicher Programmdatei und Versionsnummer ab. Das verhindert Folgefehler durch fehlende APIs.
+
+### `M.treesitter_generation`
+
+Setzt nur die Generatorargumente des Treesitter-Installers. Die ABI wird vom laufenden Neovim gelesen, nicht als zukünftige Versionsnummer geraten.
+
+### `M.cmp_documentation`
+
+Passt nur die Dokumentationsansicht der festgelegten cmp-Version ab 0.12 an. Die ursprüngliche Layoutmethode bleibt für Größe und Position zuständig.
+
+### `M.refresh_which_key`
+
+Plant eine Erneuerung des Trigger-Caches für einen noch gültigen Puffer. Es werden keine fremden Tastenzuordnungen gelöscht.
+
+### `M.format`
+
+Ergänzt Standardoptionen für Conform und führt die Formatierung aus. Übergebene Optionen haben Vorrang vor den Vorgaben.
+

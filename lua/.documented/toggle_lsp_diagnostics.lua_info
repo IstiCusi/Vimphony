@@ -1,0 +1,7 @@
+# lua/toggle_lsp_diagnostics.lua
+
+Kompatibilitätsname für die erhaltenen Diagnostik-Schalter
+
+Diese kleine Datei gibt genau das Modul config.diagnostics zurück. Bisherige Aufrufe über require('toggle_lsp_diagnostics') bleiben damit gültig, einschließlich der zentralen Space-nd-Belegung. Sie installiert kein Plugin, führt setup() nicht erneut aus und verwaltet keinen zweiten Zustand. Die eigentliche Implementierung, Commands und Plug-Ziele stehen in [config.diagnostics](../config/diagnostics.lua).
+
+[Quelldatei](../toggle_lsp_diagnostics.lua)

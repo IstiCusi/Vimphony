@@ -1,0 +1,32 @@
+{
+  "deprecation_trace": "stack traceback:\n\t/tmp/phonon-parser-install-izu4ai7g/install.lua:17: in function 'deprecate'\n\tvim/shared.lua: in function 'validate'\n\t.../plugins/nvim-treesitter/lua/nvim-treesitter/install.lua:93: in function <.../plugins/nvim-treesitter/lua/nvim-treesitter/install.lua:83>\n\t[C]: in function 'pcall'\n\t.../plugins/nvim-treesitter/lua/nvim-treesitter/install.lua:483: in function 'install_lang'\n\t.../plugins/nvim-treesitter/lua/nvim-treesitter/install.lua:552: in function 'run!'\n\t/tmp/phonon-parser-install-izu4ai7g/install.lua:34: in function </tmp/phonon-parser-install-izu4ai7g/install.lua:20>\n\t[C]: in function 'xpcall'\n\t/tmp/phonon-parser-install-izu4ai7g/install.lua:20: in main chunk",
+  "messages": "Downloading tree-sitter-latex...\nCreating temporary directory\nExtracting tree-sitter-latex...\nGenerating source files from grammar.js...\nCompiling...\nTreesitter parser for latex has been installed\nDownloading tree-sitter-zig...\nCreating temporary directory\nExtracting tree-sitter-zig...\nCompiling...\nTreesitter parser for zig has been installed",
+  "arguments": [
+    "generate",
+    "--abi",
+    "15"
+  ],
+  "nvim": "0.11.4+gcec0ecabd8",
+  "cli": "tree-sitter 0.26.3",
+  "deprecations": [
+    [
+      "vim.validate",
+      "vim.validate(name, value, validator, optional_or_msg)",
+      "1.0"
+    ],
+    [
+      "vim.validate",
+      "vim.validate(name, value, validator, optional_or_msg)",
+      "1.0"
+    ]
+  ],
+  "passed": true,
+  "checks": [
+    "Downloaded, compiled and loaded latex",
+    "Downloaded, compiled and loaded zig"
+  ],
+  "notifications": [],
+  "deprecation_free": false,
+  "functional_passed": true,
+  "known_upstream_deprecation": true
+}

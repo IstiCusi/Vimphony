@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "steps": [
+    "F1 opens the configuration guide from Normal, Insert and Visual mode; q returns to source",
+    "Shift-F1 preserves access to Neovim help",
+    "K uses LSP hover, repeated K focuses the preview, and detach keeps the context binding",
+    "Python K resolves an imported alias with real pydoc and supports preview focus/close",
+    "Python K prefers LSP while Space fm explicitly opens Python manual documentation",
+    "Python manual lookup uses the selected virtual-environment interpreter",
+    "A late documentation response cannot reopen a preview after changing buffers",
+    "C manual lookup checks original section 2 then section 3 before opening the matching page",
+    "KickAssembler K selects lowercase 6502 section 99; its keys disappear on a filetype change",
+    "Nvim-tree F1/K provide help/file information; key search hides overridden global mappings",
+    "Oil F1 opens directory help and K is assigned to file preview",
+    "Telescope F1 shows the picker controls",
+    "Printing uses a temporary source snapshot, preserves project files and cleans up after spooling",
+    "Copilot toggle follows actual enable state even when status information is stale",
+    "Project metadata is cleared when selecting a different root or leaving a project",
+    "No warnings, errors or deprecated API calls in documentation workflows"
+  ],
+  "messages": [
+    {
+      "message": "[LSP] Diagnostics OFF",
+      "level": 2
+    },
+    {
+      "message": "No symbol documentation provider in this buffer; F1 opens the configuration guide",
+      "level": 2
+    },
+    {
+      "message": "Buffer sent to printer",
+      "level": 2
+    }
+  ],
+  "overrides": [
+    "Copilot command/client interfaces simulated; no account or remote service used",
+    "Disable downloads: mason-lspconfig",
+    "Disable downloads: mason-tool-installer",
+    "Disable downloads: nvim-treesitter.configs",
+    "Kitty image rendering requires a real supported terminal",
+    "Manual subprocess/page opening simulated; system man is unavailable on test host",
+    "Memory clipboard instead of terminal OSC52",
+    "Only real clangd; other LSP toolchains use a protocol fixture",
+    "Print subprocesses simulated; no job sent to a real printer",
+    "Unavailable test-host executable: checkstyle",
+    "Unavailable test-host executable: clang-tidy",
+    "Unavailable test-host executable: pylint"
+  ],
+  "nvim": "0.12.6+v0.12.6",
+  "deprecations": []
+}

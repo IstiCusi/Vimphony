@@ -1,0 +1,11 @@
+# lua/plugins/nable.lua
+
+Mathematische Ausdrücke darstellen
+
+Der historische Konfigurationsname nable.lua lädt das Plugin jbyuki/nabla.nvim. Die Schreibweise der Datei wird zur Zuordnung zum Original beibehalten.
+
+Space op öffnet die Formelvorschau, Space or schaltet die virtuelle Formeldarstellung um. Diese Tasten stehen zentral in keymaps.lua. Das Plugin ist weder der LaTeX-Parser noch der PDF-Druckweg.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../nable.lua)

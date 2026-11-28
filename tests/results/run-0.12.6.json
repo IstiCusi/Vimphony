@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "steps": [
+    "Java-only startup does not load Clective or Copilot or expose Neorg edit keys",
+    "LSP keys follow actual capabilities in Java, not Clective filetypes",
+    "LSP detach keeps capabilities provided by another client and removes only owned keys",
+    "C startup attaches one real clangd and enables Clective plus general symbol keys",
+    "Personal SDK profiles and paths are preserved",
+    "Surround current line and change pair work on distinct real key sequences",
+    "C/Java buffer and filetype changes do not leak language-specific keys",
+    "Paused leader menu works immediately in Docpair source after LSP attachment",
+    "Docpair view cycling, left/right navigation and close work from both panes",
+    "Oil preserves Ctrl-H/L navigation and exposes contextual refresh/split keys",
+    "Nvim-tree preserves the same window navigation",
+    "Telescope custom input keys and zoxide extension coexist",
+    "Original Vimwiki wr/wd semantics and optional Wr/Wd aliases coexist",
+    "Python documentation/environment keys are buffer-local",
+    "Neorg editing keys appear only in Neorg buffers",
+    "Real SDK include completion, acceptance, gf and header browser work together",
+    "Profile status and state persistence remain available",
+    "Clang-tidy receives the selected SDK include flags and host-header exclusion",
+    "Original Space GG clears the buffer and preserves the clipboard",
+    "Session save, restore and delete use the current commands and preserve the saved buffer",
+    "Command output capture executes an Ex command once",
+    "Local Markdown links preserve paths with spaces and line/column anchors",
+    "Scratch preserves unsaved edits when leaving its buffer",
+    "No configuration warnings, errors or deprecated API calls in tested workflows"
+  ],
+  "overrides": [
+    "Disable downloads: mason-lspconfig",
+    "Disable downloads: mason-tool-installer",
+    "Disable downloads: nvim-treesitter.configs",
+    "Kitty image rendering requires a real supported terminal",
+    "Memory clipboard instead of terminal OSC52",
+    "Only real clangd; other LSP toolchains use a protocol fixture",
+    "Unavailable test-host executable: checkstyle",
+    "Unavailable test-host executable: clang-tidy",
+    "Unavailable test-host executable: pylint"
+  ],
+  "messages": [
+    {
+      "level": 2,
+      "message": "[LSP] Diagnostics OFF"
+    },
+    {
+      "level": 2,
+      "message": "[LSP] Diagnostics OFF"
+    },
+    {
+      "level": 2,
+      "message": "Saved session: /tmp/phonon-config-test-kapwkyte/project"
+    },
+    {
+      "level": 2,
+      "message": "Restored session: /tmp/phonon-config-test-kapwkyte/project"
+    },
+    {
+      "level": 2,
+      "message": "Session deleted: /tmp/phonon-config-test-kapwkyte/project"
+    },
+    {
+      "level": 2,
+      "message": "Command output copied to clipboard"
+    },
+    {
+      "level": 2,
+      "message": "[LSP] Diagnostics OFF"
+    }
+  ],
+  "nvim": "0.12.6+v0.12.6",
+  "deprecations": []
+}

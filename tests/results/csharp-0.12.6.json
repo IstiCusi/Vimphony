@@ -1,0 +1,117 @@
+{
+  "passed": true,
+  "checks": [
+    "All original server entries and activation ownership preserved",
+    "Both configured versions downloaded and installed by real Mason into installations/mason",
+    "Both installed executables start with only .NET 8.0.14 runtime / SDK 8.0.407 available",
+    "Real csharp_ls attaches and resolves Calculator.Add across source files",
+    "Real C# document symbols and member completion return the expected Run/Add symbols"
+  ],
+  "notifications": [
+    {
+      "message": "[mason-lspconfig.nvim] installing csharp_ls",
+      "level": 2
+    },
+    {
+      "message": "[mason-lspconfig.nvim] installing omnisharp",
+      "level": 2
+    },
+    {
+      "message": "[mason-lspconfig.nvim] csharp_ls was successfully installed",
+      "level": 2
+    },
+    {
+      "message": "[mason-lspconfig.nvim] omnisharp was successfully installed",
+      "level": 2
+    },
+    {
+      "message": "LSP[csharp_ls] csharp-ls: initializing, version 0.16.0.0",
+      "level": 2
+    },
+    {
+      "message": "LSP[csharp_ls] csharp-ls: csharp-ls is released under MIT license and is not affiliated with Microsoft Corp.; see https://github.com/razzmatazz/csharp-language-server",
+      "level": 2
+    },
+    {
+      "message": "LSP[csharp_ls] csharp-ls: attempting to find and load solution based on root path (\"/tmp/phonon-csharp-ywigm9ll/project\")..",
+      "level": 2
+    },
+    {
+      "message": "LSP[csharp_ls] csharp-ls: 0 solution(s) found: []",
+      "level": 2
+    },
+    {
+      "message": "LSP[csharp_ls] csharp-ls: no or multiple .sln files found on /tmp/phonon-csharp-ywigm9ll/project",
+      "level": 2
+    },
+    {
+      "message": "LSP[csharp_ls] csharp-ls: looking for .csproj/fsproj files on /tmp/phonon-csharp-ywigm9ll/project..",
+      "level": 2
+    },
+    {
+      "message": "LSP[csharp_ls] csharp-ls: loading project \"/tmp/phonon-csharp-ywigm9ll/project/Example.csproj\"..",
+      "level": 2
+    }
+  ],
+  "sdk_info": ".NET SDK:\n Version:           8.0.407\n Commit:            cac65f27eb\n Workload version:  8.0.400-manifests.20e9918b\n MSBuild version:   17.11.26+2b19be476\n\nRuntime Environment:\n OS Name:     debian\n OS Version:  13\n OS Platform: Linux\n RID:         linux-x64\n Base Path:   /workspace/scratch/4e8e994a459c/csharp-investigation/dotnet8/sdk/8.0.407/\n\n.NET workloads installed:\nConfigured to use loose manifests when installing new manifests.\nThere are no installed workloads to display.\n\nHost:\n  Version:      8.0.14\n  Architecture: x64\n  Commit:       1584e49360\n\n.NET SDKs installed:\n  8.0.407 [/workspace/scratch/4e8e994a459c/csharp-investigation/dotnet8/sdk]\n\n.NET runtimes installed:\n  Microsoft.AspNetCore.App 8.0.14 [/workspace/scratch/4e8e994a459c/csharp-investigation/dotnet8/shared/Microsoft.AspNetCore.App]\n  Microsoft.NETCore.App 8.0.14 [/workspace/scratch/4e8e994a459c/csharp-investigation/dotnet8/shared/Microsoft.NETCore.App]\n\nOther architectures found:\n  None\n\nEnvironment variables:\n  DOTNET_ROOT       [/workspace/scratch/4e8e994a459c/csharp-investigation/dotnet8]\n\nglobal.json file:\n  Not found\n\nLearn more:\n  https://aka.ms/dotnet/info\n\nDownload .NET:\n  https://aka.ms/dotnet/download\n",
+  "restore": {
+    "exit_code": 0,
+    "output": "  Determining projects to restore...\n  Restored /tmp/phonon-csharp-ywigm9ll/project/Example.csproj (in 62 ms).\n"
+  },
+  "nvim": "0.12.6+v0.12.6",
+  "receipts": {
+    "csharp-language-server": {
+      "id": "pkg:nuget/csharp-ls@0.16.0",
+      "raw": {
+        "id": "pkg:nuget/csharp-ls@0.24.0"
+      },
+      "type": "registry+v1"
+    },
+    "omnisharp": {
+      "id": "pkg:github/omnisharp/omnisharp-roslyn@v1.39.15",
+      "raw": {
+        "id": "pkg:github/OmniSharp/omnisharp-roslyn@v2.0.0",
+        "asset": [
+          {
+            "file": "omnisharp-osx-x64-net6.0.zip:libexec/",
+            "target": "darwin_x64"
+          },
+          {
+            "file": "omnisharp-osx-arm64-net6.0.zip:libexec/",
+            "target": "darwin_arm64"
+          },
+          {
+            "file": "omnisharp-linux-x64-net6.0.zip:libexec/",
+            "target": "linux_x64"
+          },
+          {
+            "file": "omnisharp-linux-arm64-net6.0.zip:libexec/",
+            "target": "linux_arm64"
+          },
+          {
+            "file": "omnisharp-win-x64-net6.0.zip:libexec/",
+            "target": "win_x64"
+          },
+          {
+            "file": "omnisharp-win-arm64-net6.0.zip:libexec/",
+            "target": "win_arm64"
+          }
+        ]
+      },
+      "type": "registry+v1"
+    }
+  },
+  "csharp-ls_start": {
+    "exit_code": 0,
+    "output": "USAGE: csharp-ls [--help] [--version] [--loglevel <level>]\n                 [--solution <solution>]\n\nOPTIONS:\n\n    --version, -v         display versioning information\n    --loglevel, -l <level>\n                          log level, <log|info|warning|error>; default is `log`\n    --solution, -s <solution>\n                          .sln file to load (relative to CWD)\n    --help                display this list of options.\n\n"
+  },
+  "OmniSharp_start": {
+    "exit_code": 0,
+    "output": "Usage:  [options]\n\nOptions:\n  -?|-h|--help             Show help information.\n  -s|--source              Solution or directory for OmniSharp to point at\n                           (defaults to current directory).\n  -l|--loglevel            Level of logging (defaults to 'Information').\n  -v|--verbose             Explicitly set 'Debug' log level.\n  -hpid|--hostPID          Host process ID.\n  -z|--zero-based-indices  Use zero based indices in request/responses (defaults\n                           to 'false').\n  -pl|--plugin             Plugin name(s).\n  -d|--debug               Wait for debugger to attach\n  --locale                 Locale to use for localization (defaults to system\n                           locale).\n  -lsp|--languageserver    Use Language Server Protocol.\n  -e|--encoding            Input / output encoding for STDIO protocol.\n\n"
+  },
+  "messages": "",
+  "confirmed_info_prompts": 0,
+  "mason_log_notes": [
+    "[WARN  Sun Nov 22 22:12:27 2026] ...ns/mason.nvim/lua/mason-core/installer/compiler/util.lua:50: Failed to fetch versions for package Package(name=csharp-language-server)"
+  ]
+}

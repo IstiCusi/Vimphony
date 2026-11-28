@@ -1,0 +1,11 @@
+# lua/plugins/tokyonight.lua
+
+Aufbewahrte persönliche Tokyo-Night-Farbpalette
+
+Tokyo Night bleibt mit priority=1000 verfügbar. Die night-Variante und deine konkreten Farben für Hintergrund, Auswahl, Suche, Seitenleisten, Rahmen und Vordergrund werden eingerichtet.
+
+transparent=false hält den Hintergrund deckend. on_colors überschreibt gezielt die gewünschten Werte. Der colorscheme-Aufruf am Ende ist auskommentiert: Diese Datei konfiguriert das Schema, aktiviert es aber nicht selbst. Die ursprünglichen Farbnotizen bleiben erhalten.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../tokyonight.lua)

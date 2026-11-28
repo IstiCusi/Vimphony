@@ -1,0 +1,195 @@
+*phonon.txt*  Personal Neovim configuration                 *phonon*
+
+HELP AND DOCUMENTATION                                  *phonon-help*
+
+  K          Context information: LSP hover in source code, with a local
+             documentation fallback where available.
+  F1         Help for the current interface. In source buffers, this guide.
+             In Oil/Nvim-tree/Telescope, that interface's key help.
+  Shift-F1   Neovim's main help page.
+  <Space>?   Search the keybindings available in the current buffer.
+  <Space>fm  Explicit manual documentation in C/C++, Python, shell and
+             KickAssembler buffers; works independently of LSP hover.
+
+F1 works in Normal, Insert and Visual mode. Insert-mode F1 leaves Insert mode before
+opening this guide. Inside Telescope, F1 displays its picker controls. Keys
+sent to a running terminal program are not replaced with editor help.
+
+Press q to close this help window. Follow a help link with Ctrl-] and return
+with Ctrl-t. Ctrl-h/j/k/l move between windows. Ordinary source buffers retain
+q for macro recording. K follows the appropriate help/manual reference in help
+and man buffers.
+
+  |phonon-documentation|  Language-specific documentation
+  |phonon-navigation|    Windows, buffers and tabs
+  |phonon-docpair|       Source and documentation views
+  |phonon-clective|      C/C++ profiles and headers
+  |phonon-editing|       Editing, completion and formatting
+  |phonon-notes|         Sessions, Wiki and Neorg
+  |phonon-tools|         Diagnostics, tools and debugging
+  |phonon-maintenance|   Configuration layout and health checks
+
+DOCUMENTATION                                            *phonon-documentation*
+
+K has the same source-code meaning across languages, including Python:
+show information about the symbol under the cursor. An attached LSP with hover
+support takes priority. Attaching or detaching a server does not replace this
+key. Python also retains its original <Space>k shortcut for direct LSP hover.
+
+Without a hover provider:
+  Python        Local pydoc/source docstrings, using the selected interpreter.
+  C/C++         Local man pages, system-call section 2 then library section 3.
+  KickAssembler Local 6502 instruction manual in section 99.
+  Vim/help      Native help lookup through the filetype's keywordprg.
+  Shell         The filetype's native command/builtin help.
+  Lua nvim_*    Neovim API help where a matching tag exists.
+
+Other languages need an appropriate documentation provider; a missing provider
+is reported instead of sending a Java/Zig symbol to an unrelated Unix manual.
+A server with hover support may still have no documentation for a particular
+symbol. Use <Space>fm explicitly when you want a local manual instead.
+
+Python <Space>fm and :PyHelpSmart use the same resolver. It understands module
+aliases, from-import aliases, multiline imports, builtins and local docstrings.
+It parses the editor text without executing that text. Imported libraries are
+loaded by the selected Python interpreter, as with pydoc. Relative imports and
+inferred instance types require the language server. <Space>fd keeps the
+existing browser-based Python lookup.
+
+C/C++ manuals are the installed system manuals. They are not Amiga SDK manuals.
+For SDK APIs, use the language server, header navigation or Docpair. A numeric
+count such as 3K explicitly requests that manual section.
+
+In Nvim-tree, K shows information about the selected file; gK/gJ go to the
+first/last sibling. In Oil, K previews the selected file. Their other standard
+file operations remain available through F1.
+
+NAVIGATION                                               *phonon-navigation*
+
+  Ctrl-h/j/k/l            Window left / below / above / right
+  Ctrl-\                 Previous window
+  <Space><Tab>           Next buffer
+  <Space><Shift-Tab>     Previous buffer
+  Tab / Shift-Tab       Next / previous tab
+  <Space>to / tc / tf    New tab / close tab / find file in new tab
+  <Space>ee              Toggle Nvim-tree
+  - / <Space>-          Open directory / open directory in a split
+  <Space>eh / er         Oil: horizontal split / refresh
+  <Space>mm              Toggle maximized window
+
+Ctrl-j/k in Insert-mode completion and pickers select entries. This differs
+from Normal-mode window navigation intentionally.
+
+DOCPAIR                                                  *phonon-docpair*
+
+  <Space>pp   Open existing external Notes, otherwise the Text comment view
+  <Space>pm   Cycle Text -> Markdown -> Raw -> Notes
+  <Space>pa   Open or add documentation
+  <Space>ps   Toggle source comment visibility
+  <Space>pq   Close the pair
+
+External configuration explanations live in .documented/FILENAME_info beside
+the source. Notes edits that file; Text/Markdown edits source comments.
+
+Ctrl-h/l moves between the two windows. <Space>pm changes the documentation
+representation; it does not move focus. Closing a pair closes both windows;
+if they were the last editing windows, Docpair leaves an empty buffer.
+The source remains accessible through buffer navigation.
+Leader menus work on both sides,
+including immediately after LSP attachment and after changing buffers.
+
+C/C++ PROFILES                                           *phonon-clective*
+
+  <Space>Kc / Kb   Choose project profile / file override
+  <Space>Ki        Show effective settings and their origin
+  <Space>Ks        Switch source/header
+  <Space>Kr / Kp   Refresh paths / index project
+  <Space>fi        Find SDK header
+  gf               Open included/referenced file
+  <Space>Ko / Kw      Original C/C++ document / workspace symbols
+  <Space>co / cw   Document/workspace symbols (all supporting languages)
+
+The existing project/native-c/native-cpp/amiga-c/NDK3.5-c/c64 profiles and SDK
+paths are preserved. Clective keys are buffer-local to C/C++; they do not
+appear in Java. Clangd provides semantic services. Clang-tidy receives the
+selected compile flags. A .h header's language is resolved by Clective.
+
+EDITING                                                  *phonon-editing*
+
+  <Space>ss / sl  Surround motion / current line
+  <Space>sc / sd  Change / delete surrounding pair
+  <Space>sv      Surround visual selection
+  <Space>cf      Format buffer or selection
+  <Space>GG      Empty the buffer without changing the clipboard; u undoes it.
+  :W / :WA       Format and write / format current buffer and write all
+  <Space>be      Empty buffer without changing the clipboard
+  <Space><Space> Leap to target
+  ga             Align text
+  gs / gS        Substitute motion or selection / whole line
+  Alt-h/j/k/l    Move line or selection
+  Alt-d          Select matching word with multiple cursors
+
+Completion: Ctrl-j/k selects, Enter accepts an explicitly selected entry,
+Ctrl-Space opens completion, Ctrl-e cancels. Tab/Shift-Tab navigates completion
+or snippets. Ctrl-b/f scrolls documentation. Plain Enter still inserts a line
+when no completion is selected.
+
+SESSIONS AND NOTES                                       *phonon-notes*
+
+  <Space>ws / wr / wd  Save / restore / delete session
+  <Space>ow           Open Vimwiki index
+  <Space>wr / wd      Rename / delete wiki file (Vimwiki only)
+  <Space>Wr / Wd      Additional aliases for wiki rename / delete
+  <Space>oo           Open Neorg index
+  <Space>oc           Cycle Neorg task state
+  <Space>otd / otu    Mark Neorg task done / undone
+  <Space>om / od      Edit Neorg embedded code block / insert date
+  <Space>oi / ol      Invert Neorg list / toggle list type
+
+The original Wiki prefix is lowercase w. In Wiki buffers wr/wd rename/delete
+files; elsewhere they restore/delete sessions. Wr/Wd are optional aliases. Neorg
+editing keys are present only in norg buffers. Existing scratch notes retain
+unsaved changes when you leave the buffer.
+
+TOOLS                                                    *phonon-tools*
+
+  <Space>ff / fr / fs / fc   Find files / recent files / text / cursor word
+  <Space>nd                 Toggle diagnostic display (initially OFF)
+  <Space>cp                 Toggle Copilot (initially OFF)
+  <Space>nv                 Select Python environment (Python only)
+  <Space>hg                 Open LazyGit
+  <Space>tt / nt            Toggle terminal / open terminal
+  <Space>Gb / Gc            Breakpoint / start or continue debugging
+  <Space>Go / Gi / GO       Step over / into / out
+  <Space>Gq / Gu / GU       Stop debugger / open UI / close UI
+  <Space>ka / kr / kl       KickAssembler assemble / run / libraries
+
+Debugger keys require a configured language or active debug session.
+KickAssembler keys are local to its buffers. More bindings and descriptions
+are available through <Space>? and doc/guides/KEYS.md.
+
+MAINTENANCE                                               *phonon-maintenance*
+
+  lua/keymaps.lua       Personal keys, descriptions and context rules
+  lua/config/help.lua   Documentation dispatch
+  lua/plugins/          Plugin settings, one setup owner per feature
+  lua/config/lsp.lua    Language servers and personal toolchain paths
+  lua/config/compat.lua Tested compatibility adapters
+  lazy-lock.json        Validated plugin commits
+
+Documentation paths, relative to your nvim configuration directory:
+  doc/phonon.txt        This native help file, opened with F1 or :help phonon
+  doc/guides/           Usage guides, file index and validation notes
+  doc/pdf/              Printable plugin cheatsheet; use a PDF viewer
+  doc/licenses/         License notices
+  tests/results/        Machine-readable test reports
+
+Cheatsheet: doc/pdf/Neovim-Keybindings-Plugin-Cheatsheet-2026-11-22.pdf
+External .documented/FILENAME_info explanations remain beside their sources.
+
+:checkhealth phonon checks dependencies, paths and key definitions. Keep the
+supplied lock when checking compatibility. Restore it before a broad update.
+Tests cover Neovim 0.11.4 and 0.12.6; external SDKs and accounts still require
+validation on the personal workstation. See doc/guides/VALIDATION.md for details.
+
+vim:tw=78:ts=8:noet:ft=help:norl:

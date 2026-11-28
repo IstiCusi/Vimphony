@@ -1,0 +1,9 @@
+# lua/modules/delete-comment.lua
+
+Bisheriger zeilenweiser Kommentar-Entferner
+
+Die Taste dc ruft delete_comment() auf. Anhand des Dateityps wird ein Kommentarzeichen gewählt, etwa -- für Lua oder // für C. Die Funktion entfernt ab dem ersten passenden Zeichen den Rest der aktuellen Zeile, trimmt den verbleibenden Text und lässt die Einrückung neu berechnen. Ohne bekanntes Zeichen oder ohne Treffer gibt sie eine Meldung aus.
+
+Wichtig für die Bedeutung dieser alten Funktion: Sie arbeitet mit Textmustern, nicht mit einem Syntaxbaum. Ein Kommentarzeichen innerhalb eines Strings kann deshalb ebenfalls getroffen werden; mehrzeilige Blockkommentare werden nicht als zusammengehörige Struktur bearbeitet. Beim Cleanup wird diese vorhandene Funktion nicht stillschweigend durch ein anderes Verhalten ersetzt. Kommentar-Umschalten durch Comment.nvim ist eine separate Funktion. [Tasten](../../keymaps.lua), [Comment.nvim](../../plugins/comment.lua).
+
+[Quelldatei](../delete-comment.lua)

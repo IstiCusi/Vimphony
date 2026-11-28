@@ -1,0 +1,26 @@
+{
+  "arguments": [
+    "generate",
+    "--abi",
+    "15"
+  ],
+  "checks": [
+    "Downloaded, compiled and loaded latex"
+  ],
+  "notifications": [],
+  "functional_passed": true,
+  "known_upstream_deprecation": true,
+  "deprecation_trace": "stack traceback:\n\t/tmp/phonon-parser-install-ke9xweds/install.lua:17: in function 'deprecate'\n\tvim/_core/shared:1308: in function 'validate'\n\t.../plugins/nvim-treesitter/lua/nvim-treesitter/install.lua:93: in function <.../plugins/nvim-treesitter/lua/nvim-treesitter/install.lua:83>\n\t[C]: in function 'pcall'\n\t.../plugins/nvim-treesitter/lua/nvim-treesitter/install.lua:483: in function 'install_lang'\n\t.../plugins/nvim-treesitter/lua/nvim-treesitter/install.lua:552: in function 'run!'\n\t/tmp/phonon-parser-install-ke9xweds/install.lua:34: in function </tmp/phonon-parser-install-ke9xweds/install.lua:20>\n\t[C]: in function 'xpcall'\n\t/tmp/phonon-parser-install-ke9xweds/install.lua:20: in main chunk",
+  "messages": "Downloading tree-sitter-latex...\nCreating temporary directory\nExtracting tree-sitter-latex...\nGenerating source files from grammar.js...\nCompiling...\nTreesitter parser for latex has been installed",
+  "deprecations": [
+    [
+      "vim.validate{<table>}",
+      "vim.validate(<params>)",
+      "1.0"
+    ]
+  ],
+  "nvim": "0.12.6+v0.12.6",
+  "cli": "tree-sitter 0.26.3",
+  "deprecation_free": false,
+  "passed": true
+}

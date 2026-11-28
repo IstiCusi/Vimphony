@@ -1,0 +1,9 @@
+# tests/bootstrap.lua
+
+Prüfdatei: bootstrap.lua
+
+Isolierte Testumgebung. Fängt Meldungen und Deprecated-Aufrufe auf, deaktiviert Downloads während der Verhaltenstests und ersetzt ausdrücklich die nicht vorhandene Terminalgrafik, Zwischenablage und fremden Toolchains. Diese Ersetzungen gehören nur zum Test und werden nicht von init.lua geladen.
+
+Die Datei ist ein Entwicklungs- und Regressionswerkzeug. Sie wird nicht beim gewöhnlichen Neovim-Start ausgeführt. Aufruf und Voraussetzungen stehen in [tests/README.md](../README.md). Ergebnisse sind nur für den tatsächlich ausgeführten Editor- und Pluginstand gültig.
+
+[Quelldatei](../bootstrap.lua)

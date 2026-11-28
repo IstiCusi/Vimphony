@@ -1,0 +1,11 @@
+# lua/plugins/catppuccin.lua
+
+Zusätzlich verfügbares Farbschema
+
+Catppuccin wird unter dem ausdrücklich gesetzten Lazy-Namen catppuccin geführt und erhält priority=1000. Dieser Name ist auch für den Lockfile-Eintrag relevant.
+
+Die Spezifikation aktiviert keinen colorscheme-Befehl. Das Theme bleibt als vorhandene Auswahl erhalten. Eine kurze oder scheinbar passive Spezifikation ist kein Nachweis dafür, dass die Auswahl entbehrlich wäre.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../catppuccin.lua)

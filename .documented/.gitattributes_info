@@ -1,0 +1,10 @@
+# .gitattributes
+
+Einheitliche LF-Zeilenenden und unveränderte Behandlung von Binärdateien.
+
+Git erkennt Textdateien und verwendet LF-Zeilenenden. Bilder, PDFs, komprimierte
+Archive und Git-Bundles sind ausdrücklich binär. Das Vimphony-Bild wird dadurch
+nicht als Text normalisiert; seine hochgeladenen Bytes bleiben erhalten.
+
+- [Attribute](../.gitattributes)
+- [Repository-Wartung](../doc/guides/GIT.md)

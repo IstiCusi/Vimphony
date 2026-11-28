@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "actual": "306a05526ada86a7b30af95c5cc81ffba93fef97",
+  "expected": "306a05526ada86a7b30af95c5cc81ffba93fef97",
+  "messages": "",
+  "scope": "Real first-time Lazy bootstrap with minimal empty plugin spec; actual config.lazy module and lockfile"
+}

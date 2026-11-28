@@ -1,0 +1,13 @@
+# lua/plugins/mason.lua
+
+Programme für LSP, Formatierung und Linting
+
+Die drei Spezifikationen trennen Mason selbst, seine LSP-Zuordnung und die Installation weiterer Werkzeuge. Mason verwendet installations/mason im Neovim-Verzeichnis. Damit werden diese Downloads ebenso wie die Plugins an dem von dir gewünschten gemeinsamen Ort gehalten. Alte externe Mason-Installationen werden nicht gelöscht.
+
+Die ensure_installed-Listen nennen Server wie clangd, Pyright und Lua LS sowie Formatter und Linter wie Stylua, Black, clang-format und clang-tidy. automatic_enable=false verhindert eine zweite Aktivierung: config.lsp besitzt die Serverkonfiguration und berücksichtigt deine lokalen ZVM-/Pascal-Pfade. Das Vorhandensein eines Mason-Pakets allein aktiviert daher keinen zusätzlichen Server. Versionsbereich ^2.0.0 hält die API-Familie fest; die konkrete Revision steht in lazy-lock.json.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+Die C#-Pakete sind auf csharp-ls 0.16.0 und OmniSharp 1.39.15 festgelegt. Dein SDK 8.0.407 kann damit weiterverwendet werden. Ohne den ersten Pin wählt die Registry einen .NET-10-Server; ohne den zweiten fordert sie eine nicht vorhandene OmniSharp-Datei an. lazy-lock.json schützt diese externen Paketversionen nicht. Bereits installierte Pakete werden durch ensure_installed nicht heruntergestuft. Einzelheiten, Wiederholung und spätere Updates: [C#-Installation](../../../doc/guides/CSHARP.md).
+
+[Quelldatei](../mason.lua)

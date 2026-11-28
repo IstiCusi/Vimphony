@@ -1,0 +1,9 @@
+# doc/pdf/Neovim-Keybindings-Plugin-Cheatsheet-2026-11-22.pdf
+
+Druckbarer Tastenatlas: 49 Seiten mit Plugin-Übersicht, Grafiken und 753 erläuterten Einträgen.
+
+Der Tastenatlas beschreibt die persönliche Konfiguration zum 22.11.2026. Er enthält die 77 Plugins sowie Lazy selbst und erfasst alle 144 ausführbaren Einträge der zentralen Tastentabellen. Weitere Abschnitte erklären lokale Plugin-Belegungen, Modi, Voraussetzungen und Besonderheiten. Die Übersicht ordnet zehn Plugins pro Seite an; umfangreiche Belegungen erhalten zusätzliche Detailseiten. Inhaltsverzeichnis, Karten und PDF-Lesezeichen führen zu diesen Beschreibungen.
+
+Öffne die PDF in einem PDF-Betrachter zum Lesen oder Drucken. Sie enthält keine ausführbare Konfiguration. Änderungen an deinen Belegungen erfolgen weiterhin in lua/keymaps.lua; eine vorhandene PDF passt sich daran nicht selbst an. Die kurze Tastenreferenz findest du in [KEYS.md](../../guides/KEYS.md), den persönlichen Code in [keymaps.lua](../../../lua/keymaps.lua).
+
+[Quelldatei](../Neovim-Keybindings-Plugin-Cheatsheet-2026-11-22.pdf)

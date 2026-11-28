@@ -1,0 +1,7 @@
+# .stylua.toml
+
+Formatierungsregeln für Lua
+
+Diese Datei bestimmt die Style-Optionen von Stylua für die Konfiguration. Sie wird vom Formatter gelesen und nicht von Lua ausgeführt. Dadurch können Bearbeitungen denselben Einrückungs- und Zeilenstil verwenden. Der Formatteraufruf selbst bleibt in Conform beziehungsweise config.compat; Speichern allein startet ihn nicht.
+
+[Quelldatei](../.stylua.toml)

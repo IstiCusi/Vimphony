@@ -1,0 +1,11 @@
+# lua/plugins/cmake.lua
+
+CMake-Buildablauf
+
+cmake-tools verwendet das Programm cmake und Plenary. Der Build-Ordner heißt build, die Build-Art bleibt zur Auswahl offen. Beim Generieren wird CMAKE_EXPORT_COMPILE_COMMANDS aktiviert.
+
+Die dadurch erzeugte compile_commands.json ist für clangd und das Projektprofil von Clective nützlich, weil sie reale Compiler-Argumente enthält. Build-Optionen sind zunächst leer; die Konsole bleibt sichtbar und zehn Zeilen hoch. Weder Compiler noch SDK werden von dieser Spezifikation installiert.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../cmake.lua)

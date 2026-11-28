@@ -1,0 +1,377 @@
+{
+  "passed": true,
+  "checks": [
+    "Every prior file exists at its original or mapped new location; backup archive and lockfile are byte-identical",
+    "All executable configuration Lua files compile to identical stripped bytecode on both Neovim versions",
+    "Local Markdown links in guides, README and all external Docpair explanations resolve"
+  ],
+  "versions": {
+    "0.11.4": {
+      "actual": "0.11.4+gcec0ecabd8",
+      "unchanged_executable_lua_files": 77
+    },
+    "0.12.6": {
+      "actual": "0.12.6+v0.12.6",
+      "unchanged_executable_lua_files": 77
+    }
+  },
+  "original_files_preserved": 335,
+  "moved_files": [
+    {
+      "from": "docs/.documented/CLEANUP-AUDIT.md_info",
+      "to": "doc/guides/.documented/CLEANUP-AUDIT.md_info"
+    },
+    {
+      "from": "docs/.documented/CSHARP.md_info",
+      "to": "doc/guides/.documented/CSHARP.md_info"
+    },
+    {
+      "from": "docs/.documented/DATEIEN-DE.md_info",
+      "to": "doc/guides/.documented/DATEIEN-DE.md_info"
+    },
+    {
+      "from": "docs/.documented/KEYS.md_info",
+      "to": "doc/guides/.documented/KEYS.md_info"
+    },
+    {
+      "from": "docs/.documented/PLUGIN-QUELLEN.md_info",
+      "to": "doc/guides/.documented/PLUGIN-QUELLEN.md_info"
+    },
+    {
+      "from": "docs/.documented/REMOVED_FILES.md_info",
+      "to": "doc/guides/.documented/REMOVED_FILES.md_info"
+    },
+    {
+      "from": "docs/.documented/SICHERUNG-DE.md_info",
+      "to": "doc/guides/.documented/SICHERUNG-DE.md_info"
+    },
+    {
+      "from": "docs/.documented/VALIDATION.md_info",
+      "to": "doc/guides/.documented/VALIDATION.md_info"
+    },
+    {
+      "from": "docs/.documented/documentation-inventory.json_info",
+      "to": "doc/.documented/documentation-inventory.json_info"
+    },
+    {
+      "from": "docs/CLEANUP-AUDIT.md",
+      "to": "doc/guides/CLEANUP-AUDIT.md"
+    },
+    {
+      "from": "docs/CSHARP.md",
+      "to": "doc/guides/CSHARP.md"
+    },
+    {
+      "from": "docs/DATEIEN-DE.md",
+      "to": "doc/guides/DATEIEN-DE.md"
+    },
+    {
+      "from": "docs/KEYS.md",
+      "to": "doc/guides/KEYS.md"
+    },
+    {
+      "from": "docs/PLUGIN-QUELLEN.md",
+      "to": "doc/guides/PLUGIN-QUELLEN.md"
+    },
+    {
+      "from": "docs/REMOVED_FILES.md",
+      "to": "doc/guides/REMOVED_FILES.md"
+    },
+    {
+      "from": "docs/SICHERUNG-DE.md",
+      "to": "doc/guides/SICHERUNG-DE.md"
+    },
+    {
+      "from": "docs/VALIDATION.md",
+      "to": "doc/guides/VALIDATION.md"
+    },
+    {
+      "from": "docs/documentation-inventory.json",
+      "to": "doc/documentation-inventory.json"
+    },
+    {
+      "from": "docs/licenses/.documented/toggle-lsp-diagnostics.LICENSE_info",
+      "to": "doc/licenses/.documented/toggle-lsp-diagnostics.LICENSE_info"
+    },
+    {
+      "from": "docs/licenses/toggle-lsp-diagnostics.LICENSE",
+      "to": "doc/licenses/toggle-lsp-diagnostics.LICENSE"
+    },
+    {
+      "from": "docs/test-results/.documented/archive-verification.json_info",
+      "to": "tests/results/.documented/archive-verification.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/bootstrap-install.json_info",
+      "to": "tests/results/.documented/bootstrap-install.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/csharp-0.11.4.json_info",
+      "to": "tests/results/.documented/csharp-0.11.4.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/csharp-0.12.6.json_info",
+      "to": "tests/results/.documented/csharp-0.12.6.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/csharp-sdk8-counterexample.json_info",
+      "to": "tests/results/.documented/csharp-sdk8-counterexample.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/docpair-navigation-0.11.4.json_info",
+      "to": "tests/results/.documented/docpair-navigation-0.11.4.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/docpair-navigation-0.12.6.json_info",
+      "to": "tests/results/.documented/docpair-navigation-0.12.6.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/documentation-0.11.4.json_info",
+      "to": "tests/results/.documented/documentation-0.11.4.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/documentation-0.12.6.json_info",
+      "to": "tests/results/.documented/documentation-0.12.6.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/final-0.11.4.json_info",
+      "to": "tests/results/.documented/final-0.11.4.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/final-0.12.6.json_info",
+      "to": "tests/results/.documented/final-0.12.6.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/generator-fix-necessity.json_info",
+      "to": "tests/results/.documented/generator-fix-necessity.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/help-0.11.4.json_info",
+      "to": "tests/results/.documented/help-0.11.4.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/help-0.12.6.json_info",
+      "to": "tests/results/.documented/help-0.12.6.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/parser-0.11.4.json_info",
+      "to": "tests/results/.documented/parser-0.11.4.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/parser-0.12.6.json_info",
+      "to": "tests/results/.documented/parser-0.12.6.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/personal_contract-0.11.4.json_info",
+      "to": "tests/results/.documented/personal_contract-0.11.4.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/personal_contract-0.12.6.json_info",
+      "to": "tests/results/.documented/personal_contract-0.12.6.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/plugin-management.json_info",
+      "to": "tests/results/.documented/plugin-management.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/plugin-revisions.json_info",
+      "to": "tests/results/.documented/plugin-revisions.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/preservation.json_info",
+      "to": "tests/results/.documented/preservation.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/run-0.11.4.json_info",
+      "to": "tests/results/.documented/run-0.11.4.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/run-0.12.6.json_info",
+      "to": "tests/results/.documented/run-0.12.6.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/suite-summary.json_info",
+      "to": "tests/results/.documented/suite-summary.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/syntax-0.11.4.json_info",
+      "to": "tests/results/.documented/syntax-0.11.4.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/syntax-0.12.6.json_info",
+      "to": "tests/results/.documented/syntax-0.12.6.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/tui-0.11.4.json_info",
+      "to": "tests/results/.documented/tui-0.11.4.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/tui-0.12.6.json_info",
+      "to": "tests/results/.documented/tui-0.12.6.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/which_key-0.11.4.json_info",
+      "to": "tests/results/.documented/which_key-0.11.4.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/which_key-0.12.6.json_info",
+      "to": "tests/results/.documented/which_key-0.12.6.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/zoxide-0.11.4.json_info",
+      "to": "tests/results/.documented/zoxide-0.11.4.json_info"
+    },
+    {
+      "from": "docs/test-results/.documented/zoxide-0.12.6.json_info",
+      "to": "tests/results/.documented/zoxide-0.12.6.json_info"
+    },
+    {
+      "from": "docs/test-results/archive-verification.json",
+      "to": "tests/results/archive-verification.json"
+    },
+    {
+      "from": "docs/test-results/bootstrap-install.json",
+      "to": "tests/results/bootstrap-install.json"
+    },
+    {
+      "from": "docs/test-results/csharp-0.11.4.json",
+      "to": "tests/results/csharp-0.11.4.json"
+    },
+    {
+      "from": "docs/test-results/csharp-0.12.6.json",
+      "to": "tests/results/csharp-0.12.6.json"
+    },
+    {
+      "from": "docs/test-results/csharp-sdk8-counterexample.json",
+      "to": "tests/results/csharp-sdk8-counterexample.json"
+    },
+    {
+      "from": "docs/test-results/docpair-navigation-0.11.4.json",
+      "to": "tests/results/docpair-navigation-0.11.4.json"
+    },
+    {
+      "from": "docs/test-results/docpair-navigation-0.12.6.json",
+      "to": "tests/results/docpair-navigation-0.12.6.json"
+    },
+    {
+      "from": "docs/test-results/documentation-0.11.4.json",
+      "to": "tests/results/documentation-0.11.4.json"
+    },
+    {
+      "from": "docs/test-results/documentation-0.12.6.json",
+      "to": "tests/results/documentation-0.12.6.json"
+    },
+    {
+      "from": "docs/test-results/final-0.11.4.json",
+      "to": "tests/results/final-0.11.4.json"
+    },
+    {
+      "from": "docs/test-results/final-0.12.6.json",
+      "to": "tests/results/final-0.12.6.json"
+    },
+    {
+      "from": "docs/test-results/generator-fix-necessity.json",
+      "to": "tests/results/generator-fix-necessity.json"
+    },
+    {
+      "from": "docs/test-results/help-0.11.4.json",
+      "to": "tests/results/help-0.11.4.json"
+    },
+    {
+      "from": "docs/test-results/help-0.12.6.json",
+      "to": "tests/results/help-0.12.6.json"
+    },
+    {
+      "from": "docs/test-results/parser-0.11.4.json",
+      "to": "tests/results/parser-0.11.4.json"
+    },
+    {
+      "from": "docs/test-results/parser-0.12.6.json",
+      "to": "tests/results/parser-0.12.6.json"
+    },
+    {
+      "from": "docs/test-results/personal_contract-0.11.4.json",
+      "to": "tests/results/personal_contract-0.11.4.json"
+    },
+    {
+      "from": "docs/test-results/personal_contract-0.12.6.json",
+      "to": "tests/results/personal_contract-0.12.6.json"
+    },
+    {
+      "from": "docs/test-results/plugin-management.json",
+      "to": "tests/results/plugin-management.json"
+    },
+    {
+      "from": "docs/test-results/plugin-revisions.json",
+      "to": "tests/results/plugin-revisions.json"
+    },
+    {
+      "from": "docs/test-results/preservation.json",
+      "to": "tests/results/preservation.json"
+    },
+    {
+      "from": "docs/test-results/run-0.11.4.json",
+      "to": "tests/results/run-0.11.4.json"
+    },
+    {
+      "from": "docs/test-results/run-0.12.6.json",
+      "to": "tests/results/run-0.12.6.json"
+    },
+    {
+      "from": "docs/test-results/suite-summary.json",
+      "to": "tests/results/suite-summary.json"
+    },
+    {
+      "from": "docs/test-results/syntax-0.11.4.json",
+      "to": "tests/results/syntax-0.11.4.json"
+    },
+    {
+      "from": "docs/test-results/syntax-0.12.6.json",
+      "to": "tests/results/syntax-0.12.6.json"
+    },
+    {
+      "from": "docs/test-results/tui-0.11.4.json",
+      "to": "tests/results/tui-0.11.4.json"
+    },
+    {
+      "from": "docs/test-results/tui-0.12.6.json",
+      "to": "tests/results/tui-0.12.6.json"
+    },
+    {
+      "from": "docs/test-results/which_key-0.11.4.json",
+      "to": "tests/results/which_key-0.11.4.json"
+    },
+    {
+      "from": "docs/test-results/which_key-0.12.6.json",
+      "to": "tests/results/which_key-0.12.6.json"
+    },
+    {
+      "from": "docs/test-results/zoxide-0.11.4.json",
+      "to": "tests/results/zoxide-0.11.4.json"
+    },
+    {
+      "from": "docs/test-results/zoxide-0.12.6.json",
+      "to": "tests/results/zoxide-0.12.6.json"
+    }
+  ],
+  "inner_archive_sha256": "9970d9481afb320cf1309be874cfc519b27e0990ac4107b0a1f71cb8e20bad16",
+  "lockfile_unchanged": true,
+  "local_markdown_links_checked": 769,
+  "fresh_tests": [
+    "documentation-0.11.4",
+    "documentation-0.12.6",
+    "help-0.11.4",
+    "help-0.12.6"
+  ],
+  "pdf_sha256": "b5b98d89c71e06923a9e8a007f61aa8b94b09ea4b853f4c9790a70095e559774",
+  "pdf_check": {
+    "pages": 49,
+    "plugins_in_atlas": 78,
+    "rows_verified": 753,
+    "central_table_entries": 144,
+    "central_entries_covered": 144,
+    "links_verified": 161,
+    "errors": [],
+    "visual_review": "All pages rendered as PNG; typography, columns, keycaps, diagrams and continuation headings inspected."
+  }
+}

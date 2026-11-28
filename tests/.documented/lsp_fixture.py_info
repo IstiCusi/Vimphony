@@ -1,0 +1,9 @@
+# tests/lsp_fixture.py
+
+Prüfdatei: lsp_fixture.py
+
+Kleiner kontrollierter LSP-Protokollpartner für Tests. Meldet bestimmte Fähigkeiten und unterstützt das Prüfen von Attach/Detach mit mehreren Clients. Er ist kein Ersatz für einen installierten Java-Language-Server im produktiven Setup.
+
+Die Datei ist ein Entwicklungs- und Regressionswerkzeug. Sie wird nicht beim gewöhnlichen Neovim-Start ausgeführt. Aufruf und Voraussetzungen stehen in [tests/README.md](../README.md). Ergebnisse sind nur für den tatsächlich ausgeführten Editor- und Pluginstand gültig.
+
+[Quelldatei](../lsp_fixture.py)

@@ -1,0 +1,11 @@
+# lua/plugins/surround.lua
+
+Umgebende Klammern und Zeichen bearbeiten
+
+nvim-surround erhält seine eigenen Standardbelegungen nicht zusätzlich: nvim_surround_no_mappings wird schon vor dem Laden gesetzt. Die persönliche Tabelle aus keymaps.surround übernimmt die Auswahl.
+
+Space ss arbeitet mit einer Bewegung, Space sl mit der aktuellen Zeile, Space sc ändert eine Umgebung und Space sd entfernt sie. Beispielsweise setzt Space sl mit anschließendem ) Klammern um die aktuelle Zeile. Die version-Angabe wählt eine veröffentlichte Version; lazy-lock.json fixiert den tatsächlich verwendeten Commit.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../surround.lua)

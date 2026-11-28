@@ -1,0 +1,124 @@
+
+@document.meta
+authors: phonon
+date: 2025-07-27
+tangle: {
+    languages: {
+    zig: ./main_test.zig
+    }
+    scope: all
+}
+@end
+
+* TheGame implementation using the rayzision library
+
+** Imports 
+This Neorg document explains a Zig + raylib program using inline documentation.
+
+@code zig
+const rl = @import("raylib");
+const std = @import("std");
+const rz = @import("rayzision");
+@end
+
+This imports the raylib Zig binding/module under the alias `rl`. Used to access all raylib functions.
+
+Imports Zig’s standard library, required for logging, printing, memory allocation, etc.
+
+@code zig
+@end
+Presumably a custom or third-party module providing additional rendering or raycasting functionality.
+
+@code zig
+pub const log_level: std.log.Level = .info;
+@end
+Sets the global log level to `info` — enables printing messages of info-level and above.
+
+@code zig
+pub fn main() anyerror!void {
+@end
+Entry point of the application. Declares that the function may return any error, or nothing (`void`).
+
+@code zig
+    rl.initWindow(800, 600, "temp");
+    defer rl.closeWindow();
+@end
+Creates a window of size 800×600 and ensures it will be closed at the end via `defer`.
+
+@code zig
+    rl.initAudioDevice();
+    defer rl.closeAudioDevice();
+@end
+Initializes the audio subsystem and schedules it to close on exit.
+
+@code zig
+    const xm_data = @embedFile("./assets/sound.xm");
+    std.debug.print("xm_data len = {}\n", .{xm_data.len});
+@end
+Embeds a sound module file into the binary and prints its length.
+
+@code zig
+    const mod = try rl.loadMusicStreamFromMemory(".xm", xm_data);
+    rl.playMusicStream(mod);
+@end
+Loads the embedded audio module into a stream and begins playback.
+
+@code zig
+    const monitorIndex:  i32 = rl.getCurrentMonitor();
+    const monitorWidth:  i32 = rl.getMonitorWidth(monitorIndex);
+    const monitorHeight: i32 = rl.getMonitorHeight(monitorIndex);
+@end
+Retrieves current monitor index and its width and height.
+
+@code zig
+    const w_f: f64 = @floatFromInt(monitorWidth);
+    const h_f: f64 = @floatFromInt(monitorHeight);
+@end
+Converts monitor width and height from integer to float for scaling.
+
+@code zig
+    const screenWidth: i32 = @intFromFloat(w_f * 0.800);
+    const screenHeight: i32 = @intFromFloat(h_f * 0.800);
+@end
+Computes 80% of the monitor size and converts it back to integer screen dimensions.
+
+@code zig
+    std.debug.print("{d} x {d}\n", .{ screenWidth, screenHeight });
+@end
+Prints the calculated screen resolution.
+
+@code zig
+    rl.setWindowSize(screenWidth, screenHeight);
+    rl.setWindowTitle("raylib-zig [core] example - basic window");
+@end
+Applies the computed resolution and sets the window title.
+
+@code zig
+    const x: i32 = @divTrunc(monitorWidth - screenWidth, 2);
+    const y: i32 = @divTrunc(monitorHeight - screenHeight, 2);
+    rl.setWindowPosition(x, y);
+@end
+Centers the window on the screen using integer division.
+
+@code zig
+    rl.setTargetFPS(60);
+@end
+Sets the target frame rate to 60 FPS for smooth rendering.
+
+@code zig
+    while (!rl.windowShouldClose()) {
+        rl.updateMusicStream(mod);
+        rl.beginDrawing();
+        defer rl.endDrawing();
+        rl.clearBackground(rl.Color.black);
+    }
+}
+@end
+Main application loop: checks for window close, updates music, starts and ends drawing, and clears screen to black.
+"""
+
+with open(norg_file_path, "w") as f:
+    f.write(documented_zig_norg)
+
+norg_file_path
+

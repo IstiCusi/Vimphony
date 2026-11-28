@@ -1,0 +1,9 @@
+# tests/final_regression.py
+
+Externe Notizen und erhaltene Diagnosefunktionen gemeinsam testen
+
+Dieser Integrationstest startet das vollständige Setup mit der isolierten Testumgebung. Er drückt Space nd, prüft Symbole und erhaltene Diagnosedaten, ruft alle vier Ex-Befehle und acht Plug-Ziele auf und kontrolliert den alten Modulimport.
+
+Temporäre Lua-Dateien mit externen Notizen werden angelegt. Space pp muss Notes wählen, ein Speichern dort darf die Quelldatei nicht ändern. gx sowie Zurück/Vorwärts müssen Quelle und Notiz gemeinsam wechseln. Eine Datei ohne Sidecar behält Text. Anschließend öffnet der Test die wirkliche keymaps.lua mit ihrer Notiz. Er exportiert außerdem Lazy's tatsächlich aufgelöste Quellliste für die getrennte Git-Verwaltungsprüfung.
+
+[Quelldatei](../final_regression.py)

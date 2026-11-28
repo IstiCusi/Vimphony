@@ -1,0 +1,11 @@
+# lua/plugins/c64.lua
+
+Zusätzliches C64-Farbschema
+
+Diese Spezifikation hält tssm/c64-vim-color-scheme als bisherige Farbauswahl verfügbar. Es werden keine eigenen Optionen oder Belegungen gesetzt.
+
+Das Theme hat mit KickAssembler und den Clective-C64-Includes keine technische Kopplung. Seine Installation allein verändert deshalb weder Compilerpfade noch das aktive SDK. Die tatsächliche Aktivierung eines Farbschemas erfolgt durch einen colorscheme-Aufruf.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../c64.lua)

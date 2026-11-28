@@ -1,0 +1,9 @@
+# doc/guides/CSHARP.md
+
+C#-Installation mit deinem .NET-SDK 8
+
+Erklärt den SDK-Konflikt von csharp-ls und die falsche OmniSharp-Release-URL, die beiden ausdrücklichen Versionspins, den Installationsort und die Wiederholung mit Mason. Die Pflegehinweise unterscheiden Lazy-Pluginstände von externen Sprachserverpaketen. Der Prüfbericht nennt echte Servertests und deren Systemgrenzen. Auch die intern noch nicht implementierte NuGet-Versionsabfrage in Mason wird als nicht abbrechender Loghinweis erklärt.
+
+[Hintergrund und Benutzung](../CSHARP.md)
+
+[Quelldatei](../CSHARP.md)

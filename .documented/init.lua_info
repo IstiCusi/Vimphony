@@ -1,0 +1,11 @@
+# init.lua
+
+Einstieg und Reihenfolge des gesamten Setups
+
+Neovim liest diese Datei beim Start. Zuerst prüft config.compat die Mindestversion 0.11.4. Danach setzt config.options unter anderem die Leertaste als Leader. Erst anschließend registriert keymaps die persönlichen Tastenkombinationen. Diese Reihenfolge ist wichtig: <leader> wird beim Anlegen einer Belegung aufgelöst. Ein später gesetzter Leader würde bestehende Belegungen nicht nachträglich korrigieren.
+
+config.diagnostics.setup() erhält die persönlichen Diagnostik-Schalter und den bisherigen AUS-Startzustand. Danach installiert beziehungsweise lädt config.lazy die Plugins. Die nachfolgenden Module ergänzen eigene Befehle, Projektmetadaten, AnyZig-Verweise, Suchpfade und den Scratch-Puffer. Beim Start ohne Dateinamen öffnet config.scratch die vorhandene SCRATCH.md. Auf der Linux-Textkonsole wird das eingebaute Farbschema blue gewählt; im normalen Terminal bleibt die sonstige Farbkonfiguration wirksam.
+
+Hier gehören die Startreihenfolge und wenige übergreifende Entscheidungen hin. Plugin-Optionen stehen in lua/plugins, Tasten in lua/keymaps.lua. Ein weiteres require sollte nur ergänzt werden, wenn das Modul beim Start tatsächlich etwas registrieren muss. Beispiel: [Tasten und Kontexte](../lua/keymaps.lua), [Plugin-Verwaltung](../lua/config/lazy.lua), [Versionsanpassungen](../lua/config/compat.lua).
+
+[Quelldatei](../init.lua)

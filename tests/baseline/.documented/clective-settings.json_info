@@ -1,0 +1,9 @@
+# tests/baseline/clective-settings.json
+
+Prüfdatei: baseline/clective-settings.json
+
+Eingefrorene persönliche Clective-Einstellungen aus dem Original. Die Regression vergleicht Sprachen, SDK-Pfade und Discovery-/Build-Regeln hiermit. Änderungen hier würden die Vergleichsgrundlage ändern und benötigen eine bewusst geänderte Anforderung.
+
+Die Datei ist ein Entwicklungs- und Regressionswerkzeug. Sie wird nicht beim gewöhnlichen Neovim-Start ausgeführt. Aufruf und Voraussetzungen stehen in [tests/README.md](../../README.md). Ergebnisse sind nur für den tatsächlich ausgeführten Editor- und Pluginstand gültig.
+
+[Quelldatei](../clective-settings.json)

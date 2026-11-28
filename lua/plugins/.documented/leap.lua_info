@@ -1,0 +1,11 @@
+# lua/plugins/leap.lua
+
+Sprünge zu sichtbaren Zielen
+
+Leap wird von https://codeberg.org/andyg/leap.nvim bezogen. Das ist eine durch Lazy verwaltete entfernte Quelle, jedoch keine GitHub-Adresse. Der lokale Installationsname bleibt leap.nvim.
+
+Space Space ruft über die zentralen Belegungen das Plug-Ziel des Plugins in den vorgesehenen Modi auf. lazy=false hält die Sprungfunktion beim Start bereit. Ein Wechsel zu einem GitHub-Spiegel muss gegen denselben benötigten Commit geprüft werden, damit sich die Quelle nicht zugleich unbeabsichtigt inhaltlich ändert.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../leap.lua)

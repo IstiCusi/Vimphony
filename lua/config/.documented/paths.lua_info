@@ -1,0 +1,9 @@
+# lua/config/paths.lua
+
+Dateisuche für Python und Lua
+
+python_executable() bevorzugt VIRTUAL_ENV/bin/python und sucht andernfalls python beziehungsweise python3 in PATH. Nur eine ausführbare Datei wird zurückgegeben. python(buffer) fragt sys.path dieses Interpreters per JSON ab und schreibt die gefundenen Verzeichnisse in die lokale path-Option des angegebenen Puffers. Leerzeichen, Kommata und Backslashes werden für die Option maskiert. suffixesadd wird auf .py gesetzt.
+
+setup() registriert FileType-Ereignisse. Für Lua wird rekursiv im aktuellen Verzeichnis und unter dem lua-Verzeichnis dieser Konfiguration gesucht; .lua und /init.lua ergänzen mögliche Modulnamen. Diese Einstellungen helfen gf bei Dateisuche, ersetzen aber keine semantische LSP-Definitionensuche. venv-selector ruft python() nach einem Umgebungswechsel erneut auf. [Umgebungsauswahl](../../plugins/venv-selector.lua), [Dokumentation](../help.lua).
+
+[Quelldatei](../paths.lua)

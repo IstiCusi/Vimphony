@@ -1,0 +1,11 @@
+# lua/plugins/whichkey.lua
+
+Sichtbare Hilfe zu begonnenen Tastenkombinationen
+
+Which-Key wird beim VeryLazy-Ereignis geladen. Gruppen und Symbolregeln stammen vollständig aus keymaps.groups und keymaps.which_key_icons. Die angezeigten Beschreibungen bleiben Englisch, während die Erläuterung der Konfiguration Deutsch ist.
+
+Diese Spezifikation legt keine zweite Tastensammlung an. Besonders bei Docpair und beim LSP-Anhängen muss das Menü die tatsächlich wirksamen lokalen Belegungen erkennen. Der begrenzte Cache-Refresh in config.compat und die Popup-Tests behandeln den beobachteten Fall, dass Space erst nach einem Fensterwechsel reagierte. Ein fehlendes Symbol kann außerdem an der Terminalschrift liegen; die Symboldefinitionen werden beim Cleanup nicht entfernt.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../whichkey.lua)

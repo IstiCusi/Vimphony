@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": [
+    "Actual Space/p/m with 750 ms pauses works on first source entry",
+    "Ctrl-L/Ctrl-H and paused leader work in both Docpair windows",
+    "C/Java buffer switches and repeated Docpair opening preserve context and triggers",
+    "Literal terminal F1 opens the guide from Docpair and q returns to its source",
+    "Literal K opens real clangd documentation, focuses it on repeat and closes with q"
+  ]
+}

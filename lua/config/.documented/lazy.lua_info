@@ -1,0 +1,11 @@
+# lua/config/lazy.lua
+
+Plugin-Download und Installationsort
+
+Dieses Modul hält die Installation bewusst im nvim-Verzeichnis: stdpath('config') .. '/installations/plugins'. Fehlt Lazy, wird dessen stable-Branch geklont; bei einem fehlgeschlagenen Git-Aufruf erscheint die tatsächliche Ausgabe als Fehler. Nach dem Klonen wird die konkrete Lazy-Revision aus lazy-lock.json geholt und ausgecheckt. Damit kann ein inzwischen verschobenes stable-Tag den getesteten Pluginmanager nicht unbemerkt ersetzen. Erst danach wird Lazy in den Runtimepath aufgenommen.
+
+Lazy importiert die Spezifikationen aus lua/plugins. Die Lockdatei liegt direkt im Konfigurationsroot. Bei fehlenden Plugins berücksichtigt Lazy den gesperrten Commitstand; :Lazy restore stellt ihn für vorhandene saubere Installationen her. :Lazy update verändert diesen Stand und erfordert neue Tests.
+
+Der Update-Checker bleibt aktiv, seine Zusatzbenachrichtigungen und die Meldung bei Konfigurationsänderungen bleiben wie zuvor ausgeschaltet. Laufzeitfehler werden damit nicht unterdrückt. Keine Spezifikation benötigt mehr eine lokal veränderte Fremdplugin-Arbeitskopie. [Quellen](../../../doc/guides/PLUGIN-QUELLEN.md), [Installation](../../../INSTALL.md).
+
+[Quelldatei](../lazy.lua)

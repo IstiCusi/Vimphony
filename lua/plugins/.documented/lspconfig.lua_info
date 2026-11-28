@@ -1,0 +1,11 @@
+# lua/plugins/lspconfig.lua
+
+Serverdefinitionen und zentrale LSP-Aktivierung
+
+nvim-lspconfig liefert die Serverdefinitionen. Die Konfiguration wird vor dem Lesen beziehungsweise Anlegen einer Datei geladen und hängt von cmp-nvim-lsp, Mason und der Unterstützung für LSP-Dateioperationen ab.
+
+Die eigentliche Aktivierung geschieht genau einmal in config.lsp.setup() über vim.lsp.config und vim.lsp.enable. Diese Spezifikation enthält deshalb keine zweite Liste einzelner setup-Aufrufe. Befehle für Definitionen, Symbole und Umbenennen werden erst bei geeigneten Serverfähigkeiten pufferlokal angeboten. Bei Problemen zuerst den tatsächlichen Serverpfad und dessen Root-Erkennung untersuchen, nicht zusätzliche globale Belegungen anlegen.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../lspconfig.lua)

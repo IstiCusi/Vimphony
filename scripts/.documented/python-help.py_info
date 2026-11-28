@@ -1,0 +1,9 @@
+# scripts/python-help.py
+
+Lokale Python-Dokumentation ohne Ausführen der bearbeiteten Datei
+
+config.help startet diesen Helfer mit dem gewählten Python-Interpreter und liefert Symbol, Zeile und aktuellen Quelltext als JSON auf stdin. Der Helfer untersucht Syntax und Namenszuordnungen, löst dokumentierbare Objekte auf und liefert Text oder eine Fehlermeldung wieder als JSON. Die geöffnete Quelldatei wird nicht als Programm ausgeführt; beim Auflösen fremder installierter Module kann deren regulärer Import jedoch Initialisierungscode ausführen.
+
+So bleiben Standardbibliotheks- und Umgebungsdokumentation auch ohne Python-LSP nutzbar. Fehler bei Auflösung, fehlende Pakete und verschiedene Interpreter sind zu unterscheiden. tests/python_help.py enthält gezielte Resolver-Fälle einschließlich Quelltext, der nicht ausgeführt werden darf. Den Helfer nicht durch einen einfachen Aufruf der geöffneten Datei ersetzen. [Aufrufer](../../lua/config/help.lua), [Tests](../../tests/python_help.py).
+
+[Quelldatei](../python-help.py)

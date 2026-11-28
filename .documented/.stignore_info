@@ -1,0 +1,7 @@
+# .stignore
+
+Bisheriger Syncthing-Ausschluss
+
+Die Regel ./installations lässt die Installationen bei der vorhandenen Syncthing-Konfiguration aus. Das ist unabhängig von .gitignore und Lazy. Der Inhalt bleibt als persönliche Synchronisierungseinstellung bestehen; das Paket ändert keine Syncthing-Verbindung auf deinem Rechner.
+
+[Quelldatei](../.stignore)

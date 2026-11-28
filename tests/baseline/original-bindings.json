@@ -1,0 +1,1152 @@
+{
+  "commit": "0e9d664",
+  "groups": [
+    {
+      "1": "<leader><leader>",
+      "icon": "🦘",
+      "desc": "Leap"
+    },
+    {
+      "1": "<leader>G",
+      "icon": "🗑️",
+      "desc": "Empty Buffer"
+    },
+    {
+      "1": "<leader>m",
+      "icon": "🔳",
+      "desc": "Maximize/minimize a split"
+    },
+    {
+      "1": "<leader>t",
+      "desc": "Tabs"
+    },
+    {
+      "1": "<leader>f",
+      "desc": "Telescope"
+    },
+    {
+      "1": "<leader>-",
+      "icon": "🛢️",
+      "desc": "Open Oil As Split"
+    },
+    {
+      "1": "<leader>e",
+      "icon": "📂",
+      "desc": "Explorer"
+    },
+    {
+      "1": "<leader>w",
+      "icon": "💾",
+      "desc": "Session"
+    },
+    {
+      "1": "<leader>n",
+      "icon": "⏻",
+      "desc": "Switch On/Off"
+    },
+    {
+      "1": "<leader>s",
+      "icon": "🌀",
+      "desc": "Surround"
+    },
+    {
+      "1": "<leader>x",
+      "icon": "⚠️",
+      "desc": "trouble"
+    },
+    {
+      "1": "<leader>c",
+      "icon": "🩹",
+      "desc": "Correct"
+    },
+    {
+      "1": "<leader>c",
+      "icon": "🩹",
+      "desc": "Correct"
+    },
+    {
+      "1": "<leader>r",
+      "icon": "🔨",
+      "desc": "Refactoring"
+    },
+    {
+      "1": "gr",
+      "icon": "🔍",
+      "desc": "LSP Symbol Actions"
+    },
+    {
+      "1": "gra",
+      "icon": "🛠️",
+      "desc": "Code Action"
+    },
+    {
+      "1": "gri",
+      "icon": "🚀",
+      "desc": "Go to Implementation"
+    },
+    {
+      "1": "grn",
+      "icon": "✏️",
+      "desc": "Rename Symbol"
+    },
+    {
+      "1": "grr",
+      "icon": "🔗",
+      "desc": "Find References"
+    },
+    {
+      "1": "<leader>h",
+      "icon": "🌱",
+      "desc": "git"
+    },
+    {
+      "1": "<leader>o",
+      "2": "neorg",
+      "icon": "🗒️",
+      "desc": "neorg"
+    },
+    {
+      "1": "ga",
+      "icon": "📏"
+    },
+    {
+      "1": "<leader>p",
+      "group": "Docpair",
+      "icon": "📖"
+    }
+  ],
+  "selection": {
+    "init_selection": "<C-space>",
+    "node_decremental": "<bs>",
+    "node_incremental": "<C-space>",
+    "scope_incremental": false
+  },
+  "vm": {
+    "Find Subword Under": "<A-d>",
+    "Find Under": "<A-d>"
+  },
+  "surround": {
+    "normal_cur": "<leader>sc",
+    "change": "<leader>sc",
+    "delete": "<leader>sd",
+    "visual": "<leader>sv",
+    "visual_line": "<leader>sl",
+    "insert_line": false,
+    "normal": "<leader>ss",
+    "insert": false
+  },
+  "entries": [
+    {
+      "context": "global",
+      "mode": "n",
+      "rhs": "ZQ",
+      "lhs": "ZX"
+    },
+    {
+      "description": "Close window and buffer",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>bd<CR>",
+      "lhs": "<C-c>"
+    },
+    {
+      "description": "Close window and buffer",
+      "context": "global",
+      "mode": "t",
+      "rhs": "<cmd>bd!<CR>",
+      "lhs": "<C-c>"
+    },
+    {
+      "description": "Normal Terminal",
+      "context": "global",
+      "mode": "n",
+      "rhs": ":terminal<CR>",
+      "lhs": "<leader>nt"
+    },
+    {
+      "description": "Toggle Terminal",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>ToggleTerm<cr>",
+      "lhs": "<leader>tt"
+    },
+    {
+      "description": "Leap",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<Plug>(leap)",
+      "lhs": "<leader><leader>"
+    },
+    {
+      "description": "Leap",
+      "context": "global",
+      "mode": "x",
+      "rhs": "<Plug>(leap)",
+      "lhs": "<leader><leader>"
+    },
+    {
+      "description": "Leap",
+      "context": "global",
+      "mode": "o",
+      "rhs": "<Plug>(leap)",
+      "lhs": "<leader><leader>"
+    },
+    {
+      "context": "global",
+      "mode": "n",
+      "rhs": "gg\"_dG",
+      "lhs": "<leader>GG"
+    },
+    {
+      "description": "Enter command mode (CMD) with ;",
+      "context": "global",
+      "mode": "n",
+      "rhs": ":",
+      "lhs": ";"
+    },
+    {
+      "description": "Exit insert mode by typing 'jk'",
+      "context": "global",
+      "mode": "i",
+      "rhs": "<ESC>",
+      "lhs": "jk"
+    },
+    {
+      "description": "Exit insert mode by typing 'jj'",
+      "context": "global",
+      "mode": "i",
+      "rhs": "<ESC>",
+      "lhs": "jj"
+    },
+    {
+      "description": "Exit terminal mode with ESC",
+      "context": "global",
+      "mode": "t",
+      "rhs": "<C-\\><C-n>",
+      "lhs": "<Esc>"
+    },
+    {
+      "description": "Exit terminal mode by typing 'jj'",
+      "context": "global",
+      "mode": "t",
+      "rhs": "<C-\\><C-n>",
+      "lhs": "jj"
+    },
+    {
+      "description": "Jump to previous buffer",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>bp<CR>",
+      "lhs": "<leader><S-Tab>"
+    },
+    {
+      "description": "Jump to next buffer",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>bn<CR>",
+      "lhs": "<leader><Tab>"
+    },
+    {
+      "description": "Jump to previous tab",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>tabp<CR>",
+      "lhs": "<S-Tab>"
+    },
+    {
+      "description": "Jump to next tab",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>tabn<CR>",
+      "lhs": "<Tab>"
+    },
+    {
+      "description": "Open new tab",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>tabnew<CR>",
+      "lhs": "<leader>to"
+    },
+    {
+      "description": "Close current tab",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>tabclose<CR>",
+      "lhs": "<leader>tc"
+    },
+    {
+      "description": "Open in new tab",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>tf"
+    },
+    {
+      "description": "Search Man Pages",
+      "context": "global",
+      "mode": "n",
+      "rhs": ":lua SearchManPageForCurrentWord()<CR>",
+      "lhs": "<leader>fm"
+    },
+    {
+      "description": "Open Oil",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "-"
+    },
+    {
+      "description": "Open Oil As Split",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>-"
+    },
+    {
+      "description": "Toggle file explorer",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>NvimTreeToggle<CR>",
+      "lhs": "<leader>ee"
+    },
+    {
+      "description": "Switch on/off indent lines",
+      "context": "global",
+      "mode": "n",
+      "rhs": ":IBLToggle<CR>",
+      "lhs": "<leader>nl"
+    },
+    {
+      "description": "Switch on/off highlight",
+      "context": "global",
+      "mode": "n",
+      "rhs": ":lua ToggleHlsearch()<CR>",
+      "lhs": "<leader>nh"
+    },
+    {
+      "description": "Add \\n",
+      "context": "global",
+      "mode": "n",
+      "rhs": "f\"i\\n<ESC>",
+      "lhs": "<leader>nn"
+    },
+    {
+      "description": "Toggle Folding",
+      "context": "global",
+      "mode": "n",
+      "rhs": ":set foldenable!<CR>",
+      "lhs": "<leader>nz"
+    },
+    {
+      "description": "Toggle Diagnostics",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>nd"
+    },
+    {
+      "context": "global",
+      "mode": "n",
+      "rhs": "<Plug>(nvim-surround-normal)",
+      "lhs": "<leader>ss"
+    },
+    {
+      "context": "global",
+      "mode": "n",
+      "rhs": "<Plug>(nvim-surround-normal-cur)",
+      "lhs": "<leader>sc"
+    },
+    {
+      "context": "global",
+      "mode": "x",
+      "rhs": "<Plug>(nvim-surround-visual)",
+      "lhs": "<leader>sv"
+    },
+    {
+      "context": "global",
+      "mode": "x",
+      "rhs": "<Plug>(nvim-surround-visual-line)",
+      "lhs": "<leader>sl"
+    },
+    {
+      "context": "global",
+      "mode": "n",
+      "rhs": "<Plug>(nvim-surround-delete)",
+      "lhs": "<leader>sd"
+    },
+    {
+      "context": "global",
+      "mode": "n",
+      "rhs": "<Plug>(nvim-surround-change)",
+      "lhs": "<leader>sc"
+    },
+    {
+      "description": "delete comment",
+      "context": "global",
+      "mode": "n",
+      "rhs": ":lua require(\"modules.delete-comment\").delete_comment()<cr>",
+      "lhs": "dc"
+    },
+    {
+      "description": "Format file or range (in visual mode)",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>cf"
+    },
+    {
+      "description": "Format file or range (in visual mode)",
+      "context": "global",
+      "mode": "v",
+      "rhs": "<callback>",
+      "lhs": "<leader>cf"
+    },
+    {
+      "description": "MultiCursor - Start Find Under",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<Plug>(VM-Find-Under)",
+      "lhs": "<A-d>"
+    },
+    {
+      "description": "Open Neorg index",
+      "context": "global",
+      "mode": "n",
+      "rhs": ":Neorg index<CR>",
+      "lhs": "<Leader>oo"
+    },
+    {
+      "description": "Cycle todo state",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<Plug>(neorg.qol.todo-items.todo.task-cycle)",
+      "lhs": "<Leader>oc"
+    },
+    {
+      "description": "Magnify code block",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<Plug>(neorg.looking-glass.magnify-code-block)",
+      "lhs": "<Leader>om"
+    },
+    {
+      "description": "Insert current date",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<Plug>(neorg.tempus.insert-date)",
+      "lhs": "<Leader>od"
+    },
+    {
+      "description": "Invert list order",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<Plug>(neorg.pivot.list.invert)",
+      "lhs": "<Leader>oi"
+    },
+    {
+      "description": "Toggle list type",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<Plug>(neorg.pivot.list.toggle)",
+      "lhs": "<Leader>ol"
+    },
+    {
+      "description": "Mark task as ambiguous",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<Plug>(neorg.qol.todo-items.todo.task-ambiguous)",
+      "lhs": "<Leader>ota"
+    },
+    {
+      "description": "Mark task as cancelled",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<Plug>(neorg.qol.todo-items.todo.task-cancelled)",
+      "lhs": "<Leader>otc"
+    },
+    {
+      "description": "Mark task as done",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<Plug>(neorg.qol.todo-items.todo.task-done)",
+      "lhs": "<Leader>otd"
+    },
+    {
+      "description": "Mark task as on hold",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<Plug>(neorg.qol.todo-items.todo.task-on-hold)",
+      "lhs": "<Leader>oth"
+    },
+    {
+      "description": "Mark task as important",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<Plug>(neorg.qol.todo-items.todo.task-important)",
+      "lhs": "<Leader>oti"
+    },
+    {
+      "description": "Mark task as pending",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<Plug>(neorg.qol.todo-items.todo.task-pending)",
+      "lhs": "<Leader>otp"
+    },
+    {
+      "description": "Mark task as recurring",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<Plug>(neorg.qol.todo-items.todo.task-recurring)",
+      "lhs": "<Leader>otr"
+    },
+    {
+      "description": "Mark task as undone",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<Plug>(neorg.qol.todo-items.todo.task-undone)",
+      "lhs": "<Leader>otu"
+    },
+    {
+      "description": "Show Nabla popup",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<Leader>op"
+    },
+    {
+      "description": "Toggle Nabla virtual text",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<Leader>or"
+    },
+    {
+      "description": "Easy Align",
+      "context": "global",
+      "mode": "x",
+      "rhs": "<Plug>(EasyAlign)",
+      "lhs": "ga"
+    },
+    {
+      "description": "Easy Align",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<Plug>(EasyAlign)",
+      "lhs": "ga"
+    },
+    {
+      "description": "Toggle CoPilot",
+      "context": "global",
+      "mode": "n",
+      "rhs": ":lua ToggleCopilot()<CR>",
+      "lhs": "<leader>cp"
+    },
+    {
+      "description": "Print file",
+      "context": "global",
+      "mode": "n",
+      "rhs": ":lua print_with_minted()<CR>",
+      "lhs": "<leader>np"
+    },
+    {
+      "description": "Capture next Ex or shell command output into clipboard",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<C-0>"
+    },
+    {
+      "description": "gf; bei fehlender Datei automatisch anlegen",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "gF"
+    },
+    {
+      "description": "Restore session for cwd",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>SessionRestore<CR>",
+      "lhs": "<leader>wr"
+    },
+    {
+      "description": "Save session for auto session root dir",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>SessionSave<CR>",
+      "lhs": "<leader>ws"
+    },
+    {
+      "description": "Delete session",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>SessionDelete<CR>",
+      "lhs": "<leader>wd"
+    },
+    {
+      "description": "Harpoon add file",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>`"
+    },
+    {
+      "description": "Harpoon menu",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>~"
+    },
+    {
+      "description": "Harpoon file 1",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>1"
+    },
+    {
+      "description": "Harpoon file 2",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>2"
+    },
+    {
+      "description": "Harpoon file 3",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>3"
+    },
+    {
+      "description": "Harpoon file 4",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>4"
+    },
+    {
+      "description": "Telescope ❯ find files",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>Telescope find_files<cr>",
+      "lhs": "<leader>ff"
+    },
+    {
+      "description": "Telescope ❯ recent files",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>Telescope oldfiles<cr>",
+      "lhs": "<leader>fr"
+    },
+    {
+      "description": "Telescope ❯ live grep",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>Telescope live_grep<cr>",
+      "lhs": "<leader>fs"
+    },
+    {
+      "description": "Telescope ❯ grep under cursor",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>Telescope grep_string<cr>",
+      "lhs": "<leader>fc"
+    },
+    {
+      "description": "Telescope ❯ todos",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>TodoTelescope<cr>",
+      "lhs": "<leader>ft"
+    },
+    {
+      "description": "Telescope ❯ search includes",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>lua require('modules.lookup_includes').search_standard_includes()<CR>",
+      "lhs": "<leader>fi"
+    },
+    {
+      "description": "Diagnostics (Trouble)",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>Trouble diagnostics toggle<cr>",
+      "lhs": "<leader>xx"
+    },
+    {
+      "description": "Buffer Diagnostics (Trouble)",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>Trouble diagnostics toggle filter.buf=0<cr>",
+      "lhs": "<leader>xX"
+    },
+    {
+      "description": "Symbols (Trouble)",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>Trouble symbols toggle focus=false<cr>",
+      "lhs": "<leader>cs"
+    },
+    {
+      "description": "LSP Definitions / references / ... (Trouble)",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>Trouble lsp toggle focus=false win.position=right<cr>",
+      "lhs": "<leader>cl"
+    },
+    {
+      "description": "Location List (Trouble)",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>Trouble loclist toggle<cr>",
+      "lhs": "<leader>xL"
+    },
+    {
+      "description": "Quickfix List (Trouble)",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>Trouble qflist toggle<cr>",
+      "lhs": "<leader>xQ"
+    },
+    {
+      "description": "TODO List (Trouble)",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>Trouble todo toggle<cr>",
+      "lhs": "<leader>xt"
+    },
+    {
+      "description": "Open lazy git",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>LazyGit<cr>",
+      "lhs": "<leader>hg"
+    },
+    {
+      "description": "Docpair: öffnen",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>Documented!<CR>",
+      "lhs": "<leader>pp"
+    },
+    {
+      "description": "Docpair: Modus wechseln",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>DocumentedView<CR>",
+      "lhs": "<leader>pm"
+    },
+    {
+      "description": "Docpair: Dokumentation öffnen/anlegen",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>DocumentedAdd<CR>",
+      "lhs": "<leader>pa"
+    },
+    {
+      "description": "Docpair: Quelltextkommentare ein/aus",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>DocumentedSource<CR>",
+      "lhs": "<leader>ps"
+    },
+    {
+      "description": "Docpair: Paar schließen",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>DocumentedClose<CR>",
+      "lhs": "<leader>pq"
+    },
+    {
+      "description": "Choose Python variant",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>VenvSelect<cr>",
+      "lhs": "<leader>nv"
+    },
+    {
+      "description": "Maximize/minimize a split",
+      "context": "global",
+      "mode": "n",
+      "rhs": "<cmd>MaximizerToggle<CR>",
+      "lhs": "<leader>mm"
+    },
+    {
+      "description": "Clective: project profile",
+      "context": "clective",
+      "mode": "n",
+      "rhs": "<cmd>ClectiveProfile<CR>",
+      "lhs": "<leader>Kc"
+    },
+    {
+      "description": "Clective: file profile",
+      "context": "clective",
+      "mode": "n",
+      "rhs": "<cmd>ClectiveProfile!<CR>",
+      "lhs": "<leader>Kb"
+    },
+    {
+      "description": "Clective: effective settings",
+      "context": "clective",
+      "mode": "n",
+      "rhs": "<cmd>ClectiveInfo<CR>",
+      "lhs": "<leader>Ki"
+    },
+    {
+      "description": "Clective: source / header",
+      "context": "clective",
+      "mode": "n",
+      "rhs": "<cmd>ClectiveSwitch<CR>",
+      "lhs": "<leader>Ks"
+    },
+    {
+      "description": "Clective: refresh paths",
+      "context": "clective",
+      "mode": "n",
+      "rhs": "<cmd>ClectiveRefresh<CR>",
+      "lhs": "<leader>Kr"
+    },
+    {
+      "description": "Clective: index project",
+      "context": "clective",
+      "mode": "n",
+      "rhs": "<cmd>ClectiveIndex<CR>",
+      "lhs": "<leader>Kp"
+    },
+    {
+      "description": "Clective: project symbols",
+      "context": "clective",
+      "mode": "n",
+      "rhs": "<cmd>Telescope lsp_dynamic_workspace_symbols<CR>",
+      "lhs": "<leader>Kw"
+    },
+    {
+      "description": "Clective: document symbols",
+      "context": "clective",
+      "mode": "n",
+      "rhs": "<cmd>Telescope lsp_document_symbols<CR>",
+      "lhs": "<leader>Ko"
+    },
+    {
+      "description": "Debug: Toggle Breakpoint",
+      "context": "nvim-dap",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>Gb"
+    },
+    {
+      "description": "Debug: Continue",
+      "context": "nvim-dap",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>Gc"
+    },
+    {
+      "description": "Debug: Step Over",
+      "context": "nvim-dap",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>Go"
+    },
+    {
+      "description": "Debug: Step Into",
+      "context": "nvim-dap",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>Gi"
+    },
+    {
+      "description": "Debug: Step Out",
+      "context": "nvim-dap",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>GO"
+    },
+    {
+      "description": "Debug: Quit/Stop",
+      "context": "nvim-dap",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>Gq"
+    },
+    {
+      "description": "DAP-UI Open",
+      "context": "nvim-dap",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>Gu"
+    },
+    {
+      "description": "DAP-UI Close",
+      "context": "nvim-dap",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>GU"
+    },
+    {
+      "description": "Open VimWiki index",
+      "context": "vimwiki",
+      "mode": "n",
+      "rhs": "<cmd>VimwikiIndex<CR>",
+      "lhs": "<leader>ow"
+    },
+    {
+      "description": "Python-Dokumentation im Browser suchen",
+      "context": "python",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>fd"
+    },
+    {
+      "description": "LSP Hover",
+      "context": "python",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>k"
+    },
+    {
+      "description": "Show LSP references",
+      "context": "lsp",
+      "mode": "n",
+      "rhs": "<cmd>Telescope lsp_references<CR>",
+      "lhs": "gR"
+    },
+    {
+      "description": "Go to declaration",
+      "context": "lsp",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "gD"
+    },
+    {
+      "description": "Show definitions",
+      "context": "lsp",
+      "mode": "n",
+      "rhs": "<cmd>Telescope lsp_definitions<CR>",
+      "lhs": "gd"
+    },
+    {
+      "description": "Show implementations",
+      "context": "lsp",
+      "mode": "n",
+      "rhs": "<cmd>Telescope lsp_implementations<CR>",
+      "lhs": "gi"
+    },
+    {
+      "description": "Show type definitions",
+      "context": "lsp",
+      "mode": "n",
+      "rhs": "<cmd>Telescope lsp_type_definitions<CR>",
+      "lhs": "gt"
+    },
+    {
+      "description": "Code actions",
+      "context": "lsp",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>ca"
+    },
+    {
+      "description": "Code actions",
+      "context": "lsp",
+      "mode": "v",
+      "rhs": "<callback>",
+      "lhs": "<leader>ca"
+    },
+    {
+      "description": "Rename",
+      "context": "lsp",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>rn"
+    },
+    {
+      "description": "Buffer diagnostics",
+      "context": "lsp",
+      "mode": "n",
+      "rhs": "<cmd>Telescope diagnostics bufnr=0<CR>",
+      "lhs": "<leader>D"
+    },
+    {
+      "description": "Line diagnostics",
+      "context": "lsp",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>d"
+    },
+    {
+      "description": "Previous diagnostic",
+      "context": "lsp",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "[d"
+    },
+    {
+      "description": "Next diagnostic",
+      "context": "lsp",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "]d"
+    },
+    {
+      "description": "Hover doc",
+      "context": "lsp",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "K"
+    },
+    {
+      "description": "Restart LSP",
+      "context": "lsp",
+      "mode": "n",
+      "rhs": ":LspRestart<CR>",
+      "lhs": "<leader>rs"
+    },
+    {
+      "description": "Next Hunk",
+      "context": "git",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "]h"
+    },
+    {
+      "description": "Prev Hunk",
+      "context": "git",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "[h"
+    },
+    {
+      "description": "Stage hunk",
+      "context": "git",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>hs"
+    },
+    {
+      "description": "Reset hunk",
+      "context": "git",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>hr"
+    },
+    {
+      "description": "Stage hunk",
+      "context": "git",
+      "mode": "v",
+      "rhs": "<callback>",
+      "lhs": "<leader>hs"
+    },
+    {
+      "description": "Reset hunk",
+      "context": "git",
+      "mode": "v",
+      "rhs": "<callback>",
+      "lhs": "<leader>hr"
+    },
+    {
+      "description": "Stage buffer",
+      "context": "git",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>hS"
+    },
+    {
+      "description": "Reset buffer",
+      "context": "git",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>hR"
+    },
+    {
+      "description": "Undo stage hunk",
+      "context": "git",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>hu"
+    },
+    {
+      "description": "Preview hunk",
+      "context": "git",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>hp"
+    },
+    {
+      "description": "Blame line",
+      "context": "git",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>hb"
+    },
+    {
+      "description": "Toggle line blame",
+      "context": "git",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>hB"
+    },
+    {
+      "description": "Diff this",
+      "context": "git",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>hd"
+    },
+    {
+      "description": "Diff this ~",
+      "context": "git",
+      "mode": "n",
+      "rhs": "<callback>",
+      "lhs": "<leader>hD"
+    },
+    {
+      "description": "Gitsigns select hunk",
+      "context": "git",
+      "mode": "o",
+      "rhs": ":<C-U>Gitsigns select_hunk<CR>",
+      "lhs": "ih"
+    },
+    {
+      "description": "Gitsigns select hunk",
+      "context": "git",
+      "mode": "x",
+      "rhs": ":<C-U>Gitsigns select_hunk<CR>",
+      "lhs": "ih"
+    },
+    {
+      "description": "g-Substitute with motion",
+      "context": "substitute",
+      "mode": "n",
+      "rhs": "operator",
+      "lhs": "gs"
+    },
+    {
+      "description": "g-Substitute whole line",
+      "context": "substitute",
+      "mode": "n",
+      "rhs": "line",
+      "lhs": "gS"
+    },
+    {
+      "description": "g-Substitute in visual mode",
+      "context": "substitute",
+      "mode": "x",
+      "rhs": "visual",
+      "lhs": "gs"
+    },
+    {
+      "context": "kickass",
+      "mode": "n",
+      "rhs": "assemble",
+      "lhs": "<leader>ka"
+    },
+    {
+      "context": "kickass",
+      "mode": "n",
+      "rhs": "run",
+      "lhs": "<leader>kr"
+    }
+  ]
+}

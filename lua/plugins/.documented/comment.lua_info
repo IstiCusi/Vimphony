@@ -1,0 +1,11 @@
+# lua/plugins/comment.lua
+
+Kommentare passend zum Dateityp umschalten
+
+Comment.nvim wird vor Datei-Lese- und Neuanlage-Ereignissen geladen. Die Abhängigkeit nvim-ts-context-commentstring bleibt enthalten.
+
+Der konfigurierte pre_hook gibt die aktuelle bufferlokale commentstring zurück. Diese konkrete Einstellung ist entscheidend: Das bloße Vorhandensein der Kontext-Abhängigkeit behauptet noch keine spezielle Behandlung jedes eingebetteten Sprachbereichs. Der eigene zeilenweise Entferner auf dc bleibt davon unabhängig.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../comment.lua)

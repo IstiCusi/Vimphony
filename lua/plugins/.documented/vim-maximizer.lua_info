@@ -1,0 +1,11 @@
+# lua/plugins/vim-maximizer.lua
+
+Ein Fenster vorübergehend maximieren
+
+vim-maximizer wird über die Tabelle keymaps.maximizer angebunden. Die Pluginfunktion vergrößert ein Fenster und kann die vorherige Anordnung wiederherstellen.
+
+Die Belegung gehört in die zentrale Tabelle; hier wird nur die Pluginquelle angegeben. Diese Aktion darf nicht mit dem Schließen anderer Fenster über :only gleichgesetzt werden, weil die Rückkehr zur bisherigen Anordnung Teil des Ablaufs ist.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../vim-maximizer.lua)

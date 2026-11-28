@@ -1,0 +1,48 @@
+@document.meta
+title: Documentation for test.zig
+authors: Stephan
+@end
+
+* test.zig structure
+
+** Imports
+[[./test.zig:://! Imports]]
+Raylib, std and rayzision are imported.
+
+** Logging
+[[./test.zig:://! Logging level]]
+The log level is set to `.info`.
+
+** Entry point
+[[./test.zig:://! Entry point]]
+This is the program's main function.
+
+** Window Initialization
+[[./test.zig:://! Initialize window]]
+Creates a window using raylib.
+
+** Audio Setup
+[[./test.zig:://! Initialize audio]]
+Initializes audio input/output device.
+
+** XM Audio Streaming
+[[./test.zig:://! Load and play XM audio]]
+Loads embedded `.xm` sound file and begins playback.
+
+** Monitor and Screen Settings
+[[./test.zig:://! Monitor dimensions]]
+Detects monitor size to center the window.
+
+[[./test.zig:://! Calculate scaled screen dimensions]]
+Calculates 80% of screen size and prepares dimensions.
+
+[[./test.zig:://! Apply screen size and position]]
+Applies calculated resolution and centers the window.
+
+** Frame Control
+[[./test.zig:://! Frame settings]]
+Sets target FPS to 60.
+
+** Main Render Loop
+[[./test.zig:://! Main loop]]
+Main game loop with music update and rendering.

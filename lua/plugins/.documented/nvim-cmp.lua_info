@@ -1,0 +1,11 @@
+# lua/plugins/nvim-cmp.lua
+
+Vervollständigungsmenü und Snippets
+
+nvim-cmp wird beim Einstieg in den Insertmodus geladen oder wenn eine Abhängigkeit es benötigt. LuaSnip, dessen cmp-Quelle, vorgefertigte Snippets und lspkind ergänzen das Menü. LuaSnips optionaler Regex-Baustein wird mit make install_jsregexp gebaut.
+
+Vorschläge beginnen ab drei Zeichen und werden nicht vorab ausgewählt. Die Quellen umfassen Copilot, LSP, Snippets, Puffertext, Pfade und Clective-Includes. Eine Quelle in dieser Liste startet ihren externen Dienst nicht von selbst. Die Tastaturbehandlung kommt aus keymaps.cmp(). Für 0.12 wird vor dem Setup der gezielte Dokumentationsadapter aus config.compat eingerichtet. maxwidth=50 und das Auslassungszeichen begrenzen die sichtbare Breite. Snippets werden über lsp_expand an LuaSnip weitergegeben.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../nvim-cmp.lua)

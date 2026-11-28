@@ -1,0 +1,11 @@
+# lua/plugins/clective.lua
+
+C/C++-Profile mit Sprache und SDK-Pfaden
+
+Clective kommt von IstiCusi/Clective.nvim und wird nur für c und cpp geladen. nvim-cmp ist die Abhängigkeit für Include-Vervollständigung. map_gf=false verhindert eine zweite globale Belegung; die Tastenzentrale setzt gf im passenden Puffer. Das Standardprofil project übernimmt vorhandene Projektinformationen einschließlich des build-Verzeichnisses.
+
+native-c und native-cpp entdecken Systempfade über gcc beziehungsweise g++. amiga-c, NDK3.5-c und c64 behalten ihre konkreten Verzeichnisse unter ~/Development. build=ignore und system_headers=false verhindern dort, dass Projekt-Builddaten oder Linux-Systemheader das ausdrücklich gewählte SDK unbemerkt überlagern. Diese Datei setzt persönliche Profile; Persistenz, Projektroot und die Sprache von .h-Dateien entscheidet der Plugin-Code. Space Kc wählt das Projektprofil, Space Kb eine Dateiabweichung und Space Ki zeigt die wirksamen Einstellungen. Clangd bleibt für semantische Symbole zuständig, clang-tidy erhält den ausgewählten Kontext.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../clective.lua)

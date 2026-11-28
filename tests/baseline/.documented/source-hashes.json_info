@@ -1,0 +1,9 @@
+# tests/baseline/source-hashes.json
+
+Prüfdatei: baseline/source-hashes.json
+
+SHA-256-Fingerabdrücke der ursprünglich als Setup erfassten Quelldateien. Das vollständige zusätzliche Sicherungsarchiv umfasst darüber hinaus auch die historischen und zuvor ausgeschlossenen Dateien.
+
+Die Datei ist ein Entwicklungs- und Regressionswerkzeug. Sie wird nicht beim gewöhnlichen Neovim-Start ausgeführt. Aufruf und Voraussetzungen stehen in [tests/README.md](../../README.md). Ergebnisse sind nur für den tatsächlich ausgeführten Editor- und Pluginstand gültig.
+
+[Quelldatei](../source-hashes.json)

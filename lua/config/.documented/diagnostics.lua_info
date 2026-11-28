@@ -1,0 +1,11 @@
+# lua/config/diagnostics.lua
+
+Persönliche Diagnoseanzeige ohne verändertes Fremdplugin
+
+Dieses Modul enthält die bisher lokal angepassten Diagnostik-Schalter. init.lua ruft setup() vor Lazy auf. Der Startzustand bleibt AUS: Es werden virtual_text, signs, underline und update_in_insert ausgeschaltet. Bereits gelieferte Diagnosedaten werden nicht gelöscht, und kein LSP wird dadurch beendet.
+
+Space nd wechselt über toggle_diagnostics() zwischen AUS und den persönlichen Defaults. Die Defaults zeigen virtuelle Meldungen, Unterstreichungen und die erhaltenen Symbole  /  / 󰛩 / ; Aktualisierung während der Eingabe bleibt aus. Die vier Befehle ToggleDiag, ToggleDiagDefault, ToggleDiagOn und ToggleDiagOff bleiben verfügbar. Die acht bisherigen Plug-Ziele einschließlich der Einzelschalter für Unterstreichung, Zeichen und virtuellen Text sind registriert. turn_on_default_diagnostics ist als Alias des tatsächlich implementierten turn_on_diagnostics_default erhalten.
+
+configure_diagnostics() vereinigt Vorgaben mit den Defaults. safe_diagnostic_config() meldet fehlgeschlagene Konfigurationen sichtbar als Warnung. turn_off_diagnostics() und die Einschalter erzeugen wie vorher Informationsmeldungen. Der alte Import require('toggle_lsp_diagnostics') verweist auf dasselbe Modulobjekt; es gibt keine zweite unabhängige Zustandskopie. [Alias](../../toggle_lsp_diagnostics.lua), [Tasten](../../keymaps.lua), [Lizenz](../../../doc/licenses/toggle-lsp-diagnostics.LICENSE).
+
+[Quelldatei](../diagnostics.lua)

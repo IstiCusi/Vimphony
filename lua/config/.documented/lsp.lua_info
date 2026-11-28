@@ -1,0 +1,9 @@
+# lua/config/lsp.lua
+
+Sprachserver und persönliche Toolchains
+
+setup() ergänzt die Serverdefinitionen über vim.lsp.config und aktiviert sie über vim.lsp.enable. cmp-nvim-lsp liefert gemeinsame Completion-Fähigkeiten. Lua LS, Pyright, clangd und weitere Server behalten ihre Einstellungen. Pascal verwendet ~/.local/bin/pasls mit /usr/bin/fpc und den FPC-Quellen 3.2.2. Zig und ZLS kommen aus ~/.zvm/bin. Diese Pfade werden nicht durch Mason ersetzt.
+
+Clangd erkennt Projektmarker wie compile_commands.json, .clangd, CMakeLists.txt, Makefile oder .git. ZLS sucht build.zig, build.zig.zon oder .git. MATLAB benutzt eigene .prj-/startup.m-Regeln und einen Python-Modulaufruf. Die Svelte-Anbindung benachrichtigt den verbundenen Server beim Speichern von JavaScript- und TypeScript-Dateien und entfernt ihre Ereignisse nach dem Stoppen. Mason aktiviert keine parallelen Kopien dieser Server. Welche Tasten verfügbar sind, entscheidet keymaps nach den tatsächlichen Fähigkeiten. Eine konfigurierte Definition beweist nicht, dass das externe Programm auf dem Rechner installiert ist. [Mason](../../plugins/mason.lua), [Tastenzentrale](../../keymaps.lua).
+
+[Quelldatei](../lsp.lua)

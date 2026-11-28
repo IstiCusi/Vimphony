@@ -1,0 +1,11 @@
+# lua/plugins/toggleterm.lua
+
+Wiederverwendbares Terminalfenster
+
+toggleterm.nvim wird mit den Standardoptionen seiner veröffentlichten Version eingerichtet. Die persönliche Taste Space tt ruft ToggleTerm auf.
+
+Space nt erzeugt dagegen ein gewöhnliches Terminal. Beide Abläufe bleiben erhalten. Zig-tools verwendet ebenfalls Toggleterm als Abhängigkeit, übernimmt aber nicht ein zweites Setup dieses Plugins.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../toggleterm.lua)

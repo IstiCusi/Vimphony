@@ -1,0 +1,11 @@
+# lua/config/options.lua
+
+Grundverhalten des Editors
+
+Hier werden Leader, Provider, Zwischenablage, Anzeige, Einrückung, Suche und Sitzungsoptionen eingerichtet. Space ist der globale Leader, der Backslash der lokale Leader. netrw wird deaktiviert, weil Oil den normalen Verzeichnisaufruf übernimmt. Die bisherige netrw-Listenpräferenz bleibt dennoch als Einstellung erhalten. Der Perl-Provider ist wie zuvor abgeschaltet.
+
+Für den Python-Provider wird zuerst pyenv which python ausgewertet. Nur eine erfolgreiche Antwort mit ausführbarer Datei wird übernommen, ansonsten python3 aus PATH. Das ist der Provider für Neovim; der Interpreter für Projekt-Dokumentation kann durch eine aktivierte virtuelle Umgebung abweichen. OSC52 überträgt die Zwischenablage durch das Terminal. Ein Terminal ohne passende Unterstützung kann sie daher nicht wie eine lokale grafische Zwischenablage verwenden.
+
+Relative und absolute Zeilennummern sind gleichzeitig aktiv, lange Zeilen werden nicht umgebrochen. Einrückung verwendet zwei Leerzeichen. Die Suche ignoriert Großschreibung, bis das Suchmuster Großbuchstaben enthält. timeoutlen=1000 lässt Zeit für mehrteilige Tasten; Which-Key besitzt zusätzlich seine eigene Anzeigeverzögerung. sessionoptions legt fest, welche Fenster-, Puffer- und lokalen Einstellungen beim Speichern einer Sitzung mitkommen. [Startreihenfolge](../../../init.lua) und [Python-Suchpfade](../paths.lua) erklären das Zusammenspiel.
+
+[Quelldatei](../options.lua)

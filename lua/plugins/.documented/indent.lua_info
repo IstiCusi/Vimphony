@@ -1,0 +1,11 @@
+# lua/plugins/indent.lua
+
+Einrückungslinien bei Bedarf
+
+indent-blankline wird mit dem Modulnamen ibl geladen. Die Einrückungszeichen sind auf ┊ gesetzt, die Funktion startet wie bisher ausgeschaltet.
+
+Space nl ruft IBLToggle auf. enabled=false ist hier eine persönliche Startpräferenz und bedeutet nicht, dass das Plugin entfernt wurde. Die Einrückungsbreite selbst wird in config.options festgelegt.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../indent.lua)

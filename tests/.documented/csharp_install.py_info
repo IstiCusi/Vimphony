@@ -1,0 +1,9 @@
+# tests/csharp_install.py
+
+Echter Mason- und C#-Integrationstest
+
+Startet ein isoliertes Neovim mit einer explizit übergebenen .NET-Installation. Es übernimmt die beiden C#-Versionen aus der aktiven Mason-Spezifikation, prüft den Erhalt aller ursprünglichen Serverwünsche und lädt die realen Pakete. Beide ausführbaren Programme müssen starten. Ein temporäres net8.0-Projekt prüft csharp_ls mit Definitionssprung, Dokument-Symbolen und Vervollständigung. Unter Neovim 0.11 bestätigt der Test die normalen Informationsmeldungen mit Enter, wie ein Benutzer. Der Meldungstext bleibt im Bericht erhalten. Downloads sind hier bewusst erlaubt; auf dem Benutzerrechner wird nichts global installiert.
+
+[Hintergrund und Benutzung](../../doc/guides/CSHARP.md)
+
+[Quelldatei](../csharp_install.py)

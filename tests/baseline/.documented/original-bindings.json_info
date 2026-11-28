@@ -1,0 +1,9 @@
+# tests/baseline/original-bindings.json
+
+Prüfdatei: baseline/original-bindings.json
+
+Eingefrorene Originalbelegungen mit Modus und Kontext. Dieses JSON ist die unabhängige Grundlage für preservation.lua. Es darf nicht passend zu einem fehlerhaften Cleanup umgeschrieben werden.
+
+Die Datei ist ein Entwicklungs- und Regressionswerkzeug. Sie wird nicht beim gewöhnlichen Neovim-Start ausgeführt. Aufruf und Voraussetzungen stehen in [tests/README.md](../../README.md). Ergebnisse sind nur für den tatsächlich ausgeführten Editor- und Pluginstand gültig.
+
+[Quelldatei](../original-bindings.json)

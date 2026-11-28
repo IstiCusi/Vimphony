@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "steps": [
+    "Original group and action icons appear in the actual Space popup",
+    "Icon metadata does not expose Clective or KickAssembler in Java",
+    "Original Space GG trash icon and ga ruler icon remain visible",
+    "LSP and C/C++ icons follow the active language and capabilities",
+    "Icons coexist with delayed leader input and Ctrl-H/L in both Docpair panes",
+    "Returning to Java removes C/C++ entries while keeping general icons",
+    "Python Space k is shown as hover, without the KickAssembler group label"
+  ],
+  "messages": [
+    {
+      "level": 2,
+      "message": "[LSP] Diagnostics OFF"
+    }
+  ],
+  "overrides": [
+    "Disable downloads: mason-lspconfig",
+    "Disable downloads: mason-tool-installer",
+    "Disable downloads: nvim-treesitter.configs",
+    "Kitty image rendering requires a real supported terminal",
+    "Memory clipboard instead of terminal OSC52",
+    "Only real clangd; other LSP toolchains use a protocol fixture",
+    "Unavailable test-host executable: checkstyle",
+    "Unavailable test-host executable: clang-tidy",
+    "Unavailable test-host executable: pylint"
+  ],
+  "nvim": "0.11.4+gcec0ecabd8",
+  "deprecations": []
+}

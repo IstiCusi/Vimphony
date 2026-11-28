@@ -1,0 +1,50 @@
+# lua/config/help.lua
+
+K, F1, Handbuch und lokale Python-Dokumentation
+
+Dieses Modul trennt Kontextinformation von der allgemeinen Hilfe. F1 öffnet :help phonon, Shift+F1 Neovims Hilfe. K verwendet im passenden Kontext die verfügbare Information: LSP-Hover, lokale Python-Dokumentation oder Handbuchseiten. Die tatsächliche Reihenfolge und Sonderfälle stehen in symbol() und manual(). Ein erneut betätigtes K kann ein bereits geöffnetes, noch passendes Vorschaufenster fokussieren.
+
+Asynchrone Anfragen merken sich Puffer, Cursorposition und Änderungsstand. Wenn du inzwischen weiterarbeitest, darf eine veraltete Antwort kein fremdes Dokumentationsfenster öffnen. run() beendet außerdem eine noch laufende Anfrage desselben Puffers und vergleicht eine Anfragemarke, bevor es deren Ergebnis verwendet.
+
+Für Python liest der Helfer scripts/python-help.py den aktuellen, auch ungespeicherten Quelltext über JSON von stdin. Der Interpreter stammt aus der aktiven virtuellen Umgebung oder PATH. Es wird nicht einfach die geöffnete Quelldatei ausgeführt. Fehler und fehlende Dokumentation werden sichtbar gemeldet. keybindings() öffnet eine Telescope-Suche der wirksamen Belegungen; ein durch eine lokale Taste verdeckter globaler Eintrag wird dabei herausgefiltert. [Interpreter und Suchpfade](../paths.lua) und [Python-Helfer](../../../scripts/python-help.py) gehören zu diesem Ablauf.
+
+[Quelldatei](../help.lua)
+
+## Einzelne Funktionen
+
+### `origin`
+
+Merkt sich Ursprungspuffer, Cursor und Änderungszähler. Der zurückgegebene Prüfer verhindert, dass verspätete Ergebnisse am inzwischen veränderten Ort erscheinen.
+
+### `run`
+
+Startet einen zeitlich begrenzten Prozess und verwirft überholte Antworten. Für denselben Puffer laufende Vorgänger werden beendet.
+
+### `focus_preview`
+
+Fokussiert eine noch passende Vorschau oder schließt eine veraltete. Die Entscheidung hängt vom ursprünglich dokumentierten Symbolkontext ab.
+
+### `M.overview`
+
+Öffnet die mitgelieferte Konfigurationshilfe unter dem Tag phonon. F1 ist hierfür vorgesehen.
+
+### `M.editor`
+
+Öffnet die eingebaute Neovim-Hilfe. Die zentrale Taste dafür ist Shift+F1.
+
+### `M.keybindings`
+
+Sucht die tatsächlich wirksamen Belegungen über Telescope. Von lokalen Belegungen verdeckte globale Einträge werden herausgefiltert.
+
+### `M.python`
+
+Löst das Python-Symbol unter dem Cursor mit dem aktiven Interpreter auf. Der aktuelle Quelltext geht als Daten an den Helfer, nicht als auszuführendes Skript.
+
+### `M.manual`
+
+Öffnet die passende Handbuch- beziehungsweise Python-Hilfe. Der Dateityp entscheidet über die vorhandenen Sonderfälle.
+
+### `M.symbol`
+
+Wählt die Kontextinformation für K. Vorhandene Vorschauen, LSP-Fähigkeiten und dateitypspezifische Hilfe werden in der unten sichtbaren Reihenfolge behandelt.
+

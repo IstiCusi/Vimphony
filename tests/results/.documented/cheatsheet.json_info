@@ -1,0 +1,9 @@
+# tests/results/cheatsheet.json
+
+Prüfbericht des mitgelieferten Tastenatlas: Seiten, Einträge, Abdeckung und Links.
+
+Der Bericht stammt aus der Prüfung des tatsächlich beigelegten PDFs. Er bestätigt die Vollständigkeit der erfassten zentralen Tastentabellen, die 753 erklärten Referenzeinträge und 161 PDF-Verknüpfungen. Die abschließende Quellenseite verwendet den neuen Pfad tests/results/plugin-management.json. Der Bericht sagt nichts über die Verfügbarkeit externer Programme auf deinem Rechner aus.
+
+Zum Dokument: [Tastenatlas](../../../doc/pdf/Neovim-Keybindings-Plugin-Cheatsheet-2026-11-22.pdf).
+
+[Quelldatei](../cheatsheet.json)

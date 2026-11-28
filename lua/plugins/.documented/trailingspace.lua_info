@@ -1,0 +1,11 @@
+# lua/plugins/trailingspace.lua
+
+Leerraum am Zeilenende anzeigen
+
+mini.trailspace wird vor dem Lesen einer Datei eingerichtet. Die Standardkonfiguration markiert unerwünschten Leerraum am Zeilenende.
+
+Diese Anzeige ist von :FixWhiteSpace zu unterscheiden: Der eigene Befehl entfernt den Leerraum im aktuellen Puffer. Das reine Laden dieser Spezifikation schreibt die Datei nicht neu.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../trailingspace.lua)

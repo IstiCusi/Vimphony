@@ -1,0 +1,10 @@
+# vimphony.png
+
+Das unveränderte Vimphony-Root-Bild für README und Startnotiz.
+
+Die PNG-Datei stammt aus dem hochgeladenen Konfigurationsarchiv. Das README
+bindet sie relativ ein, sodass die Darstellung auch im GitHub-Repository
+funktioniert. Eine Breitenangabe im README ändert keine Bilddaten.
+
+- [Bild](../vimphony.png)
+- [README](../README.md)

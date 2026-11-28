@@ -1,0 +1,9 @@
+# tests/support.py
+
+Prüfdatei: support.py
+
+Gemeinsamer Python-Treiber. Startet einen eingebetteten echten Neovim mit eigener XDG-Umgebung, temporärem Git-Projekt und angeschlossener UI. Sendet Eingaben, wartet Ereignisse ab und sammelt Nachrichten sowie Lua-Fehler. Die normalen Konfigurationsdateien werden dabei wirklich geladen.
+
+Die Datei ist ein Entwicklungs- und Regressionswerkzeug. Sie wird nicht beim gewöhnlichen Neovim-Start ausgeführt. Aufruf und Voraussetzungen stehen in [tests/README.md](../README.md). Ergebnisse sind nur für den tatsächlich ausgeführten Editor- und Pluginstand gültig.
+
+[Quelldatei](../support.py)

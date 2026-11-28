@@ -1,0 +1,7 @@
+# tests/results/plugin-revisions.json
+
+Listet die echten Basiscommits aller 79 geprüften Plugins, ihren Lockfile-Vergleich, Quell-URLs und zusätzlich die lokalen Git-Abweichungen. matches=true bedeutet gleiche Basis, nicht zwingend unveränderten Pluginquelltext.
+
+Diese Datei wird nicht beim Editorstart ausgeführt. Für Bedeutung, Aufruf und Testgrenzen siehe [Prüfbericht](../../../doc/guides/VALIDATION.md).
+
+[Datei](../plugin-revisions.json)

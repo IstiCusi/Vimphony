@@ -1,0 +1,7 @@
+# tools/check-plugins.sh
+
+Quellenübersicht ohne Editorstart
+
+Das Skript sucht mit rg in lua/plugins nach Repository-Kurzangaben, entfernt Anführungszeichen und sortiert die Ergebnisse eindeutig. Es ermittelt den Konfigurationspfad relativ zu seinem eigenen Speicherort und funktioniert deshalb auch bei Aufruf aus einem anderen Verzeichnis. Es lädt keine Plugins herunter und erzeugt keine Git-Commits. Ganze URLs, dynamisch gebildete Quellen und individuelle Installationszustände werden durch diese einfache Textsuche nicht vollständig beschrieben; dafür dient PLUGIN-QUELLEN.md.
+
+[Quelldatei](../check-plugins.sh)

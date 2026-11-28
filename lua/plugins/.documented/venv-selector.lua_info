@@ -1,0 +1,11 @@
+# lua/plugins/venv-selector.lua
+
+Python-Umgebung auswählen und Suchpfade nachführen
+
+Die Umgebungsauswahl wird für Python oder über VenvSelect geladen. Sie sucht weiterhin nach ausführbaren Python-Interpretern unter ~/.pyenv/versions und lässt pkgs-Unterverzeichnisse aus. $FD wird durch die Plugin-Suche mit dem verfügbaren fd-Programm verwendet.
+
+Nach Aktivierung ruft on_venv_activate_callback config.paths.python für den aktuellen Puffer auf. Dadurch passen gf und die Dateisuche zum ausgewählten Interpreter. Die lokale Dokumentationssuche verwendet ebenfalls die aktive Umgebung. Die Konfiguration installiert keine pyenv-Umgebungen neu und rät keine Ersatz-SDK-Pfade. Space nv ist die zentrale Auswahl-Taste im Python-Kontext.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../venv-selector.lua)

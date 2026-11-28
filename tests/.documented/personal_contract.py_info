@@ -1,0 +1,9 @@
+# tests/personal_contract.py
+
+Prüfdatei: personal_contract.py
+
+Prüft die unveränderten persönlichen SDK-Profile gegen die eingefrorene Originaltabelle, Space GG samt Undo und Registern, Ko/Kw, WA, Python-Hover und die alten Lua-Einstiegspunkte. Dabei wird die Wirkung von Befehlen geprüft, nicht nur ihre Beschreibung.
+
+Die Datei ist ein Entwicklungs- und Regressionswerkzeug. Sie wird nicht beim gewöhnlichen Neovim-Start ausgeführt. Aufruf und Voraussetzungen stehen in [tests/README.md](../README.md). Ergebnisse sind nur für den tatsächlich ausgeführten Editor- und Pluginstand gültig.
+
+[Quelldatei](../personal_contract.py)

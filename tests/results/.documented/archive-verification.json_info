@@ -1,0 +1,7 @@
+# tests/results/archive-verification.json
+
+Nachweis des erneut gelesenen Sicherungs-ZIP: zwei Eingangspakete, 5.565 Originaldateien, Archivgröße und SHA-256. Der Vergleich prüft alle Originalinhalte, nicht nur Dateinamen.
+
+Diese Datei wird nicht beim Editorstart ausgeführt. Für Bedeutung, Aufruf und Testgrenzen siehe [Prüfbericht](../../../doc/guides/VALIDATION.md).
+
+[Datei](../archive-verification.json)

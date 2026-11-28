@@ -1,0 +1,11 @@
+# lua/plugins/todo.lua
+
+TODO, MARK und FIXED sichtbar machen
+
+todo-comments lädt beim Lesen oder Anlegen einer Datei und benötigt Plenary. Die Tasten kommen aus keymaps.todo; Telescope kann die Einträge als Liste anzeigen.
+
+Neben den Plugin-Standards bleiben MARK mit dem Symbol ☢ und FIXED mit 🩹 als Info-Kategorien erhalten. signs=true aktiviert die Kennzeichnung am Rand. Kommentare werden dadurch markiert und gesucht, nicht aus dem Quelltext entfernt.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../todo.lua)

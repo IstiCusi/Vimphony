@@ -1,0 +1,9 @@
+# lua/config/scratch.lua
+
+Startnotiz ohne Verlust ungespeicherter Änderungen
+
+setup() öffnet SCRATCH.md im Konfigurationsverzeichnis, wenn Neovim ohne Dateiangabe gestartet wurde. Bei einem Dateinamen auf der Kommandozeile bleibt diese Datei im Vordergrund. Der Scratch-Puffer wird beim Verlassen verborgen statt verworfen und erhält keine Swapdatei. Seine veränderten Inhalte und das modified-Flag bleiben erhalten; ein Fensterwechsel ist kein Speichervorgang.
+
+Die speziellen Scratch-Tasten kommen aus keymaps.scratch und gelten nur für diesen Puffer. Deine vorhandene SCRATCH.md wird im Paket wieder mitgeführt, damit der Einstieg nicht mit einer leeren Ersatzdatei beginnt. Persönlicher Text wurde dabei nicht neu formuliert. [Notizdatei](../../../SCRATCH.md), [Tastenzentrale](../../keymaps.lua).
+
+[Quelldatei](../scratch.lua)

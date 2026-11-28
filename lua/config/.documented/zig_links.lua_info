@@ -1,0 +1,11 @@
+# lua/config/zig_links.lua
+
+Persönliche AnyZig- und Dateiverweise
+
+Das Modul löst anyzig://VERSION/PFAD anhand der lokalen AnyZig-Installation auf. Im hashstore unter ~/.local/share/anyzig wird der Paket-Hash zur Zig-Version gelesen. Der eigentliche Inhalt liegt unter ZIG_GLOBAL_CACHE_DIR oder ersatzweise ~/.cache/zig, jeweils im Unterordner p/HASH. Fehlen Eintrag oder Installation, wird der Fehler angezeigt; es wird keine andere Zig-Version geraten.
+
+:OpenAnyZigDirectory öffnet ein aufgelöstes Verzeichnis bevorzugt mit Oil, anschließend mit Nvim-tree oder dem normalen Editor. open() verarbeitet AnyZig-Verweise sowie file://-Verweise mit optionalem #LZEILE und #LZEILECSPALTE. Beim Öffnen aus einem schwebenden Fenster wird möglichst das vorherige normale Fenster verwendet. Andere URLs gehen an vim.ui.open.
+
+Diese Konfigurationsintegration enthält derzeit auch den angepassten Ziggate-Ablauf. Der bereits veröffentlichte Ziggate-Quellstand bleibt im Sicherungsarchiv erhalten; ein gleichzeitiges Laden beider Varianten würde Befehle und gx doppelt registrieren. Deshalb wird die ungenutzte zweite Kopie ausgelagert, während diese tatsächlich benötigte Integration aktiv bleibt. [gx-Verteiler](../links.lua) entscheidet zuerst über Docpair.
+
+[Quelldatei](../zig_links.lua)

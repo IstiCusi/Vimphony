@@ -1,0 +1,11 @@
+# lua/plugins/nvim-dap.lua
+
+Debugging für C, C++ und Zig
+
+nvim-dap verwaltet Debug-Sitzungen, dap-ui deren Fenster. Deine lokalen Pfade zu OpenDebugAD7 und GDB bleiben erhalten. OpenDebugAD7 ist ein eigener Adapterprozess; GDB wird hier mit --interpreter=dap angesprochen. Ein GDB ohne DAP-Unterstützung erfüllt diese Konfiguration nicht.
+
+C und C++ teilen die Startkonfiguration, Zig besitzt seinen bisherigen Vorschlag unter zig-out/bin. Vor dem Start wird der Programmpfad abgefragt; stopAtEntry hält am Einstieg. Die Ereignisse initialized, terminated und exited öffnen beziehungsweise schließen die Debugoberfläche und aktualisieren die kontextabhängigen Tasten. Dadurch erscheinen Sitzungsaktionen nur, wenn sie sinnvoll verfügbar sind. Der Testrechner besitzt nicht deine konkreten Debuggerinstallationen; deren Existenz prüft checkhealth phonon separat.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../nvim-dap.lua)

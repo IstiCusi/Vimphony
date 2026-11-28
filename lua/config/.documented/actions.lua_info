@@ -1,0 +1,11 @@
+# lua/config/actions.lua
+
+Ausführung der allgemeinen Tastaturaktionen
+
+keymaps.lua beschreibt Tasten und sichtbare Namen; dieses Modul führt ihre Arbeit aus. Dazu gehören Dateisuche im neuen Reiter, Oil im aktuellen Fenster oder Split, Suchmarkierung, Copilot, Drucken, Harpoon und das Öffnen referenzierter Dateien. require-Aufrufe befinden sich innerhalb der Aktionen, damit ein unbenutztes Werkzeug nicht allein durch das Laden der Tastentabelle gestartet wird.
+
+open_include() übergibt erkannte Include-Zeilen an Clective und nutzt sonst das normale gf. open_or_create_file() versucht zuerst gf; erst bei Misserfolg ergänzt es bei Bedarf einen Suffix, erstellt den Zielordner und öffnet einen neuen Puffer. capture_command() führt die eingegebene Ex- oder Shell-Anweisung genau einmal aus und legt ihre Ausgabe in der Zwischenablage ab. Das ist eine echte Befehlsausführung, keine bloße Vorschau.
+
+toggle_copilot() orientiert sich am tatsächlichen Clientzustand und aktualisiert die Statuszeile. restart_lsp() merkt sich die zuvor verbundenen Puffer, stoppt die Clients und startet sie nach einer begrenzten Wartezeit mit ihrer vorhandenen Konfiguration erneut. python_docs() öffnet die Webreferenz zum Wort unter dem Cursor; die lokale Python-Hilfe unter K steht dagegen in [help.lua](../help.lua).
+
+[Quelldatei](../actions.lua)

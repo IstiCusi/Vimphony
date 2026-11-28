@@ -1,0 +1,11 @@
+# lua/plugins/nim-nio.lua
+
+Asynchrone Infrastruktur
+
+Diese kleine Spezifikation stellt nvim-neotest/nvim-nio bereit. Der historische Dateiname nim-nio.lua bleibt erhalten, obwohl der Repositoryname nvim-nio lautet.
+
+Die Bibliothek wird unter anderem von Neorg und der Debugoberfläche benötigt. Sie besitzt hier keine persönlichen Tasten oder sichtbare eigene Anwendung. Eine kleine Datei kann deshalb trotzdem eine notwendige Abhängigkeit beschreiben.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../nim-nio.lua)

@@ -1,0 +1,9 @@
+# tests/plugin_management.py
+
+Frische Lazy-Installation, Update und Restore prüfen
+
+Der Test liest die tatsächlich aufgelösten Quellen aus final_regression.py und legt ein leeres temporäres Pluginverzeichnis an. Reales Lazy klont die entfernten Repositories, checkt die Lockdatei-Commits aus und prüft saubere Git-Arbeitskopien. Danach werden Docpair, Zoxide und Treesitter regulär aktualisiert und alle Quellen aus der ursprünglichen Lockdatei wiederhergestellt.
+
+Dieser Test prüft Git-Verwaltung, nicht sämtliche Buildhooks oder Plugin-Konfigurationen. Diese werden im übrigen Testpaket gesondert ausgeführt. Er verändert weder die produktive Lockdatei noch vorhandene Installationen. Netzwerkzugriff ist erforderlich; fehlgeschlagene Lazy-Aufgaben führen zum Testabbruch.
+
+[Quelldatei](../plugin_management.py)

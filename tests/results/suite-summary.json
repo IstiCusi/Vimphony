@@ -1,0 +1,135 @@
+[
+  {
+    "name": "run-0.11.4",
+    "exit_code": 0,
+    "seconds": 21.5,
+    "log": "run-0.11.4.log",
+    "tail": "/column anchors\nPASS Scratch preserves unsaved edits when leaving its buffer\nPASS No configuration warnings, errors or deprecated API calls in tested workflows\n"
+  },
+  {
+    "name": "personal_contract-0.11.4",
+    "exit_code": 0,
+    "seconds": 4.8,
+    "log": "personal_contract-0.11.4.log",
+    "tail": "hon Space k keeps LSP hover; Python/Clective keys do not leak into Java\nPASS Original callable Lua helpers and the rootmeta module entry point remain available\n"
+  },
+  {
+    "name": "help-0.11.4",
+    "exit_code": 0,
+    "seconds": 14.9,
+    "log": "help-0.11.4.log",
+    "tail": "SS Project metadata is cleared when selecting a different root or leaving a project\nPASS No warnings, errors or deprecated API calls in documentation workflows\n"
+  },
+  {
+    "name": "tui-0.11.4",
+    "exit_code": 0,
+    "seconds": 25.6,
+    "log": "tui-0.11.4.log",
+    "tail": "nal F1 opens the guide from Docpair and q returns to its source\",\n    \"Literal K opens real clangd documentation, focuses it on repeat and closes with q\"\n  ]\n}\n"
+  },
+  {
+    "name": "which_key-0.11.4",
+    "exit_code": 0,
+    "seconds": 15.1,
+    "log": "which_key-0.11.4.log",
+    "tail": "air panes\nPASS Returning to Java removes C/C++ entries while keeping general icons\nPASS Python Space k is shown as hover, without the KickAssembler group label\n"
+  },
+  {
+    "name": "docpair-navigation-0.11.4",
+    "exit_code": 0,
+    "seconds": 2.0,
+    "log": "docpair-navigation-0.11.4.log",
+    "tail": "\",\n    \"Central source gx also uses Docpair navigation\",\n    \"No notifications, warnings or errors during integration flow\"\n  ],\n  \"passed\": 7,\n  \"failed\": 0\n}\n"
+  },
+  {
+    "name": "keymaps-0.11.4",
+    "exit_code": 0,
+    "seconds": 0.0,
+    "log": "keymaps-0.11.4.log",
+    "tail": "PASS clean key definitions and detection of introduced duplicate/prefix conflicts\n"
+  },
+  {
+    "name": "preservation-0.11.4",
+    "exit_code": 0,
+    "seconds": 0.0,
+    "log": "preservation-0.11.4.log",
+    "tail": "PASS 149 original key/mode/context entries present; Plug actions and critical aliases preserved\n"
+  },
+  {
+    "name": "treesitter-0.11.4",
+    "exit_code": 0,
+    "seconds": 0.0,
+    "log": "treesitter-0.11.4.log",
+    "tail": "PASS Markdown/HTML injections and node-list query directives/predicates\n"
+  },
+  {
+    "name": "run-0.12.6",
+    "exit_code": 0,
+    "seconds": 21.4,
+    "log": "run-0.12.6.log",
+    "tail": "/column anchors\nPASS Scratch preserves unsaved edits when leaving its buffer\nPASS No configuration warnings, errors or deprecated API calls in tested workflows\n"
+  },
+  {
+    "name": "personal_contract-0.12.6",
+    "exit_code": 0,
+    "seconds": 4.5,
+    "log": "personal_contract-0.12.6.log",
+    "tail": "hon Space k keeps LSP hover; Python/Clective keys do not leak into Java\nPASS Original callable Lua helpers and the rootmeta module entry point remain available\n"
+  },
+  {
+    "name": "help-0.12.6",
+    "exit_code": 0,
+    "seconds": 14.9,
+    "log": "help-0.12.6.log",
+    "tail": "SS Project metadata is cleared when selecting a different root or leaving a project\nPASS No warnings, errors or deprecated API calls in documentation workflows\n"
+  },
+  {
+    "name": "tui-0.12.6",
+    "exit_code": 0,
+    "seconds": 25.6,
+    "log": "tui-0.12.6.log",
+    "tail": "nal F1 opens the guide from Docpair and q returns to its source\",\n    \"Literal K opens real clangd documentation, focuses it on repeat and closes with q\"\n  ]\n}\n"
+  },
+  {
+    "name": "which_key-0.12.6",
+    "exit_code": 0,
+    "seconds": 15.2,
+    "log": "which_key-0.12.6.log",
+    "tail": "air panes\nPASS Returning to Java removes C/C++ entries while keeping general icons\nPASS Python Space k is shown as hover, without the KickAssembler group label\n"
+  },
+  {
+    "name": "docpair-navigation-0.12.6",
+    "exit_code": 0,
+    "seconds": 2.0,
+    "log": "docpair-navigation-0.12.6.log",
+    "tail": "\",\n    \"Central source gx also uses Docpair navigation\",\n    \"No notifications, warnings or errors during integration flow\"\n  ],\n  \"passed\": 7,\n  \"failed\": 0\n}\n"
+  },
+  {
+    "name": "keymaps-0.12.6",
+    "exit_code": 0,
+    "seconds": 0.0,
+    "log": "keymaps-0.12.6.log",
+    "tail": "PASS clean key definitions and detection of introduced duplicate/prefix conflicts\n"
+  },
+  {
+    "name": "preservation-0.12.6",
+    "exit_code": 0,
+    "seconds": 0.0,
+    "log": "preservation-0.12.6.log",
+    "tail": "PASS 149 original key/mode/context entries present; Plug actions and critical aliases preserved\n"
+  },
+  {
+    "name": "treesitter-0.12.6",
+    "exit_code": 0,
+    "seconds": 0.0,
+    "log": "treesitter-0.12.6.log",
+    "tail": "PASS Markdown/HTML injections and node-list query directives/predicates\n"
+  },
+  {
+    "name": "python-help",
+    "exit_code": 0,
+    "seconds": 0.8,
+    "log": "python-help.log",
+    "tail": "ation cases: builtins, aliases, multiline imports, source/method docstrings, incomplete source, no buffer-code execution, unrelated imports and missing symbols\n"
+  }
+]

@@ -1,0 +1,11 @@
+# tests/documentation.py
+
+Notizzuordnung, Querverweise und Erhalt ausführbarer Lua-Dateien
+
+Prüft jeden Eintrag der Dokumentationsinventur auf existierende Quelle, ausführliche Notiz und gültige relative Verweise. Kompiliert alle eigenen Lua-Konfigurationen und vergleicht unveränderte Dateien anhand ihres Bytecodes mit dem Stand im inneren Sicherungsarchiv. Die wenigen beabsichtigten Codeänderungen werden als eigene Liste im Ergebnis genannt.
+
+Mit echtem Docpair drückt der Test Space pp für elf tatsächliche Dateien und verlangt sofort Notes. Dazu gehören auch die verschobenen Anleitungen, die Inventur und ein Prüfbericht. Ein relativer Verweis aus der externen keymaps-Erklärung muss die Zielquelle samt externer Notiz öffnen. Deutsche Erklärblöcke im Lua-Code werden nicht mehr erwartet; deren alte Kopfmarkierung führt zum Fehler.
+
+Zusätzlich verlangt der Test ein einziges Dokumentationsverzeichnis doc/, die mitgelieferte PDF, den einmaligen Erklärabsatz in der Neovim-Hilfe und einen Inventureintrag für jede eigene ausgelieferte Datei. Laufzeitinstallationen und das Sicherungs-ZIP werden dabei gesondert behandelt. Dadurch fällt eine unvollständig umgezogene Dokumentation bei einer späteren Prüfung auf.
+
+[Quelldatei](../documentation.py)

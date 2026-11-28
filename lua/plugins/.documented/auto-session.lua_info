@@ -1,0 +1,11 @@
+# lua/plugins/auto-session.lua
+
+Sitzungen ausdrücklich speichern und wiederherstellen
+
+auto-session wird beim Start geladen und speichert weiterhin unter sessions im Konfigurationsverzeichnis. auto_restore und auto_save sind beide false. Eine Sitzung wird deshalb nicht allein durch einen Start oder Fensterwechsel ungefragt wiederhergestellt oder überschrieben.
+
+Space ws/wr/wd speichert, lädt beziehungsweise entfernt eine Sitzung außerhalb der lokalen Vimwiki-Belegungen. Die Sitzung umfasst unter anderem Puffer, Fenster, Reiter, Faltungen und lokale Optionen. ~/Downloads bleibt ausgenommen. Vorhandene Sitzungsdateien aus deinem Original sind zusätzlich vollständig im Sicherungsarchiv erhalten. Die Tests verwenden einen isolierten Sitzungsordner und greifen nicht auf deine Arbeitsstände zu.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../auto-session.lua)

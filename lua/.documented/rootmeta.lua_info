@@ -1,0 +1,7 @@
+# lua/rootmeta.lua
+
+Kompatibler alter Modulname
+
+Diese kleine Datei gibt das Modul config.rootmeta zurück. Bestehende Skripte mit require("rootmeta") erhalten dadurch dieselbe Tabelle und denselben Zustand wie neuer Code mit require("config.rootmeta"). Die Weiterleitung ist keine zweite Implementierung und darf nicht durch eine unabhängige Kopie ersetzt werden. Ohne sie würden alte persönliche Aufrufe trotz identischer neuer Funktionalität abbrechen. Die eigentliche Erklärung und die Projektbefehle stehen in [config/rootmeta.lua](../config/rootmeta.lua).
+
+[Quelldatei](../rootmeta.lua)

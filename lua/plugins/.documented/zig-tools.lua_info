@@ -1,0 +1,14 @@
+# Frühere lua/plugins/zig-tools.lua
+
+Historische Erklärung zum inzwischen deaktivierten zig-tools-Plugin.
+
+Die zugehörige Lua-Spezifikation ist im aktuellen Upload nicht vorhanden.
+Diese Notiz bleibt als Erklärung des früheren Stands erhalten und lädt das
+Plugin nicht. Der aktuelle Dateiindex führt deshalb keine aktive
+`lua/plugins/zig-tools.lua` mehr auf.
+
+Im früheren Stand wurde zig-tools nur bei Dateityp zig geladen und mit seinen Standardoptionen eingerichtet. Toggleterm und Plenary waren die benötigten Abhängigkeiten.
+
+Das Toggleterm-Setup bleibt ausschließlich in toggleterm.lua. Zig und ZLS stammen weiterhin aus deinen vorhandenen Werkzeugpfaden; dieses Plugin ersetzt weder ZVM noch die AnyZig-Linkauflösung. Dadurch bleiben Bearbeitungswerkzeuge, Sprachserver und Versionsverweise getrennt nachvollziehbar.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).

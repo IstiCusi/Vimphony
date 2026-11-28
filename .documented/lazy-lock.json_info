@@ -1,0 +1,9 @@
+# lazy-lock.json
+
+Festgelegte Plugin-Commits
+
+Diese reine JSON-Datei hält pro Lazy-Plugin den Branch und vollständigen Git-Commit fest. Die Revisionen sind veröffentlichte Git-Objekte und werden durch :Lazy restore wiederhergestellt. Insbesondere Docpair und dein Zoxide-Fork enthalten jetzt die zuvor lokalen Fixes in ihren Commits.
+
+Keine zusätzlichen Arbeitskopie-Änderungen sind zum Rekonstruieren dieses Stands nötig. Das archivierte Diagnostik-Plugin ist durch die eigene Konfiguration ersetzt und deshalb nicht mehr in dieser Liste. Mason-Paketversionen und Parsergrammatiken sind keine Lazy-Plugins; sie stehen an ihren jeweiligen Konfigurationsstellen. [Quellen](../doc/guides/PLUGIN-QUELLEN.md), [Mason](../lua/plugins/mason.lua).
+
+[Quelldatei](../lazy-lock.json)

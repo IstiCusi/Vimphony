@@ -1,0 +1,7 @@
+# doc/tags
+
+Index der Neovim-Hilfe
+
+Diese tabulatorgetrennte Datei ordnet Help-Tags ihren Dokumenten zu. Neovim findet damit etwa :help phonon. Es ist ein erzeugter Suchindex, keine Lua-Konfiguration. Nach Änderungen an Help-Tags mit :helptags auf das doc-Verzeichnis neu erzeugen; keine gewöhnlichen Markdown-Kommentare einfügen.
+
+[Quelldatei](../tags)

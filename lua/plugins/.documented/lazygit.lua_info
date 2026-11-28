@@ -1,0 +1,11 @@
+# lua/plugins/lazygit.lua
+
+Git-Oberfläche im Editor
+
+lazygit.nvim verbindet Neovim mit dem separat zu installierenden Programm lazygit. Es wird über seine verschiedenen LazyGit-Befehle oder die zentralen Tasten geladen und benötigt Plenary.
+
+Die aufgeführten Befehle decken die allgemeine Oberfläche, deren Konfiguration und Datei- beziehungsweise Filteransichten ab. Ein fehlendes lazygit-Programm lässt sich nicht durch erneutes Laden des Lua-Plugins beheben. Die Tastenzentrale bleibt der Ort für persönliche Belegungen.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../lazygit.lua)

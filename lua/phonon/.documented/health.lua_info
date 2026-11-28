@@ -1,0 +1,11 @@
+# lua/phonon/health.lua
+
+Nachvollziehbare Prüfung der persönlichen Voraussetzungen
+
+:checkhealth phonon führt check() aus. Zuerst werden Editorversion und wichtige Programme geprüft, anschließend deine konkreten SDK-, Compiler- und Debuggerpfade. Fehlende optionale Werkzeuge werden als Warnung für die betreffende Funktion ausgewiesen. Eine Maschine ohne Amiga-SDK muss dadurch nicht so aussehen, als wäre die Amiga-Funktion erfolgreich getestet worden.
+
+Der letzte Abschnitt ruft die zentrale Tastenprüfung auf und meldet Konflikte mit Modus und Kontext. Hinweise erinnern an die ursprünglichen Startzustände Diagnostikanzeige AUS und Copilot AUS sowie die zugehörigen Tasten. Die Prüfung installiert nichts und ändert keine SDKs. Mason-Programme erscheinen gegebenenfalls erst nach deren Installation in PATH. [Kompatibilität](../../config/compat.lua), [Mason](../../plugins/mason.lua), [Clective](../../plugins/clective.lua).
+
+Auch dotnet wird als benötigtes Programm geprüft. Mason liefert die C#-Server, setzt aber ein separat vorhandenes .NET-SDK voraus. Die Versionskombination für deinen Rechner erklärt [C#-Installation](../../../doc/guides/CSHARP.md). Diese Erreichbarkeitsprüfung allein beweist noch keine erfolgreiche Serverinstallation.
+
+[Quelldatei](../health.lua)

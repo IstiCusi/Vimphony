@@ -1,0 +1,7 @@
+# examples/context-demo.java
+
+Java-Kontext zum Gegenprüfen: Clective-Tasten sollen hier nicht allein wegen vorher geöffneter C-Dateien erscheinen.
+
+Diese Datei gehört zur mitgelieferten Konfiguration, ihren Beispielen oder ihrer Wartung. Sie ist kein zusätzlicher Plugin-Einstieg. Bei Änderungen die zugehörigen Quelloptionen und die aktuelle Prüfung gemeinsam betrachten; ein früherer Ergebnistext ist kein Ersatz für einen neuen Testlauf.
+
+[Datei öffnen](../context-demo.java)

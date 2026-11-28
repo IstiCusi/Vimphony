@@ -1,0 +1,11 @@
+# lua/plugins/treesitter.lua
+
+Parser, Syntaxbereiche und inkrementelle Auswahl
+
+Der offizielle master-Branch bleibt erhalten, weil Neorg und die bisherige inkrementelle Auswahl seine API benötigen. Lazy lädt ihn unverändert nach installations/plugins/nvim-treesitter; gebaute Parser liegen separat in installations/treesitter. build=:TSUpdate aktualisiert Parser nach Pluginänderungen. Ein Wechsel auf main wäre eine eigene Migration.
+
+Highlighting, Einrückung und die vorhandene Sprachliste bleiben aktiv. norg und norg_meta erhalten explizite Grammatikquellen und Scannerdateien. config.compat.treesitter_generation konfiguriert den CLI-Aufruf ohne das entfernte --no-bindings. Der Query-Adapter berücksichtigt die Capture-Form unter 0.12; die Tasten für inkrementelle Auswahl kommen aus keymaps.
+
+Upstream unterstützt master für Neovim 0.10/0.11 und CLI bis 0.25.x. Die zusätzlichen Tests mit 0.12.6 und CLI 0.26.3 sind konkrete Beobachtungen, keine allgemeine Freigabe. Der offizielle Installer enthält noch einen veralteten vim.validate-Aufruf. Dieser wird weder lokal gepatcht noch global stummgeschaltet. [Versionsanpassung](../../config/compat.lua), [Query-Adapter](../../config/treesitter_queries.lua), [Prüfbericht](../../../doc/guides/VALIDATION.md).
+
+[Quelldatei](../treesitter.lua)

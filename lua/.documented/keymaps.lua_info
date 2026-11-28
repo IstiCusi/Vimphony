@@ -1,0 +1,60 @@
+# lua/keymaps.lua
+
+Zentrale Tasten, Kontexte und Which-Key-Symbole
+
+Diese Datei enthält deine persönlichen Tastenauswahl, englischen Menübeschreibungen und Symbole. Vorhandene Trennlinien und Kommentare bleiben erhalten. Aktionen werden überwiegend als verzögerte Funktionsaufrufe hinterlegt: Das bloße Anzeigen des Which-Key-Menüs darf weder Clective in einer Java-Datei laden noch eine Datei öffnen. Die Implementierungen stehen in config/actions.lua, config/help.lua oder im zuständigen Plugin.
+
+Es gibt drei Anwendungswege. setup() installiert globale Belegungen und Ereignisbehandlung. Tabellen wie telescope und docpair werden von Lazy gelesen, damit dieselbe Taste zugleich das passende Plugin laden kann. Dateityp- und LSP-Belegungen werden mit Eigentümerkennung pro Puffer ersetzt. Beim Wechsel von C nach Java werden dadurch nur die eigenen C-Tasten entfernt. Fremde Belegungen dürfen dabei nicht gelöscht werden. LSP-Aktionen hängen von den Fähigkeiten der tatsächlich verbundenen Server ab; bei mehreren Clients bleiben weiterhin verfügbare Aktionen erhalten.
+
+Ctrl+h/j/k/l wechselt das Fenster. Space+Tab wechselt den Puffer, Tab im Normalmodus den Reiter. Space pp öffnet vorhandene externe .documented-Notizen direkt in Notes; ohne Notiz bleibt die Textansicht. Space pp öffnet vorhandene externe .documented-Notizen direkt in Notes; ohne Notiz bleibt die Textansicht. Space pp öffnet vorhandene externe .documented-Notizen direkt in Notes; ohne Notiz bleibt die Textansicht. Space pm verändert nur die Docpair-Darstellung. Space GG leert den Puffer über das schwarze Register und erhält die Zwischenablage; u macht den Eingriff rückgängig. K liefert Kontextinformation, F1 die Konfigurationshilfe und Shift+F1 Neovims Hilfe. In Vimwiki haben die ursprünglichen lokalen Space wr/wd Vorrang vor den globalen Sitzungsaktionen. Die Symbole in groups und which_key_icons schmücken vorhandene Aktionen; sie erzeugen keine zusätzlichen Tasten.
+
+Eine Änderung benötigt immer den passenden Modus und Geltungsbereich. audit() untersucht doppelte oder mehrdeutige persönliche Definitionen; die Integrationstests prüfen zusätzlich wirkliche Eingaben und Popup-Inhalte. Plugin-eigene Standardbelegungen werden dadurch nicht vollständig inventarisiert. Siehe [Aktionen](../config/actions.lua), [Hilfe](../config/help.lua) und [Tastenreferenz](../../doc/guides/KEYS.md).
+
+[Quelldatei](../keymaps.lua)
+
+## Einzelne Funktionen
+
+### `M.oil`
+
+Erzeugt Oil-spezifische Tasten einschließlich Hilfe, Split, Refresh und optionalem Docpair-Öffnen. Die allgemeinen Fenstertasten bleiben konsistent.
+
+### `M.nvimtree`
+
+Ergänzt die Aktionen ausschließlich im angehängten Dateibaum-Puffer. Der normale Quellpuffer erhält dadurch keine Dateibaum-Tasten.
+
+### `M.telescope_input`
+
+Liefert die Tasten für den Telescope-Eingabepuffer. Dies ist ein eigener Kontext und kann Insert-Tasten anders verwenden als ein Quelltext.
+
+### `M.cmp`
+
+Verbindet die Completion-Tasten mit Menüauswahl und Snippet-Sprüngen. Fallbacks erhalten die normale Tastenwirkung, wenn keine passende Completion-Aktion vorliegt.
+
+### `M.git`
+
+Installiert Git-Aktionen für einen von Gitsigns unterstützten Puffer. Im Diff-Modus sollen die vorgesehenen normalen Bewegungen erhalten bleiben.
+
+### `M.apply`
+
+Registriert Einträge aus einer persönlichen Tastentabelle. Ein optionaler Puffer begrenzt die Gültigkeit auf dieses Dokument.
+
+### `replace`
+
+Ersetzt ausschließlich die Belegungen dieses Eigentümers im angegebenen Puffer. Bereits von fremdem Code geänderte Tasten dürfen dabei nicht blind entfernt werden.
+
+### `M.lsp`
+
+Ermittelt die gemeinsamen Fähigkeiten der aktuell gültigen LSP-Clients. Beim Detach wird der betreffende Client ausgenommen, andere weiterhin verfügbare Aktionen bleiben bestehen.
+
+### `M.refresh_debug`
+
+Aktualisiert Debug-Tasten entsprechend Dateityp und Sitzungszustand. Space GG bleibt unabhängig davon als globale Pufferaktion erhalten.
+
+### `M.setup`
+
+Registriert globale Tasten und Ereignisse für wechselnde Kontexte. Plugin-Tastentabellen, die Lazy besitzt, werden nicht nochmals global installiert.
+
+### `M.audit`
+
+Sucht doppelte beziehungsweise mehrdeutige Präfixe in den persönlichen Modus- und Kontextdefinitionen. Das ersetzt keine Prüfung sämtlicher Drittanbieter-Defaults.
+

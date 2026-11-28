@@ -1,0 +1,11 @@
+# lua/plugins/image.lua
+
+Bilder in Markdown und Neorg
+
+image.nvim wird für norg und markdown geladen. Es benutzt das Kitty-Grafikprotokoll und ImageMagick über magick_cli. Deshalb genügt ein erfolgreiches Lua-Setup nicht zum Beweis einer sichtbaren Bildausgabe: Terminal und externes Programm müssen passen.
+
+Die maximalen Bildmaße bleiben 80 mal 20. Markdown- und Neorg-Integration bleiben eingeschaltet; Neorg kann entfernte Bilder laden und räumt im Insertmodus die Darstellung weg. Fehler beim Laden oder Einrichten werden als Warnung beziehungsweise Fehler gemeldet. Die Integrationstests ersetzen die Terminalgrafik ausdrücklich und behaupten dafür keinen realen Kitty-Test.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../image.lua)

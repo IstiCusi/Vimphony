@@ -1,0 +1,9 @@
+# tests/preservation.lua
+
+Prüfdatei: preservation.lua
+
+Vergleicht die 149 ursprünglichen Tasten-/Modus-/Kontextdefinitionen mit der aktuellen Zentrale. Kritische Plug-Ziele und Aliase werden ebenfalls kontrolliert. Der eingefrorene Originalbestand darf nicht aus dem Cleanup neu erzeugt werden.
+
+Die Datei ist ein Entwicklungs- und Regressionswerkzeug. Sie wird nicht beim gewöhnlichen Neovim-Start ausgeführt. Aufruf und Voraussetzungen stehen in [tests/README.md](../README.md). Ergebnisse sind nur für den tatsächlich ausgeführten Editor- und Pluginstand gültig.
+
+[Quelldatei](../preservation.lua)

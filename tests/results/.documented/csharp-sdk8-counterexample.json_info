@@ -1,0 +1,7 @@
+# tests/results/csharp-sdk8-counterexample.json
+
+Gegenprobe des csharp-ls-SDK-Konflikts
+
+Die Gegenprobe verwendet den echten dotnet-tool-Aufruf mit SDK 8.0.407 und csharp-ls 0.24.0. reproduced=true bedeutet, dass die Installation wie erwartet mit der vom Benutzer beobachteten XML-Meldung fehlschlug. Das ist ein Ursachenbeleg, kein positiver Installationsnachweis. Die zwei csharp-Versionsberichte dokumentieren getrennt den reparierten Stand.
+
+[Hintergrund](../../../doc/guides/CSHARP.md) · [Bericht](../csharp-sdk8-counterexample.json)

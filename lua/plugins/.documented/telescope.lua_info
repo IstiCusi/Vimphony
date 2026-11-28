@@ -1,0 +1,9 @@
+# lua/plugins/telescope.lua
+
+Datei-, Text- und Verzeichnissuche
+
+Telescope wird über seine Befehle oder zentralen Suchtasten geladen. Abhängigkeiten sind Plenary, Symbole, Trouble, TODO-Suche, fzf-native und Zoxide. fzf-native benötigt make und einen C-Compiler. Die Zoxide-Erweiterung benötigt zusätzlich das Programm zoxide in PATH.
+
+Die Standards verwenden kompakte Pfade. Eingabetasten stammen aus keymaps.telescope_input(), danach werden fzf und zoxide geladen. Als Zoxide-Quelle ist jetzt dein veröffentlichter Fork IstiCusi/nvim-zoxide eingetragen. Sein Fix verschiebt beide vollständigen Prozess-Callbacks auf den normalen Ereignisablauf, sodass auch Benachrichtigungen und nachfolgende Auswahlaktionen Neovim-APIs aufrufen dürfen. Es gibt kein lokales Diff und keine Update-Sperre. Die konkrete Revision hält lazy-lock.json fest. [Tasten](../../keymaps.lua), [Quellen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../telescope.lua)

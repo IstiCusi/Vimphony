@@ -1,0 +1,47 @@
+{
+  "default_profile": "project",
+  "build_dirs": [
+    "build"
+  ],
+  "profiles": {
+    "NDK3.5-c": {
+      "label": "Amiga NDK 3.5 · C",
+      "language": "c",
+      "include_dirs": [
+        "~/Development/codesnips/amiga/AmigaDevCD/NDK/NDK_3.5/Include/include_h"
+      ],
+      "system_headers": false,
+      "build": "ignore"
+    },
+    "amiga-c": {
+      "label": "Amiga C",
+      "language": "c",
+      "include_dirs": [
+        "~/Development/codesnips/amiga/include"
+      ],
+      "system_headers": false,
+      "build": "ignore"
+    },
+    "c64": {
+      "label": "C64 · Oscar64 C",
+      "language": "c",
+      "include_dirs": [
+        "~/Development/lang/C64-oscar64/include"
+      ],
+      "system_headers": false,
+      "build": "ignore"
+    },
+    "native-c": {
+      "language": "c",
+      "compiler": "gcc",
+      "label": "Linux C (GCC)",
+      "discover": true
+    },
+    "native-cpp": {
+      "language": "cpp",
+      "compiler": "g++",
+      "label": "Linux C++ (G++)",
+      "discover": true
+    }
+  }
+}

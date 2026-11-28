@@ -1,0 +1,11 @@
+# lua/plugins/linting.lua
+
+Lint-Ergebnisse mit dem gewählten C/C++-Kontext
+
+nvim-lint wird vor dem Lesen oder Anlegen einer Datei eingerichtet. Die Dateityp-Tabelle behält eslint_d, pylint, clangtidy, luacheck und checkstyle bei. Die Ereignisse BufEnter, BufWritePost und InsertLeave lösen die Prüfung nur für benannte gewöhnliche Dateipuffer aus.
+
+Für clang-tidy wird die ursprüngliche Parserdefinition erhalten. Ist Clective geladen und liefert einen Kontext, erhält der Linter dessen Compile-Argumente und Arbeitsverzeichnis. Dadurch untersucht er Amiga- oder C64-Code nicht versehentlich ausschließlich mit Host-Headern. Die ursprüngliche Definition wird pro Aufruf kopiert, damit Einstellungen eines Projekts nicht ins nächste durchschlagen. Fehlende Programme werden in der normalen Konfiguration nicht durch einen allgemeinen stillen Filter versteckt.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../linting.lua)

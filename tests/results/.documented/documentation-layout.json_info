@@ -1,0 +1,9 @@
+# tests/results/documentation-layout.json
+
+Nachweis der Dokumentationsumordnung und der unveränderten ausführbaren Konfiguration.
+
+Dieser Bericht prüft die Umordnung des bereits ausgelieferten Gesamtpakets. Jede frühere Datei muss am bisherigen oder am zugeordneten neuen Ort vorhanden sein. Die ursprüngliche Sicherung bleibt bytegleich. Die ausgeführten Lua-Dateien werden für beide geprüften Neovim-Versionen über ihre kompilierten Funktionen mit dem Stand vor der Umordnung verglichen; reine Kommentaränderungen dürfen die Funktion nicht verändern. Die Lockdatei wird separat auf identischen Inhalt geprüft.
+
+Außerdem werden die vorhandenen lokalen Markdown-Verweise, die neue Dokumentationsstruktur und die aufgenommenen PDF-Dateien geprüft. Historische Berichte behalten ihre damaligen Beobachtungen und darin erfassten Testpfade. [Aktuelle Testgrenzen](../../../doc/guides/VALIDATION.md) und [Dateiindex](../../../doc/guides/DATEIEN-DE.md) erklären den Zusammenhang.
+
+[Quelldatei](../documentation-layout.json)

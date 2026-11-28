@@ -1,0 +1,11 @@
+# lua/plugins/trouble.lua
+
+Diagnosen und Fundstellen als Liste
+
+Trouble wird über seinen Befehl oder die zentralen Trouble-Tasten geladen. Dateisymbole und TODO-Kommentare sind als Abhängigkeiten angegeben.
+
+focus=true legt den Fokus beim Öffnen in die Liste. Die Darstellung gesammelter Diagnosen ist unabhängig davon, ob virtuelle Texte oder Zeichen im Quellpuffer durch Space nd ausgeblendet sind. Die Diagnose-Daten werden durch diesen Anzeige-Schalter nicht gelöscht.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../trouble.lua)

@@ -1,0 +1,9 @@
+# tests/parser_install.py
+
+Echte Parsererzeugung mit gesondertem Deprecation-Befund
+
+Lädt Grammatiken aus dem Netz, erzeugt bei Bedarf Parserquellen, kompiliert und lädt die Parser in einem isolierten Editor. Der LaTeX-Fall prüft zusätzlich einen Syntaxbaum und die Highlight-Query. Verwendet die echten Treesitter-Optionen des Setups und einen ausdrücklich angegebenen CLI-Pfad.
+
+Standardmäßig scheitert der Test auch bei Deprecated-Aufrufen. Die ausdrückliche Option --allow-known-deprecation erlaubt nur den bekannten vim.validate-Aufruf aus install.lua beim festgelegten offiziellen master-Commit. functional_passed und deprecation_free bleiben getrennt; Aufruf, Trace und Meldungen stehen im Bericht. Neue oder anders verursachte Deprecations werden dadurch nicht pauschal akzeptiert. --reproduce-old stellt den entfernten --no-bindings-Aufruf für eine Gegenprobe wieder her.
+
+[Quelldatei](../parser_install.py)

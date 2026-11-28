@@ -1,0 +1,626 @@
+[
+  {
+    "name": "Comment.nvim",
+    "url": "https://github.com/numToStr/Comment.nvim.git",
+    "locked": "e30b7f2008e52442154b66f7c519bfd2f1e32acb",
+    "actual": "e30b7f2008e52442154b66f7c519bfd2f1e32acb",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "LuaSnip",
+    "url": "https://github.com/L3MON4D3/LuaSnip.git",
+    "locked": "642b0c595e11608b4c18219e93b88d7637af27bc",
+    "actual": "642b0c595e11608b4c18219e93b88d7637af27bc",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "auto-session",
+    "url": "https://github.com/rmagatti/auto-session.git",
+    "locked": "02a5588f677970a9bc784115c62bef9e5855499b",
+    "actual": "02a5588f677970a9bc784115c62bef9e5855499b",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "bufferline.nvim",
+    "url": "https://github.com/akinsho/bufferline.nvim.git",
+    "locked": "655133c3b4c3e5e05ec549b9f8cc2894ac6f51b3",
+    "actual": "655133c3b4c3e5e05ec549b9f8cc2894ac6f51b3",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "c64-vim-color-scheme",
+    "url": "https://github.com/tssm/c64-vim-color-scheme.git",
+    "locked": "e5deaa7302ffdd5374ebf87d000f5bca53079468",
+    "actual": "e5deaa7302ffdd5374ebf87d000f5bca53079468",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "catppuccin",
+    "url": "https://github.com/catppuccin/nvim.git",
+    "locked": "edefef779ab08ce1a4a404713e3012b0d202bd35",
+    "actual": "edefef779ab08ce1a4a404713e3012b0d202bd35",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "clective",
+    "url": "https://github.com/IstiCusi/Clective.nvim.git",
+    "locked": "211f3e6c11b187d1f065d786d01c9702cc9ec172",
+    "actual": "211f3e6c11b187d1f065d786d01c9702cc9ec172",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "cmake-tools.nvim",
+    "url": "https://github.com/Civitasv/cmake-tools.nvim.git",
+    "locked": "782a254c62a61af1d4febddd0d6dbc5ea414a027",
+    "actual": "782a254c62a61af1d4febddd0d6dbc5ea414a027",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "cmp-buffer",
+    "url": "https://github.com/hrsh7th/cmp-buffer.git",
+    "locked": "b74fab3656eea9de20a9b8116afa3cfc4ec09657",
+    "actual": "b74fab3656eea9de20a9b8116afa3cfc4ec09657",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "cmp-calc",
+    "url": "https://github.com/hrsh7th/cmp-calc.git",
+    "locked": "5947b412da67306c5b68698a02a846760059be2e",
+    "actual": "5947b412da67306c5b68698a02a846760059be2e",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "cmp-nvim-lsp",
+    "url": "https://github.com/hrsh7th/cmp-nvim-lsp.git",
+    "locked": "cd4ee08a988deb47ac3726f418fb27fe1a95729d",
+    "actual": "cd4ee08a988deb47ac3726f418fb27fe1a95729d",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "cmp-path",
+    "url": "https://github.com/hrsh7th/cmp-path.git",
+    "locked": "c642487086dbd9a93160e1679a1327be111cbc25",
+    "actual": "c642487086dbd9a93160e1679a1327be111cbc25",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "cmp_luasnip",
+    "url": "https://github.com/saadparwaiz1/cmp_luasnip.git",
+    "locked": "98d9cb5c2c38532bd9bdb481067b20fea8f32e90",
+    "actual": "98d9cb5c2c38532bd9bdb481067b20fea8f32e90",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "conform.nvim",
+    "url": "https://github.com/stevearc/conform.nvim.git",
+    "locked": "016802de402556da54c36bd7359b441266b01cdd",
+    "actual": "016802de402556da54c36bd7359b441266b01cdd",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "copilot-cmp",
+    "url": "https://github.com/zbirenbaum/copilot-cmp.git",
+    "locked": "15fc12af3d0109fa76b60b5cffa1373697e261d1",
+    "actual": "15fc12af3d0109fa76b60b5cffa1373697e261d1",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "copilot.lua",
+    "url": "https://github.com/zbirenbaum/copilot.lua.git",
+    "locked": "ba6c1c7e7b2b6b0a93838097bd09c7c83afa30d3",
+    "actual": "ba6c1c7e7b2b6b0a93838097bd09c7c83afa30d3",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "docpair.nvim",
+    "url": "https://github.com/IstiCusi/docpair.nvim.git",
+    "locked": "31ab5f4ec31e4261ff6a0e141deb7f7d694049b0",
+    "actual": "31ab5f4ec31e4261ff6a0e141deb7f7d694049b0",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "dressing.nvim",
+    "url": "https://github.com/stevearc/dressing.nvim.git",
+    "locked": "2d7c2db2507fa3c4956142ee607431ddb2828639",
+    "actual": "2d7c2db2507fa3c4956142ee607431ddb2828639",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "friendly-snippets",
+    "url": "https://github.com/rafamadriz/friendly-snippets.git",
+    "locked": "7a1c9f7897a4eb078b157a04c7af81e5869215b1",
+    "actual": "7a1c9f7897a4eb078b157a04c7af81e5869215b1",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "gitsigns.nvim",
+    "url": "https://github.com/lewis6991/gitsigns.nvim.git",
+    "locked": "c0862d382a35b7b45757d8d151a6a634c09bf3ce",
+    "actual": "c0862d382a35b7b45757d8d151a6a634c09bf3ce",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "godbolt.nvim",
+    "url": "https://github.com/p00f/godbolt.nvim.git",
+    "locked": "c152af0013f5cd128736b290a3225e7d87525f1f",
+    "actual": "c152af0013f5cd128736b290a3225e7d87525f1f",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "gruber-darker.nvim",
+    "url": "https://github.com/blazkowolf/gruber-darker.nvim.git",
+    "locked": "35cb97959ef01f7193c94c404c13ddb3d4346654",
+    "actual": "35cb97959ef01f7193c94c404c13ddb3d4346654",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "harpoon",
+    "url": "https://github.com/ThePrimeagen/harpoon.git",
+    "locked": "87b1a3506211538f460786c23f98ec63ad9af4e5",
+    "actual": "87b1a3506211538f460786c23f98ec63ad9af4e5",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "image.nvim",
+    "url": "https://github.com/3rd/image.nvim.git",
+    "locked": "365e2ace0f619164ae6fd2f6f1d2807775dd6849",
+    "actual": "365e2ace0f619164ae6fd2f6f1d2807775dd6849",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "indent-blankline.nvim",
+    "url": "https://github.com/lukas-reineke/indent-blankline.nvim.git",
+    "locked": "f1e186e44d3b7f9ae918008e2c28ce37c6023d2d",
+    "actual": "f1e186e44d3b7f9ae918008e2c28ce37c6023d2d",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "kicknvim",
+    "url": "https://github.com/IstiCusi/kicknvim.git",
+    "locked": "93e609ec43d5a2f2c0e91895e17a7321654cf830",
+    "actual": "93e609ec43d5a2f2c0e91895e17a7321654cf830",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "kitty-scrollback.nvim",
+    "url": "https://github.com/mikesmithgh/kitty-scrollback.nvim.git",
+    "locked": "4994c85e0f291598d0748488653c83cb698fd281",
+    "actual": "4994c85e0f291598d0748488653c83cb698fd281",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "lazy.nvim",
+    "url": "https://github.com/folke/lazy.nvim.git",
+    "locked": "306a05526ada86a7b30af95c5cc81ffba93fef97",
+    "actual": "306a05526ada86a7b30af95c5cc81ffba93fef97",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "lazydev.nvim",
+    "url": "https://github.com/folke/lazydev.nvim.git",
+    "locked": "ff2cbcba459b637ec3fd165a2be59b7bbaeedf0d",
+    "actual": "ff2cbcba459b637ec3fd165a2be59b7bbaeedf0d",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "lazygit.nvim",
+    "url": "https://github.com/kdheepak/lazygit.nvim.git",
+    "locked": "9ffc6103926718f7070fb4017694543cd7dc9718",
+    "actual": "9ffc6103926718f7070fb4017694543cd7dc9718",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "leap.nvim",
+    "url": "https://codeberg.org/andyg/leap.nvim",
+    "locked": "277e04fad21e3af05a55cc414757b09a704f2a92",
+    "actual": "277e04fad21e3af05a55cc414757b09a704f2a92",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "lspkind.nvim",
+    "url": "https://github.com/onsails/lspkind.nvim.git",
+    "locked": "c7274c48137396526b59d86232eabcdc7fed8a32",
+    "actual": "c7274c48137396526b59d86232eabcdc7fed8a32",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "lua-utils.nvim",
+    "url": "https://github.com/nvim-neorg/lua-utils.nvim.git",
+    "locked": "e565749421f4bbb5d2e85e37c3cef9d56553d8bd",
+    "actual": "e565749421f4bbb5d2e85e37c3cef9d56553d8bd",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "lualine.nvim",
+    "url": "https://github.com/nvim-lualine/lualine.nvim.git",
+    "locked": "221ce6b2d999187044529f49da6554a92f740a96",
+    "actual": "221ce6b2d999187044529f49da6554a92f740a96",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "mason-lspconfig.nvim",
+    "url": "https://github.com/mason-org/mason-lspconfig.nvim.git",
+    "locked": "97ccf96bb2e7adb5f82975068bd4c7307d2afa8a",
+    "actual": "97ccf96bb2e7adb5f82975068bd4c7307d2afa8a",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "mason-tool-installer.nvim",
+    "url": "https://github.com/WhoIsSethDaniel/mason-tool-installer.nvim.git",
+    "locked": "443f1ef8b5e6bf47045cb2217b6f748a223cf7dc",
+    "actual": "443f1ef8b5e6bf47045cb2217b6f748a223cf7dc",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "mason.nvim",
+    "url": "https://github.com/mason-org/mason.nvim.git",
+    "locked": "2a6940af80375532e5e9e7c1f2fc6319a1b7a69d",
+    "actual": "2a6940af80375532e5e9e7c1f2fc6319a1b7a69d",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "mini.trailspace",
+    "url": "https://github.com/echasnovski/mini.trailspace.git",
+    "locked": "2b58478e717a8ea016d42f611cf7fbcf7b7c0037",
+    "actual": "2b58478e717a8ea016d42f611cf7fbcf7b7c0037",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "nabla.nvim",
+    "url": "https://github.com/jbyuki/nabla.nvim.git",
+    "locked": "9b69b709063ccf40ac36fabb4fff7d90b3736475",
+    "actual": "9b69b709063ccf40ac36fabb4fff7d90b3736475",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "neorg",
+    "url": "https://github.com/nvim-neorg/neorg.git",
+    "locked": "a09e0bb9b32e2d0406d4503ae8c1a7ad2ca83eae",
+    "actual": "a09e0bb9b32e2d0406d4503ae8c1a7ad2ca83eae",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "nui.nvim",
+    "url": "https://github.com/MunifTanjim/nui.nvim.git",
+    "locked": "10fc361835c856ba4233ef5ea135b919bf3dce97",
+    "actual": "10fc361835c856ba4233ef5ea135b919bf3dce97",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "nvim-autopairs",
+    "url": "https://github.com/windwp/nvim-autopairs.git",
+    "locked": "3172f40c16563db871a58f20d205c710ad782311",
+    "actual": "3172f40c16563db871a58f20d205c710ad782311",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "nvim-cmp",
+    "url": "https://github.com/hrsh7th/nvim-cmp.git",
+    "locked": "fe29aba4117227a6df637bc41e4b4fb4e98864a0",
+    "actual": "fe29aba4117227a6df637bc41e4b4fb4e98864a0",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "nvim-cmp-buffer-lines",
+    "url": "https://github.com/amarakon/nvim-cmp-buffer-lines.git",
+    "locked": "924ccc04dc5c919b6baa05d45818025baa82699a",
+    "actual": "924ccc04dc5c919b6baa05d45818025baa82699a",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "nvim-dap",
+    "url": "https://github.com/mfussenegger/nvim-dap.git",
+    "locked": "cfa2d58f4537aca6ca83e2de1a0d9f1491121264",
+    "actual": "cfa2d58f4537aca6ca83e2de1a0d9f1491121264",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "nvim-dap-ui",
+    "url": "https://github.com/rcarriga/nvim-dap-ui.git",
+    "locked": "cc9dd33aade7f20bae414d0cba163bc60d4d4b43",
+    "actual": "cc9dd33aade7f20bae414d0cba163bc60d4d4b43",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "nvim-lint",
+    "url": "https://github.com/mfussenegger/nvim-lint.git",
+    "locked": "52107ce2076a27a285af781248e2c59bad817cd0",
+    "actual": "52107ce2076a27a285af781248e2c59bad817cd0",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "nvim-lsp-file-operations",
+    "url": "https://github.com/antosha417/nvim-lsp-file-operations.git",
+    "locked": "a7ac3f9c828c12ec022551a757217759c0d7f97c",
+    "actual": "a7ac3f9c828c12ec022551a757217759c0d7f97c",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "nvim-lspconfig",
+    "url": "https://github.com/neovim/nvim-lspconfig.git",
+    "locked": "4648fd8ba5c678d7e2db75ae44ffac269bb589d8",
+    "actual": "4648fd8ba5c678d7e2db75ae44ffac269bb589d8",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "nvim-nio",
+    "url": "https://github.com/nvim-neotest/nvim-nio.git",
+    "locked": "edcc181a875301dd21840189aa2f2f9ad69fc172",
+    "actual": "edcc181a875301dd21840189aa2f2f9ad69fc172",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "nvim-surround",
+    "url": "https://github.com/kylechui/nvim-surround.git",
+    "locked": "2e93e154de9ff326def6480a4358bfc149d5da2c",
+    "actual": "2e93e154de9ff326def6480a4358bfc149d5da2c",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "nvim-tree.lua",
+    "url": "https://github.com/nvim-tree/nvim-tree.lua.git",
+    "locked": "dbc9d96a3633c2de85f409416ebd4a3aacf4220a",
+    "actual": "dbc9d96a3633c2de85f409416ebd4a3aacf4220a",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "nvim-treesitter",
+    "url": "https://github.com/nvim-treesitter/nvim-treesitter.git",
+    "locked": "cf12346a3414fa1b06af75c79faebe7f76df080a",
+    "actual": "cf12346a3414fa1b06af75c79faebe7f76df080a",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "nvim-ts-autotag",
+    "url": "https://github.com/windwp/nvim-ts-autotag.git",
+    "locked": "d7220b55e16ed3c04e88086256def5d282429493",
+    "actual": "d7220b55e16ed3c04e88086256def5d282429493",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "nvim-ts-context-commentstring",
+    "url": "https://github.com/JoosepAlviste/nvim-ts-context-commentstring.git",
+    "locked": "6141a40173c6efa98242dc951ed4b6f892c97027",
+    "actual": "6141a40173c6efa98242dc951ed4b6f892c97027",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "nvim-web-devicons",
+    "url": "https://github.com/nvim-tree/nvim-web-devicons.git",
+    "locked": "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c",
+    "actual": "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "nvim-zoxide",
+    "url": "https://github.com/IstiCusi/nvim-zoxide.git",
+    "locked": "643e51c8c41ce0b39f2cae327d332ac844643e03",
+    "actual": "643e51c8c41ce0b39f2cae327d332ac844643e03",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "oil.nvim",
+    "url": "https://github.com/stevearc/oil.nvim.git",
+    "locked": "d3733d933833a0e59b813ecec99341527adf0c28",
+    "actual": "d3733d933833a0e59b813ecec99341527adf0c28",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "pathlib.nvim",
+    "url": "https://github.com/pysan3/pathlib.nvim.git",
+    "locked": "a0d3dbbe00ce6a546426b1aed3838a82fe6bfc42",
+    "actual": "a0d3dbbe00ce6a546426b1aed3838a82fe6bfc42",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "plenary.nvim",
+    "url": "https://github.com/nvim-lua/plenary.nvim.git",
+    "locked": "74b06c6c75e4eeb3108ec01852001636d85a932b",
+    "actual": "74b06c6c75e4eeb3108ec01852001636d85a932b",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "render-markdown.nvim",
+    "url": "https://github.com/MeanderingProgrammer/render-markdown.nvim.git",
+    "locked": "a67f826164c38c836fc6060f32b275c4c43317a7",
+    "actual": "a67f826164c38c836fc6060f32b275c4c43317a7",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "substitute.nvim",
+    "url": "https://github.com/gbprod/substitute.nvim.git",
+    "locked": "0d2077398552f069abccbd964a26dd7cd26882cd",
+    "actual": "0d2077398552f069abccbd964a26dd7cd26882cd",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "telescope-fzf-native.nvim",
+    "url": "https://github.com/nvim-telescope/telescope-fzf-native.nvim.git",
+    "locked": "b25b749b9db64d375d782094e2b9dce53ad53a40",
+    "actual": "b25b749b9db64d375d782094e2b9dce53ad53a40",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "telescope.nvim",
+    "url": "https://github.com/nvim-telescope/telescope.nvim.git",
+    "locked": "1e1bab730218eaf97fce743be3f56e51075928ac",
+    "actual": "1e1bab730218eaf97fce743be3f56e51075928ac",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "todo-comments.nvim",
+    "url": "https://github.com/folke/todo-comments.nvim.git",
+    "locked": "31e3c38ce9b29781e4422fc0322eb0a21f4e8668",
+    "actual": "31e3c38ce9b29781e4422fc0322eb0a21f4e8668",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "toggleterm.nvim",
+    "url": "https://github.com/akinsho/toggleterm.nvim.git",
+    "locked": "50ea089fc548917cc3cc16b46a8211833b9e3c7c",
+    "actual": "50ea089fc548917cc3cc16b46a8211833b9e3c7c",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "tokyonight.nvim",
+    "url": "https://github.com/folke/tokyonight.nvim.git",
+    "locked": "cdc07ac78467a233fd62c493de29a17e0cf2b2b6",
+    "actual": "cdc07ac78467a233fd62c493de29a17e0cf2b2b6",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "trouble.nvim",
+    "url": "https://github.com/folke/trouble.nvim.git",
+    "locked": "bd67efe408d4816e25e8491cc5ad4088e708a69a",
+    "actual": "bd67efe408d4816e25e8491cc5ad4088e708a69a",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "venv-selector.nvim",
+    "url": "https://github.com/linux-cultist/venv-selector.nvim.git",
+    "locked": "cc4bb3975de8835291f9bb45889e96c6b2795fc4",
+    "actual": "cc4bb3975de8835291f9bb45889e96c6b2795fc4",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "vim-easy-align",
+    "url": "https://github.com/junegunn/vim-easy-align.git",
+    "locked": "9815a55dbcd817784458df7a18acacc6f82b1241",
+    "actual": "9815a55dbcd817784458df7a18acacc6f82b1241",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "vim-highlightedyank",
+    "url": "https://github.com/machakann/vim-highlightedyank.git",
+    "locked": "285a61425e79742997bbde76a91be6189bc988fb",
+    "actual": "285a61425e79742997bbde76a91be6189bc988fb",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "vim-maximizer",
+    "url": "https://github.com/szw/vim-maximizer.git",
+    "locked": "2e54952fe91e140a2e69f35f22131219fcd9c5f1",
+    "actual": "2e54952fe91e140a2e69f35f22131219fcd9c5f1",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "vim-move",
+    "url": "https://github.com/matze/vim-move.git",
+    "locked": "267fd1cff61fc643dfb5f9b188c434906f5214aa",
+    "actual": "267fd1cff61fc643dfb5f9b188c434906f5214aa",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "vim-tmux-navigator",
+    "url": "https://github.com/christoomey/vim-tmux-navigator.git",
+    "locked": "fb217852efb294a50a10507fc8d53709696b6e23",
+    "actual": "fb217852efb294a50a10507fc8d53709696b6e23",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "vim-visual-multi",
+    "url": "https://github.com/mg979/vim-visual-multi.git",
+    "locked": "a6975e7c1ee157615bbc80fc25e4392f71c344d4",
+    "actual": "a6975e7c1ee157615bbc80fc25e4392f71c344d4",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "vimwiki",
+    "url": "https://github.com/vimwiki/vimwiki.git",
+    "locked": "a54a3002e229c4b43d69ced170ff77663a5b2c40",
+    "actual": "a54a3002e229c4b43d69ced170ff77663a5b2c40",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "which-key.nvim",
+    "url": "https://github.com/folke/which-key.nvim.git",
+    "locked": "3aab2147e74890957785941f0c1ad87d0a44c15a",
+    "actual": "3aab2147e74890957785941f0c1ad87d0a44c15a",
+    "matches": true,
+    "tracked_changes": []
+  },
+  {
+    "name": "zig-tools.nvim",
+    "url": "https://github.com/NTBBloodbath/zig-tools.nvim.git",
+    "locked": "78a85278fe5d480da2f01df4db898757d7e953b5",
+    "actual": "78a85278fe5d480da2f01df4db898757d7e953b5",
+    "matches": true,
+    "tracked_changes": []
+  }
+]

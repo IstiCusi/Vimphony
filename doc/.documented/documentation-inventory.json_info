@@ -1,0 +1,5 @@
+# doc/documentation-inventory.json
+
+Maschinenlesbare Zuordnung von eigener Quelldatei, Aufgabe und Docpair-Notiz. documentation.py prüft damit das Vorhandensein und die lokalen Verweise. Die Daten bestimmen keine Tastenkombinationen und laden keine Plugins.
+
+[Datei](../documentation-inventory.json)

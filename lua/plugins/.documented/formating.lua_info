@@ -1,0 +1,11 @@
+# lua/plugins/formating.lua
+
+Formatierung auf ausdrücklichen Aufruf
+
+Conform ordnet Dateitypen den vorhandenen Formatierern zu: unter anderem clang-format für C/C++, rustfmt für Rust, Prettier für Web- und Textformate, Stylua für Lua sowie isort gefolgt von Black für Python.
+
+format_on_save=false bleibt bestehen. Speichern allein formatiert den Text deshalb nicht. Space cf, :W und :WA verwenden den gemeinsamen Aufruf in config.compat, bei Bedarf mit LSP-Fallback. Mason installiert viele der genannten Programme; deren jeweilige Projektkonfiguration, etwa .clang-format oder pyproject.toml, bleibt Sache des Projekts. Der historisch geschriebene Dateiname formating.lua bleibt für nachvollziehbare Zuordnung erhalten.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../formating.lua)

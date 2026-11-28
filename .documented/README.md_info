@@ -1,0 +1,16 @@
+# README.md
+
+Startpunkt mit Struktur, Benutzung, Kernabläufen und Wartungsregeln.
+
+Das README ist die öffentliche Einführung in Vimphony. Es verwendet das
+unveränderte Root-Bild und erklärt den ersten Start, zentrale Tasten, Docpair,
+Projektprofile, persönliche Werkzeugpfade und die Wartung über Lazy.
+
+- [README öffnen](../README.md)
+- [Installation](../INSTALL.md)
+- [Zentrale Tasten](../lua/keymaps.lua)
+- [Vollständige Tastenreferenz](../doc/guides/KEYS.md)
+- [Git-Übergabe und Wartung](../doc/guides/GIT.md)
+
+Die historischen Testberichte sind als solche gekennzeichnet. Die Vorbereitung
+des Repositories ändert weder ausführbaren Lua-Code noch die Plugin-Lockdatei.

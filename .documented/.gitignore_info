@@ -1,0 +1,15 @@
+# .gitignore
+
+Installationen und persönliche Laufzeitdaten aus Git heraushalten
+
+Installierte Plugins, Parser, Mason-Werkzeuge, Sitzungen, Editor-/Syncthing-
+Zustände, Logs, Python-Caches und große Sicherungsarchive werden nicht versioniert.
+Die .documented-Verzeichnisse gehören dagegen zur Projektdokumentation.
+
+Die aus dem Upload übernommenen historischen JSON-Berichte unter tests/results
+und das aktuelle Prüfsummenverzeichnis config-manifest.json werden bewusst
+versioniert. Neue lokale Ergebnisse können unter tests/results/local oder /tmp
+liegen. Damit bleiben Verweise in der bestehenden Dokumentation gültig.
+
+- [Git-Regeln](../.gitignore)
+- [Git-Anleitung](../doc/guides/GIT.md)

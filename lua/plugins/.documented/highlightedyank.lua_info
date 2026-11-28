@@ -1,0 +1,11 @@
+# lua/plugins/highlightedyank.lua
+
+Kopierten Bereich kurz hervorheben
+
+vim-highlightedyank markiert den gerade kopierten Text für 300 Millisekunden. Die Highlight-Gruppe verwendet den bisherigen violetten Hintergrund #350094 ohne Unterstreichung.
+
+Das ist eine vorübergehende Rückmeldung nach dem Kopieren und keine dauerhafte Suchmarkierung. Die Einstellungen bleiben getrennt von config.actions.toggle_search, das hlsearch umschaltet.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../highlightedyank.lua)

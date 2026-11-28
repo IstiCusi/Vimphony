@@ -1,0 +1,9 @@
+# tests/keymaps.lua
+
+Prüfdatei: keymaps.lua
+
+Prüft die Konfliktprüfung selbst: zunächst muss die reale Tastentabelle sauber sein, danach werden absichtlich doppelte beziehungsweise mehrdeutige Präfixe eingesetzt, die der Prüfer erkennen muss.
+
+Die Datei ist ein Entwicklungs- und Regressionswerkzeug. Sie wird nicht beim gewöhnlichen Neovim-Start ausgeführt. Aufruf und Voraussetzungen stehen in [tests/README.md](../README.md). Ergebnisse sind nur für den tatsächlich ausgeführten Editor- und Pluginstand gültig.
+
+[Quelldatei](../keymaps.lua)

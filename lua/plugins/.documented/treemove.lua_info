@@ -1,0 +1,11 @@
+# lua/plugins/treemove.lua
+
+Zeilen und Auswahlen verschieben
+
+vim-move bleibt beim Start geladen. Der Tastenmodifikator wird aus keymaps.move_modifier übernommen.
+
+Damit ist die persönliche Wahl des Modifikators zentral sichtbar, während das Plugin seine Bewegungslogik und vorgesehenen Modi bereitstellt. Das Verschieben von Text ist nicht mit Treesitter-Auswahl oder Fensternavigation zu verwechseln.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../treemove.lua)

@@ -1,0 +1,11 @@
+# lua/plugins/docpair.lua
+
+Quelle und Dokumentation als Fensterpaar
+
+Lazy bezieht IstiCusi/docpair.nvim direkt von GitHub. Der veröffentlichte Commit in lazy-lock.json enthält Verweisnavigation, History und Oil-Unterstützung. Es gibt keine lokale zweite Plugin-Kopie und kein pin=true.
+
+initial_view=text bleibt für Quellen ohne vorhandene Notiz. Der persönliche Space-pp-Aufruf in config.docpair öffnet vorhandene .documented-Dateien direkt mit Notes. Space pm durchläuft text, markdown, raw und notes. comments.hide blendet erkannte Quellkommentare im Paar aus; debounce_ms=80 begrenzt häufige Aktualisierungen. info_filetype=markdown bestimmt die Notizdarstellung.
+
+Alle persönlichen Tasten kommen aus keymaps.docpair und keymaps.docpair_local. Ctrl+h/l wechselt Fenster, gx folgt Verweisen, Space pb/pf navigiert zurück/vor. Space ep verbindet Oil mit dem Paar. Notes schreibt die externe Notiz, während Text/Markdown Quellkommentare bearbeiten. [Öffnen externer Notizen](../../config/docpair.lua), [Tasten](../../keymaps.lua), [Quellen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../docpair.lua)

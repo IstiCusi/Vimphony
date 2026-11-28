@@ -1,0 +1,11 @@
+# lua/plugins/copilot.lua
+
+Optional aktivierbare KI-Vervollständigung
+
+Copilot wird erst bei Benutzung geladen und startet zunächst deaktiviert. Der Node-Pfad unter ~/.nvm/versions/node/v24.9.0/bin/node bleibt bevorzugt, sofern er ausführbar ist; ansonsten wird node aus PATH verwendet. Anmeldung und Netzwerkzugriff gehören zum externen Dienst und werden nicht durch den Plugin-Download ersetzt.
+
+Panel und Vorschläge behalten ihre zentralen Tasten, Größen und Zeitwerte. Für die aufgeführten Dokumentations-, Versionskontroll- und sonstigen Dateitypen ist Copilot ausgeschlossen. copilot-cmp verbindet Vorschläge mit dem Completion-Menü. Der vorhandene Filter für die konkrete Meldung copilot is disabled bleibt sichtbar im Code; es wurde kein allgemeiner Warnungsfilter ergänzt. Der Status-Callback aktualisiert die Statuszeile, Space cp schaltet den tatsächlichen Clientzustand um.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../copilot.lua)

@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "steps": [
+    "Every original Clective profile, SDK path, language and discovery/build setting is unchanged",
+    "Original Space Ko/Kw open the document and dynamic workspace symbol pickers",
+    "Space GG works away from the first line, preserves registers and can be undone",
+    "Original WA formats only the current buffer and writes all modified buffers",
+    "Python Space k keeps LSP hover; Python/Clective keys do not leak into Java",
+    "Original callable Lua helpers and the rootmeta module entry point remain available"
+  ],
+  "overrides": [
+    "Disable downloads: mason-lspconfig",
+    "Disable downloads: mason-tool-installer",
+    "Disable downloads: nvim-treesitter.configs",
+    "Memory clipboard instead of terminal OSC52",
+    "Only real clangd; other LSP toolchains use a protocol fixture",
+    "Unavailable test-host executable: checkstyle",
+    "Unavailable test-host executable: clang-tidy",
+    "Unavailable test-host executable: pylint",
+    "WA formatter boundary recorded; real buffer writes performed"
+  ],
+  "messages": [
+    {
+      "message": "[LSP] Diagnostics OFF",
+      "level": 2
+    }
+  ],
+  "nvim": "0.12.6+v0.12.6",
+  "deprecations": []
+}

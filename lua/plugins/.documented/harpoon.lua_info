@@ -1,0 +1,11 @@
+# lua/plugins/harpoon.lua
+
+Schneller Wechsel zwischen gemerkten Dateien
+
+Der ausdrücklich gewählte harpoon2-Branch benutzt die Listen-API. Plenary ist seine Abhängigkeit. Die persönliche Liste wird beim Umschalten gespeichert und beim Schließen der Oberfläche synchronisiert.
+
+Space gefolgt von Backtick fügt eine Datei hinzu, Space gefolgt von Tilde öffnet die Liste, Space 1 bis 4 springt zu Einträgen. Die Funktionsaufrufe stehen in config.actions und keymaps, damit ein Branchwechsel nicht unbemerkt alte API-Aufrufe stehen lässt.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../harpoon.lua)

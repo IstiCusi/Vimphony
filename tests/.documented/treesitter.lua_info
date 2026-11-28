@@ -1,0 +1,9 @@
+# tests/treesitter.lua
+
+Prüfdatei: treesitter.lua
+
+Lässt echte Markdown-, HTML-, C- und JavaScript-Parser laufen und prüft Injektionen sowie die angepassten Query-Prädikate/-Direktiven. Ein bloßer require-Aufruf wäre kein gleichwertiger Nachweis.
+
+Die Datei ist ein Entwicklungs- und Regressionswerkzeug. Sie wird nicht beim gewöhnlichen Neovim-Start ausgeführt. Aufruf und Voraussetzungen stehen in [tests/README.md](../README.md). Ergebnisse sind nur für den tatsächlich ausgeführten Editor- und Pluginstand gültig.
+
+[Quelldatei](../treesitter.lua)

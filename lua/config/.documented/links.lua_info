@@ -1,0 +1,9 @@
+# lua/config/links.lua
+
+Gemeinsamer Einstieg für gx
+
+open() fragt zunächst das geladene Docpair, ob es den Verweis im aktuellen Fenster übernehmen kann. Bei einem passenden Quellenverweis wechseln dann Quelle und Dokumentationsfenster gemeinsam. Bei einem nicht passenden Verweis läuft anschließend die persönliche Verarbeitung in config.zig_links. Dadurch bleibt anyzig:// erhalten und die globale Taste wird nur an einer Stelle belegt.
+
+urls() erkennt zunächst einen Markdown-Link unter dem Cursor und verwendet dessen Ziel statt seines sichtbaren Beschriftungstexts. Andernfalls liefert es <cfile>. Dieser kleine Fallback ist keine vollständige Markdown-Implementierung; die erweiterte Verweisauflösung innerhalb von Docpair gehört zum Plugin. Bei Änderungen darf die Fallunterscheidung einen von Docpair bereits behandelten defekten Link nicht zusätzlich im Browser öffnen. [AnyZig und lokale Dateien](../zig_links.lua), [Docpair-Einstellungen](../../plugins/docpair.lua).
+
+[Quelldatei](../links.lua)

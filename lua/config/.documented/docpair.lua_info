@@ -1,0 +1,9 @@
+# lua/config/docpair.lua
+
+Vorhandene externe Notiz mit Space pp öffnen
+
+open() liest den Namen der aktuellen Quelldatei und prüft genau den von Docpair verwendeten Nachbarpfad: <Quellordner>/.documented/<Dateiname>_info. Ist diese Datei vorhanden, ruft es Documented! mit Quelle und Notiz als getrennten Argumenten auf. Ein anschließendes DocumentedView notes setzt die Ansicht auch bei bereits bekannten und wiederhergestellten Paaren ausdrücklich auf Notes. Dateinamen mit Leerzeichen werden nicht als zusammengesetzter Ex-Befehl interpretiert.
+
+Ohne lesbare Notiz verwendet die Funktion den bisherigen Documented!-Aufruf. Dann bleibt initial_view aus der Plugin-Konfiguration wirksam, derzeit text. Das Modul erzeugt keine Notiz auf Verdacht und verändert keine Quelldatei. Navigation und History werden weiter vom veröffentlichten Docpair verwaltet. [Tasten](../../keymaps.lua), [Pluginoptionen](../../plugins/docpair.lua).
+
+[Quelldatei](../docpair.lua)

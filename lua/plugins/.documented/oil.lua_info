@@ -1,0 +1,11 @@
+# lua/plugins/oil.lua
+
+Lazy-Einbindung des Verzeichnis-Editors
+
+Oil kommt von stevearc/oil.nvim und benötigt nvim-web-devicons für Dateisymbole. Die opts-Funktion liest die gemeinsame Options-Tabelle aus config.oil erst beim Einrichten des Plugins.
+
+Diese Datei hält damit nur die Plugin-Zuordnung. Spalten, Bestätigungen, Fenster und persönliche Tasten werden nicht hier nochmals unabhängig definiert. Minus öffnet Oil, Space ep verwendet die zusätzliche Docpair-Auswahl im Oil-Puffer. Ctrl+h/j/k/l soll dabei dieselbe Fensternavigation wie im Quelltext behalten.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../oil.lua)

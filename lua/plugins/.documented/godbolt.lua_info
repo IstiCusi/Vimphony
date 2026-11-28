@@ -1,0 +1,11 @@
+# lua/plugins/godbolt.lua
+
+Compiler Explorer aus dem Editor
+
+godbolt.nvim sendet die ausgewählten Aufgaben an https://godbolt.org. Die bisherigen Compilerkennungen für C++, C und Rust bleiben erhalten. Sie sind Kennungen des entfernten Dienstes, keine lokalen Compilerpfade.
+
+Markierungen ordnen Quelltext und Ausgabe zu; Cursor- und statische Farben sind hier festgelegt. Die Quickfix-Liste und deren selbstständiges Öffnen bleiben ausgeschaltet. Beim Schließen des Puffers räumt das Plugin eigene Markierungen und Ereignisse auf. Ein Plugin-Download beweist nicht die Erreichbarkeit des Dienstes oder die dauerhafte Verfügbarkeit einer Compilerkennung.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../godbolt.lua)

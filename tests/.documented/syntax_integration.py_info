@@ -1,0 +1,7 @@
+# tests/syntax_integration.py
+
+Syntax und inkrementelle Auswahl im vollständigen Setup
+
+Startet das vollständige persönliche Setup in der isolierten Testumgebung und öffnet echte temporäre C-, Zig-, Lua-, Markdown- und Neorg-Dateien. Es prüft Syntaxbäume, Highlight-Captures, aktive Hervorhebung und das Umschalten einer Neorg-Aufgabe mit Space otd. In C startet Ctrl+Space die Auswahl, erweitert sie und Backspace verkleinert sie wieder. Markdown/C- und HTML/JavaScript-Injektionen werden separat kontrolliert. Deprecated-Aufrufe werden samt Stacktrace aufgezeichnet und vom funktionalen Ergebnis unterschieden. Besonders der bestehende vim.validate-Aufruf in zig-tools wird nicht ausgeblendet.
+
+[Quelldatei](../syntax_integration.py)

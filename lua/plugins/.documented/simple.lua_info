@@ -1,0 +1,11 @@
+# lua/plugins/simple.lua
+
+Gemeinsame Bibliothek und einheitliche Fensternavigation
+
+Plenary stellt gemeinsame Lua-Helfer für mehrere Plugins bereit. vim-tmux-navigator verbindet die Fensternavigation innerhalb Neovims mit einem möglichen tmux-Rand.
+
+tmux_navigator_no_mappings=1 verhindert eigene zusätzliche Standardtasten. Die tatsächlichen Ctrl+h/j/k/l-Belegungen stehen zentral in keymaps.navigation und werden auch in den Dateibrowsern bewahrt. Diese Einstellung wird in init vor dem Laden des Plugins gesetzt.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../simple.lua)

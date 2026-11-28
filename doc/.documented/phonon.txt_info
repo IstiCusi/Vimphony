@@ -1,0 +1,7 @@
+# doc/phonon.txt
+
+Eingebaute Konfigurationshilfe für F1
+
+Der Help-Tag phonon wird von config.help.overview geöffnet. Die Datei beschreibt Bedienung und zentrale Kontexte im Neovim-Hilfeformat. Die englischen Aktionsbezeichnungen stimmen mit den Tastenbeschreibungen überein; die ausführlichen deutschen Dateierklärungen ergänzen diese Bedienhilfe. Die zugehörige Indexdatei doc/tags darf bei neuen Help-Tags mit :helptags aktualisiert werden.
+
+[Quelldatei](../phonon.txt)

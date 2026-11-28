@@ -1,0 +1,11 @@
+# lua/plugins/autopairs.lua
+
+Klammerpaare und Completion zusammenführen
+
+nvim-autopairs ergänzt passende schließende Zeichen. Die Integration verbindet das Bestätigungsereignis von nvim-cmp mit dem Autopairs-Callback.
+
+Dadurch kann eine bestätigte Funktionsvervollständigung die zugehörigen Klammern berücksichtigen. Die Einrichtung soll nur einmal erfolgen, sonst können mehrere Listener denselben Abschluss verarbeiten. Die manuellen Surround-Funktionen sind ein eigener Ablauf.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../autopairs.lua)

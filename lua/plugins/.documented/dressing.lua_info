@@ -1,0 +1,11 @@
+# lua/plugins/dressing.lua
+
+Eingaben und Auswahlfenster gestalten
+
+Dressing wird erst zum VeryLazy-Ereignis geladen und benutzt seine Standardkonfiguration. Es gestaltet Neovims vim.ui.input und vim.ui.select.
+
+Aufrufe wie die Auswahl eines Profils können dadurch ein anderes Auswahlfenster erhalten, ohne dass die Fachlogik in Clective geändert wird. Es werden hier keine zusätzlichen Tastenkombinationen festgelegt.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../dressing.lua)

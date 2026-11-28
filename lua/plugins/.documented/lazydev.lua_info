@@ -1,0 +1,11 @@
+# lua/plugins/lazydev.lua
+
+Lua-Entwicklung für Neovim
+
+lazydev wird nur für Lua-Dateien eingerichtet. Es ergänzt die Entwicklungsinformationen für Neovim-Lua und verwendete Plugin-Module mit seinen Standardoptionen.
+
+Der eigentliche Lua-Language-Server wird separat durch config.lsp und Mason bereitgestellt. Dieses Plugin setzt keine neuen globalen Tasten und ersetzt nicht die Lua-Suchpfade in config.paths.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../lazydev.lua)

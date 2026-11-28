@@ -1,0 +1,7 @@
+# tests/results/syntax-0.11.4.json
+
+Prüfergebnis: syntax-0.11.4.json
+
+Diese JSON-Datei dokumentiert einen konkreten Prüflauf. Sie enthält Ergebnisse, Meldungen und gegebenenfalls ausgewiesene Einschränkungen. Ein erfolgreiches Einzelresultat belegt nur die dort genannten Abläufe. Die Einordnung und der Unterschied zwischen echten Werkzeugen und Testersatz stehen im [Prüfbericht](../../../doc/guides/VALIDATION.md). Neovim lädt diese Datei nicht beim Start.
+
+[Quelldatei](../syntax-0.11.4.json)

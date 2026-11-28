@@ -1,0 +1,11 @@
+# lua/modules/print.lua
+
+Druck eines aktuellen Puffer-Schnappschusses
+
+print_buffer() prüft den Dateityp und die Programme pdflatex sowie lpr. Der aktuelle Pufferinhalt wird in ein privates temporäres Verzeichnis geschrieben; auch noch ungespeicherter Text kann damit gedruckt werden. Ein LaTeX-Dokument bindet ihn über minted mit Zeilennummern ein. Es überschreibt weder output.tex noch eine PDF-Datei im geöffneten Projekt.
+
+Die Prozesse laufen nacheinander: Erst ein erfolgreicher PDF-Bau startet lpr. Währenddessen verhindert busy einen zweiten gleichzeitigen Druckauftrag. Die Abschlussfunktion räumt temporäre Dateien auf und meldet Erfolg oder die letzten Fehlermeldungen. LaTeX benötigt minted samt dessen Ausführungsumgebung; der Aufruf verwendet dafür -shell-escape. Der Quelltext wird als separate Eingabedatei behandelt, nicht als in den TeX-Befehl eingebauter String.
+
+Space np und der erhaltene Name print_with_minted führen hierher. Die Tests ersetzen die Druckprozesse ausdrücklich: Sie prüfen den Ablauf, senden aber keinen echten Auftrag an deinen Drucker. [Aktion](../../config/actions.lua), [Befehls-Aliase](../../config/commands.lua).
+
+[Quelldatei](../print.lua)

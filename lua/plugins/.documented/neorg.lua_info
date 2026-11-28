@@ -1,0 +1,11 @@
+# lua/plugins/neorg.lua
+
+Strukturierte Notizen und bisherige Arbeitsumgebung
+
+Neorg wird beim Start geladen. Die Abhängigkeiten liefern Lua-Helfer, UI, Pfadverwaltung und asynchrone Abläufe. Dein notes-Workspace bleibt ~/Development/norg_notes, seine Einstiegsdatei index.norg. Space oo führt zum Index.
+
+Neben den Standardmodulen bleiben Zusammenfassung, Tangling, Darstellung, Listenfortsetzung, Hoch-/Herabstufen, Inhaltsverzeichnis, Aufgaben und Export aktiv. tangle_on_write erzeugt beim Speichern die vorgesehenen Codeausgaben; dies ist Teil deiner bisherigen Funktionalität. Die Metadaten ändern das Datum nicht bei jedem Schreiben. Neorg konfiguriert seine Parser nicht selbst, weil treesitter.lua deren Installation übernimmt. Die bisher abgeschaltete Meldung über fehlende Parser bleibt als bestehende Einstellung erkennbar. Aufgaben-Tasten sind nur im norg-Puffer verfügbar.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../neorg.lua)

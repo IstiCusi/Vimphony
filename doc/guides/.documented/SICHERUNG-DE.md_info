@@ -1,0 +1,13 @@
+# SICHERUNG-DE.md
+
+Historische Sicherungsstände und ihre Verwendung außerhalb des Git-Repositories.
+
+Das große Originalarchiv ist im ursprünglichen Upload erhalten und nicht Teil
+des Git-Repositories. Der normale Editorstart benötigt es nicht. Der historische
+Dokumentationstest verwendet es dagegen für seinen Bytecodevergleich und setzt
+es deshalb zusätzlich lokal voraus.
+
+Die ursprüngliche Zuordnung vom 22. November bleibt im Leitfaden erhalten.
+
+- [Sicherungshinweise](../SICHERUNG-DE.md)
+- [Testanleitung](../../../tests/README.md)

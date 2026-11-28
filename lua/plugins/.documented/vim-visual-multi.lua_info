@@ -1,0 +1,11 @@
+# lua/plugins/vim-visual-multi.lua
+
+Mehrere Textstellen gleichzeitig bearbeiten
+
+vim-visual-multi bleibt auf dem master-Branch. Vor dem Laden werden dessen Standardbelegungen abgeschaltet und die persönliche VM_maps-Tabelle aus keymaps.vm gesetzt.
+
+Alt+d ist zusätzlich zentral auf das entsprechende Plug-Ziel gelegt. Dadurch kann die Mehrfachauswahl erhalten bleiben, ohne parallel eine zweite unübersichtliche Menge an Default-Tasten anzulegen. Modusabhängige Plugin-Aktionen bleiben Sache des Plugins.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../vim-visual-multi.lua)

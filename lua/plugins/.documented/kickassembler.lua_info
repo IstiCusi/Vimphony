@@ -1,0 +1,11 @@
+# lua/plugins/kickassembler.lua
+
+C64-Assembler und zugehörige Handbuchseiten
+
+KickNvim wird ausschließlich für kickass-Dateien von IstiCusi/kicknvim geladen. Dein KickAss.jar-Pfad unter /home/phonon/Development/lang/C64-KickAssembler bleibt unverändert. Java, JAR und gegebenenfalls Emulator sind externe Werkzeuge.
+
+Die mit dem Plugin gelieferten Manpages werden über MANPATH zugänglich gemacht. Dazu wird der von Lazy tatsächlich verwendete plugin.dir benutzt, weil der upstreamseitige Installer einen anderen Installationsort voraussetzt. Die Konfiguration kopiert keine Manpages in Systemverzeichnisse. Die Assembler-Tasten kommen aus keymaps.kickass und erscheinen nur im passenden Dateityp, damit sie nicht Python oder andere Sprachen verdrängen.
+
+Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+
+[Quelldatei](../kickassembler.lua)

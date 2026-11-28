@@ -1,0 +1,7 @@
+# tests/results/suite-summary.json
+
+Zusammenstellung der 19 ausgeführten Testprozesse. exit_code=0 bedeutet Erfolg des jeweiligen Prozesses; seconds ist die Laufzeit. Die genannten Log-Dateien dienten dem Testlauf, während die zugehörigen JSON-Einzelberichte im Paket erhalten sind.
+
+Diese Datei wird nicht beim Editorstart ausgeführt. Für Bedeutung, Aufruf und Testgrenzen siehe [Prüfbericht](../../../doc/guides/VALIDATION.md).
+
+[Datei](../suite-summary.json)

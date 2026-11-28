@@ -1,0 +1,7 @@
+# tests/bootstrap_install.py
+
+Erste Lazy-Installation gegen die Lockdatei prüfen
+
+Dieser Test verwendet das echte config.lazy-Modul in einem neuen temporären Konfigurationsverzeichnis. Nur die Pluginliste wird durch eine leere Testliste ersetzt, damit der Bootstrap ohne unabhängige Server- und Parserinstallationen geprüft werden kann. Git lädt Lazy aus seinem veröffentlichten Repository. Anschließend muss HEAD exakt dem Commit der mitgelieferten Lockdatei entsprechen. Ein inzwischen verschobenes stable-Tag darf diese Reproduzierbarkeit nicht aufheben. Meldungen und Commitvergleich stehen im Bericht; produktive Installationen werden nicht berührt.
+
+[Quelldatei](../bootstrap_install.py)

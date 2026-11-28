@@ -1,0 +1,7 @@
+# .luacheckrc
+
+Statische Lua-Prüfung
+
+Diese vorhandene Konfiguration beschreibt die Umgebung und Ausnahmen für Luacheck. Sie gehört zum Entwicklungswerkzeug, nicht zur Plugin-Ladeliste. Ein erfolgreicher Lint-Lauf kann Laufzeitbedingungen, Tastenkonflikte oder externe Programme nicht vollständig prüfen. Die Originaldatei wird daher neben den Verhaltenstests beibehalten.
+
+[Quelldatei](../.luacheckrc)

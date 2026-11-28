@@ -1,0 +1,11 @@
+# lua/config/commands.lua
+
+Eigene Ex-Befehle und erhaltene Lua-Einstiegspunkte
+
+setup() registriert die vertrauten Befehle sowie die alten globalen Lua-Helfernamen. Beispielsweise verweist OilOpen auf config.actions.oil_open. Dadurch bleiben auch persönliche Skripte kompatibel, die diese Namen direkt aufrufen. Die eigentliche Funktion wird erst bei Benutzung geladen; ein Alias erzeugt keine zweite Plugin-Konfiguration.
+
+:W formatiert den aktuellen Puffer und schreibt ihn, einschließlich optionalem Dateinamen und Ausrufezeichen. :WA formatiert ebenfalls nur den aktuellen Puffer und schreibt anschließend alle geänderten Puffer. Andere Puffer werden dabei nicht nebenbei formatiert. :FixWhiteSpace entfernt Leerraum am Zeilenende und schreibt nur dann in den Puffer, wenn sich tatsächlich etwas ändert. :PyHelpSmart startet die lokale Python-Dokumentationssuche.
+
+Die globalen Namen ToggleHlsearch, ToggleCopilot, print_with_minted und SearchManPageForCurrentWord bleiben als Weiterleitungen erhalten. Neue Tasten gehören trotzdem nach [keymaps.lua](../../keymaps.lua), die zugehörigen Abläufe nach [actions.lua](../actions.lua) oder [help.lua](../help.lua).
+
+[Quelldatei](../commands.lua)
