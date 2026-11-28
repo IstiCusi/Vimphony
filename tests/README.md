@@ -1,5 +1,21 @@
 # Regression suite
 
+## FixWhiteSpace and image positions
+
+```bash
+nvim --headless -u NONE -l tests/fix_whitespace.lua
+```
+
+This focused test needs no installed plugins. It runs the actual command with
+native extmarks, virtual lines and a TextChanged observer that calls Neovim's
+screenpos, as image.nvim does. It checks anchors including the last buffer line,
+UTF-8 and whitespace-only lines, one-step undo/redo, cursor/view, search/registers,
+unchanged buffers, disabled undo and unmodifiable buffers. The old whole-buffer
+replacement fails with E966; the targeted cleanup preserves the anchors.
+This test does not draw graphics through a physical Kitty terminal.
+
+## Full integration suite
+
 Install the plugin revisions from `lazy-lock.json`, plus the norg/norg_meta, Markdown, C, HTML and JavaScript parsers. Treesitter is the Git checkout under installations/plugins/nvim-treesitter at its unmodified official master commit. The tests use the configuration's existing `installations/plugins` directory. Python needs `pynvim` and `pexpect`; put `fd`/`fdfind` in PATH. Supply an actual clangd executable.
 
 ```bash

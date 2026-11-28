@@ -6,6 +6,13 @@ setup() registriert die vertrauten Befehle sowie die alten globalen Lua-Helferna
 
 :W formatiert den aktuellen Puffer und schreibt ihn, einschließlich optionalem Dateinamen und Ausrufezeichen. :WA formatiert ebenfalls nur den aktuellen Puffer und schreibt anschließend alle geänderten Puffer. Andere Puffer werden dabei nicht nebenbei formatiert. :FixWhiteSpace entfernt Leerraum am Zeilenende und schreibt nur dann in den Puffer, wenn sich tatsächlich etwas ändert. :PyHelpSmart startet die lokale Python-Dokumentationssuche.
 
+:FixWhiteSpace entfernt nur die betroffenen Zeichen am jeweiligen Zeilenende.
+Der gesamte Puffer wird dabei nicht ersetzt. So bleiben Bildmarkierungen von
+image.nvim und andere Positionsmarkierungen auf ihren Zeilen. Alle Änderungen
+eines Aufrufs lassen sich mit einem einzigen Undo rückgängig machen; Cursor,
+Fensterausschnitt, Suchmuster und Register bleiben erhalten. Steht der Cursor
+im entfernten Leerraum, endet seine Position am verbleibenden Zeileninhalt.
+
 Die globalen Namen ToggleHlsearch, ToggleCopilot, print_with_minted und SearchManPageForCurrentWord bleiben als Weiterleitungen erhalten. Neue Tasten gehören trotzdem nach [keymaps.lua](../../keymaps.lua), die zugehörigen Abläufe nach [actions.lua](../actions.lua) oder [help.lua](../help.lua).
 
 [Quelldatei](../commands.lua)

@@ -126,8 +126,8 @@
     },
     {
       "path": "doc/documentation-inventory.json",
-      "size": 31918,
-      "sha256": "ce5df909dece9c4a54c1750e490404c17908b9f0fc4eac3cca127a2fec815706"
+      "size": 32087,
+      "sha256": "278ee71b588d243e149dd6b1cbd749fba2c77b3ec540741b8e2c74c659302454"
     },
     {
       "path": "doc/guides/.documented/CLEANUP-AUDIT.md_info",
@@ -186,8 +186,8 @@
     },
     {
       "path": "doc/guides/DATEIEN-DE.md",
-      "size": 36769,
-      "sha256": "14fec173c86962c0801b04c3f5dc85f0a28a9bd913a14d05038eca8f02b9147e"
+      "size": 36964,
+      "sha256": "f5e6d88911da1c93cb5625ae3b84dfd985021590c070ddb4f8787eb99814fc84"
     },
     {
       "path": "doc/guides/GIT.md",
@@ -341,8 +341,8 @@
     },
     {
       "path": "lua/config/.documented/commands.lua_info",
-      "size": 1204,
-      "sha256": "25db9869862d8f19b62f9c2471704f41292d3c74041778077c83391288ce7880"
+      "size": 1672,
+      "sha256": "81aaaad16e8711310b94e95e7b649ae53921c277a35082a5a016858e74268def"
     },
     {
       "path": "lua/config/.documented/compat.lua_info",
@@ -421,8 +421,8 @@
     },
     {
       "path": "lua/config/commands.lua",
-      "size": 2030,
-      "sha256": "6d70ce07febf14e7ff90f3d0e8d9f9bd63e398382877d292ab3b0548757b8ff5"
+      "size": 2267,
+      "sha256": "059ecc678b94471c3992252e3c0f51e6492b5a784008f8410d12d4322fb00717"
     },
     {
       "path": "lua/config/compat.lua",
@@ -1120,6 +1120,11 @@
       "sha256": "4af26369529b4a068ddbff77c1eabb4e695604569e4dd222e2518b9c18d3ea42"
     },
     {
+      "path": "tests/.documented/fix_whitespace.lua_info",
+      "size": 727,
+      "sha256": "8c61595db53a6f58ecb8f90bca6ba8ec58e99ea07da33358defb3eefff9b50f5"
+    },
+    {
       "path": "tests/.documented/help.py_info",
       "size": 626,
       "sha256": "3df1312842b10943d8b9b81288484ebf61f66c428715c286d69d99336ba70dad"
@@ -1211,8 +1216,8 @@
     },
     {
       "path": "tests/README.md",
-      "size": 8522,
-      "sha256": "1395054758443b270ec112d013cd632370f330f691314e25b72a9436556585f3"
+      "size": 9195,
+      "sha256": "93c0b7b37780b870d16aa75e947b1026a7bcf6b91ed0511216fdef05a0e9065d"
     },
     {
       "path": "tests/baseline/.documented/clective-settings.json_info",
@@ -1283,6 +1288,11 @@
       "path": "tests/final_regression.py",
       "size": 4643,
       "sha256": "90f239449908cdcacacad4c874bea9c284f5c66796d8bd6c10a3ffd1248c3bde"
+    },
+    {
+      "path": "tests/fix_whitespace.lua",
+      "size": 4728,
+      "sha256": "d8c01c9f1220f09b8c0179f8b3d98bad2c5d35c67e0177136f4e6ac0274452e7"
     },
     {
       "path": "tests/help.py",

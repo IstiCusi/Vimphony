@@ -129,6 +129,7 @@ bleibt erhalten. Sicherungsarchive sind unter [Sicherung](SICHERUNG-DE.md) erlä
 | [tests/docpair_navigation.py](../../tests/docpair_navigation.py) | Prüfdatei: docpair_navigation.py | [Notes](../../tests/.documented/docpair_navigation.py_info) |
 | [tests/documentation.py](../../tests/documentation.py) | Notizzuordnung, Querverweise und Erhalt ausführbarer Lua-Dateien | [Notes](../../tests/.documented/documentation.py_info) |
 | [tests/final_regression.py](../../tests/final_regression.py) | Externe Notizen und erhaltene Diagnosefunktionen gemeinsam testen | [Notes](../../tests/.documented/final_regression.py_info) |
+| [tests/fix_whitespace.lua](../../tests/fix_whitespace.lua) | Regressionstest für FixWhiteSpace, Bildpositionen und Undo-Verhalten. | [Notes](../../tests/.documented/fix_whitespace.lua_info) |
 | [tests/help.py](../../tests/help.py) | Prüfdatei: help.py | [Notes](../../tests/.documented/help.py_info) |
 | [tests/keymaps.lua](../../tests/keymaps.lua) | Prüfdatei: keymaps.lua | [Notes](../../tests/.documented/keymaps.lua_info) |
 | [tests/lsp_fixture.py](../../tests/lsp_fixture.py) | Prüfdatei: lsp_fixture.py | [Notes](../../tests/.documented/lsp_fixture.py_info) |

@@ -1,0 +1,15 @@
+# tests/fix_whitespace.lua
+
+Regressionstest für FixWhiteSpace, Bildpositionen und Undo-Verhalten.
+
+Führt den echten Befehl mit nativen Neovim-Markierungen und virtuellen Zeilen
+aus. Ein TextChanged-Beobachter fragt die Bildschirmpositionen wie image.nvim
+ab. Geprüft werden auch die letzte Pufferzeile, UTF-8, reine Leerzeilen,
+Undo/Redo, Cursor und Fensterausschnitt, Register und Suche sowie unveränderte
+und nicht bearbeitbare Puffer. Installierte Plugins sind nicht erforderlich;
+die tatsächliche Bildausgabe eines Kitty-Terminals wird hier nicht geprüft.
+
+Aufruf aus dem Konfigurationsroot:
+`nvim --headless -u NONE -l tests/fix_whitespace.lua`.
+
+[Prüfdatei](../fix_whitespace.lua) · [Testanleitung](../README.md)

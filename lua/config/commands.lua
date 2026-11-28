@@ -27,19 +27,21 @@ function M.setup()
   vim.api.nvim_create_user_command("FixWhiteSpace", function()
     local bufnr = vim.api.nvim_get_current_buf()
     local lines = vim.api.nvim_buf_get_lines(bufnr, 0, -1, false)
+    local view = vim.fn.winsaveview()
     local modified = false
 
     for i, line in ipairs(lines) do
-      local cleaned = line:gsub("%s+$", "")
-      if cleaned ~= line then
-        lines[i] = cleaned
+      local start = line:find("%s+$")
+      if start then
+        -- Keep image/diagnostic extmarks on their original lines. Replacing
+        -- the whole buffer can move them beyond EOF, even at equal line count.
+        if modified then vim.cmd.undojoin() end
+        vim.api.nvim_buf_set_text(bufnr, i - 1, start - 1, i - 1, #line, {})
         modified = true
       end
     end
 
-    if modified then
-      vim.api.nvim_buf_set_lines(bufnr, 0, -1, false, lines)
-    end
+    if modified then vim.fn.winrestview(view) end
   end, { desc = "Remove trailing whitespace" })
 
   vim.api.nvim_create_user_command("PyHelpSmart", function()
