@@ -31,6 +31,7 @@ return {
           end,
           cwd = "${workspaceFolder}",
           stopAtEntry = true,
+          setupCommands = require('config.debug_terminal').commands(),
           args = {},
         },
       }
@@ -45,6 +46,7 @@ return {
           end,
           cwd = "${workspaceFolder}",
           stopAtEntry = true,
+          setupCommands = require('config.debug_terminal').commands(),
           args = {},
         },
       }
