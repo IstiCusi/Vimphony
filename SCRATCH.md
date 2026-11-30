@@ -11,7 +11,7 @@ Scratch my Back
 
 
 - TODO: Learn neovim
-- TODO: Learn vimphony
+- TODO: Learn Vimphony
 - TODO: Learn Clective
 - TODO: Learn Docpair
 
