@@ -1,0 +1,7 @@
+# DEBUG.md
+
+Bedienung, Fensterkonzept und Grenzen der gemeinsamen Debug-Oberfläche.
+
+Die Datei gehört zur Vimphony-Konfiguration. Sie verbindet vorhandene DAP-Konfigurationen mit den bestehenden Space-G-Tasten und den Knöpfen von nvim-dap-ui. Die ausführliche Bedienung und die Zuständigkeiten stehen in `doc/guides/DEBUG.md`. Eigene Adapterpfade und Space GG bleiben erhalten.
+
+Ergänzt: Tab-Zuordnung, neue leere Puffer, DocPair, Maximizer, Dateibaum-Proportionen und gespeicherte Arbeitsflächen ohne alte Werkzeugfenster.

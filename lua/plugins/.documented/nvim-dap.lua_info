@@ -2,10 +2,10 @@
 
 Debugging für C, C++ und Zig
 
-nvim-dap verwaltet Debug-Sitzungen, dap-ui deren Fenster. Deine lokalen Pfade zu OpenDebugAD7 und GDB bleiben erhalten. OpenDebugAD7 ist ein eigener Adapterprozess; GDB wird hier mit --interpreter=dap angesprochen. Ein GDB ohne DAP-Unterstützung erfüllt diese Konfiguration nicht.
+nvim-dap verwaltet Sitzungen und nvim-dap-ui deren sechs Ansichten. Die bisherigen lokalen Pfade zu OpenDebugAD7 und GDB bleiben erhalten. OpenDebugAD7 spricht GDB über MI an; der eigene GDB-Adapter verwendet `--interpreter=dap`. Ein GDB ohne DAP-Unterstützung erfüllt diese zweite Konfiguration nicht.
 
-C und C++ teilen die Startkonfiguration, Zig besitzt seinen bisherigen Vorschlag unter zig-out/bin. Vor dem Start wird der Programmpfad abgefragt; stopAtEntry hält am Einstieg. Die Ereignisse initialized, terminated und exited öffnen beziehungsweise schließen die Debugoberfläche und aktualisieren die kontextabhängigen Tasten. Dadurch erscheinen Sitzungsaktionen nur, wenn sie sinnvoll verfügbar sind. Der Testrechner besitzt nicht deine konkreten Debuggerinstallationen; deren Existenz prüft checkhealth phonon separat.
+Die manuelle Konfiguration fragt den Programmpfad ab. Mit Zigphony stammen Programm und Kontext stattdessen aus dessen geprüftem Build. `config.debug_controls` verbindet bestehende Space-G-Tasten und Werkzeugleiste. Initialisierung zeigt die GUI, sofern sie nicht bewusst ausgeblendet wurde; erst das Ende der letzten Sitzung schließt sie. Wiederholtes Zeigen ist unschädlich.
 
-Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
+Einfache Unicode-Zeichen benötigen keine zusätzlichen Icon-Fonts. Die linke Seitenleiste belegt einen Anteil der Breite. Ein Quelltextschritt verwendet ein geeignetes vorhandenes Fenster; geschützte Inspectorpuffer bleiben stehen. Der bestehende GDB-Terminalhelfer bleibt eingerichtet.
 
-[Quelldatei](../nvim-dap.lua)
+[Gemeinsame Bedienung](../../../doc/guides/DEBUG.md) · [Zentrale Tasten](../../keymaps.lua) · [Quelldatei](../nvim-dap.lua)

@@ -52,6 +52,7 @@ return {
       }
 
       dap.configurations.cpp = dap.configurations.c
+      require('config.debug_controls').setup(dap)
       require("keymaps").refresh_debug()
     end,
   },
@@ -59,21 +60,20 @@ return {
     "rcarriga/nvim-dap-ui",
     dependencies = { "mfussenegger/nvim-dap", "nvim-neotest/nvim-nio" },
     config = function()
-      require("dapui").setup()
-      local dap = require("dap")
       local dapui = require("dapui")
-      dap.listeners.after.event_initialized["dapui_config"] = function()
-        dapui.open()
-        require("keymaps").refresh_debug()
-      end
-      dap.listeners.before.event_terminated["dapui_config"] = function()
-        dapui.close()
-        vim.schedule(require("keymaps").refresh_debug)
-      end
-      dap.listeners.before.event_exited["dapui_config"] = function()
-        dapui.close()
-        vim.schedule(require("keymaps").refresh_debug)
-      end
+      local controls = require('config.debug_controls')
+      dapui.setup({
+        select_window = controls.source_window,
+        icons = { expanded = '▾', collapsed = '▸', current_frame = '▶' },
+        controls = { icons = { play = '▶', pause = 'Ⅱ', step_into = '↓', step_over = '↷',
+          step_out = '↑', step_back = '↶', run_last = '↻', terminate = '■', disconnect = '×' } },
+        layouts = {
+          { elements = { { id = 'scopes', size = 0.35 }, { id = 'breakpoints', size = 0.15 },
+              { id = 'stacks', size = 0.30 }, { id = 'watches', size = 0.20 } }, size = 0.20, position = 'left' },
+          { elements = { { id = 'repl', size = 0.60 }, { id = 'console', size = 0.40 } }, size = 0.25, position = 'bottom' },
+        },
+      })
+      controls.setup_ui(dapui)
     end,
   },
 }

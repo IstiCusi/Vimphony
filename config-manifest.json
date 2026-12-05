@@ -101,13 +101,13 @@
     },
     {
       "path": "README.md",
-      "size": 8543,
-      "sha256": "a84e0213a643a91a6011b48422cb4f21a22dac4920d0106f2b7b40a4448c7d40"
+      "size": 8742,
+      "sha256": "4980e2bbe8790b664df4a3a73a2bd63a976417a0c60c3b1785738cd0d6d17687"
     },
     {
       "path": "SCRATCH.md",
-      "size": 561,
-      "sha256": "a62874c10cd79c1ab7938b387d5d434002ef9f017c994547e8f45700b401689d"
+      "size": 532,
+      "sha256": "60a9852e806fce6f7511f0f2f552ce88b745e67d4aa9c07fb68caf16fbc4628d"
     },
     {
       "path": "doc/.documented/documentation-inventory.json_info",
@@ -126,8 +126,8 @@
     },
     {
       "path": "doc/documentation-inventory.json",
-      "size": 32087,
-      "sha256": "278ee71b588d243e149dd6b1cbd749fba2c77b3ec540741b8e2c74c659302454"
+      "size": 32431,
+      "sha256": "1cfcb95ae34444a6a29c805d07a323b357f1a16b9a2310cfc3f0055dafd767f4"
     },
     {
       "path": "doc/guides/.documented/CLEANUP-AUDIT.md_info",
@@ -143,6 +143,11 @@
       "path": "doc/guides/.documented/DATEIEN-DE.md_info",
       "size": 335,
       "sha256": "be907241bebfc7a3955f7efbe5b660cca4917ab123fea9de8b273d57629c2864"
+    },
+    {
+      "path": "doc/guides/.documented/DEBUG.md_info",
+      "size": 531,
+      "sha256": "eb7d2fb73de96c1a7c8679216b7b2706f523da3a57ae6111a05bb9c0389245e4"
     },
     {
       "path": "doc/guides/.documented/GIT.md_info",
@@ -188,6 +193,11 @@
       "path": "doc/guides/DATEIEN-DE.md",
       "size": 36964,
       "sha256": "f5e6d88911da1c93cb5625ae3b84dfd985021590c070ddb4f8787eb99814fc84"
+    },
+    {
+      "path": "doc/guides/DEBUG.md",
+      "size": 5992,
+      "sha256": "3959363892d2fd3bdbe6399d57052b0e94cd2d257c38d1019f327a2ca388de6b"
     },
     {
       "path": "doc/guides/GIT.md",
@@ -321,8 +331,8 @@
     },
     {
       "path": "lua/.documented/keymaps.lua_info",
-      "size": 4328,
-      "sha256": "8874265bb323825c714b6cf8e09065b406e0485f9490a3583867de1e38ee6913"
+      "size": 4336,
+      "sha256": "f32fd48f9358fda5547a36205e2f6ed79d3141627f1f03c135fea6a98e10b28c"
     },
     {
       "path": "lua/.documented/rootmeta.lua_info",
@@ -348,6 +358,11 @@
       "path": "lua/config/.documented/compat.lua_info",
       "size": 2525,
       "sha256": "0e5866c81ce93399b2e7f2c000b55f31243f58266b6948b9892abc1f85482f53"
+    },
+    {
+      "path": "lua/config/.documented/debug_controls.lua_info",
+      "size": 642,
+      "sha256": "b9756ad68b3801c47bd107a7843939b68efa5fda5a2bcc896c0c3d68c7f15a3b"
     },
     {
       "path": "lua/config/.documented/diagnostics.lua_info",
@@ -430,6 +445,11 @@
       "sha256": "f32b6919345e6f3a4874f40d746f3d694878b1c3c05b40518945f84c80e3e23b"
     },
     {
+      "path": "lua/config/debug_controls.lua",
+      "size": 14278,
+      "sha256": "c9a07de54a9214ae0c4499cbd280d8289bac8600afc63ab211d4d3c92812211d"
+    },
+    {
       "path": "lua/config/diagnostics.lua",
       "size": 4306,
       "sha256": "c2b3ece843b4b156da69e202bbe5f134acbee1e37f67de869b580deeade9e79e"
@@ -466,8 +486,8 @@
     },
     {
       "path": "lua/config/options.lua",
-      "size": 1776,
-      "sha256": "76827a071d7fc4dea0b75fdde66b5eebfbc38dd7c4991d337085a57f79b7f576"
+      "size": 1923,
+      "sha256": "a52065ee03bcf5b7fce936426fbe595affbe195cbef9334d0ab05949746e5693"
     },
     {
       "path": "lua/config/paths.lua",
@@ -496,8 +516,8 @@
     },
     {
       "path": "lua/keymaps.lua",
-      "size": 33158,
-      "sha256": "1ff8c482d6e72c9b168634beaab684c506aed5ae0df01ec7db78cdaa62c10647"
+      "size": 33665,
+      "sha256": "3843500d47973fe9a5d43dd030b55612edaaefd43c8d1ef56b525fef51f4fda6"
     },
     {
       "path": "lua/modules/.documented/delete-comment.lua_info",
@@ -696,8 +716,8 @@
     },
     {
       "path": "lua/plugins/.documented/nvim-dap.lua_info",
-      "size": 1035,
-      "sha256": "0e289b02b51d73aab75ca7a5ff0459ee5dec6117bfdf123900233b130c4e88f5"
+      "size": 1163,
+      "sha256": "5120e133ba3dcd81e8853a64430eaadc5f0f507548dce71a216cbe31cef9969e"
     },
     {
       "path": "lua/plugins/.documented/nvim-tree.lua_info",
@@ -801,8 +821,8 @@
     },
     {
       "path": "lua/plugins/auto-session.lua",
-      "size": 424,
-      "sha256": "43d9573d2053a528cbbcf60efb399d70b16568601885881bbfcf2f3649db5dff"
+      "size": 418,
+      "sha256": "0b7696378e25f84dd98fc460e686cb8481ac2a237d9bea6f65d33e69f866c879"
     },
     {
       "path": "lua/plugins/autopairs.lua",
@@ -966,13 +986,13 @@
     },
     {
       "path": "lua/plugins/nvim-dap.lua",
-      "size": 2346,
-      "sha256": "b6aa7cead63baaaeb028401f5104ec796f6b6d399d637feb809fb11f05876de8"
+      "size": 2826,
+      "sha256": "5298f76a38e6f5cbf1b642079ea233772cad08a804faca1c4a3d1bef4e7c1543"
     },
     {
       "path": "lua/plugins/nvim-tree.lua",
-      "size": 540,
-      "sha256": "6a436aa44ce32e4b6c2609998f5ab6d4ae1cc776cc579e0de09d9492a3e0a950"
+      "size": 2139,
+      "sha256": "71d265d2d7e84a89fbc5de0aaaa719d270f9a1d3abb4292741928b280eafe393"
     },
     {
       "path": "lua/plugins/oil.lua",

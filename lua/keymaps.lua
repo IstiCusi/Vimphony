@@ -218,7 +218,7 @@ M.trouble = {
 }
 ---  ------------------------ Small plugin interfaces -------------------------
 -- These tables are also consumed by their plugin specs, not by setup().
-M.maximizer = { key("<leader>mm", "<cmd>MaximizerToggle<CR>", "Toggle maximized window") }
+M.maximizer = { key("<leader>mm", "<cmd>MaximizerToggle!<CR>", "Toggle maximized window") }
 M.lazygit = { key("<leader>hg", "<cmd>LazyGit<CR>", "Open LazyGit") }
 M.wiki_index = { key("<leader>ow", "<cmd>VimwikiIndex<CR>", "Open Vimwiki index") }
 -- Retain Vimwiki's original w prefix. In a wiki, wr/wd mean rename/delete;
@@ -324,14 +324,14 @@ M.context_overrides = {
 ---  ---------------------------- Debugger actions ----------------------------
 -- refresh_debug() exposes these for configured filetypes or an active session.
 M.debug = {
-  key("<leader>Gb", call("dap", "toggle_breakpoint"), "Toggle breakpoint"),
-  key("<leader>Gc", call("dap", "continue"), "Start or continue debugging"),
-  key("<leader>Go", call("dap", "step_over"), "Step over"),
-  key("<leader>Gi", call("dap", "step_into"), "Step into"),
-  key("<leader>GO", call("dap", "step_out"), "Step out"),
-  key("<leader>Gq", call("dap", "terminate"), "Stop debugging"),
-  key("<leader>Gu", call("dapui", "open"), "Open debugger windows"),
-  key("<leader>GU", call("dapui", "close"), "Close debugger windows"),
+  key("<leader>Gb", call("config.debug_controls", "toggle_breakpoint"), "Toggle breakpoint"),
+  key("<leader>Gc", call("config.debug_controls", "play"), "Debug: start / continue / pause"),
+  key("<leader>Go", call("config.debug_controls", "step_over"), "Step over"),
+  key("<leader>Gi", call("config.debug_controls", "step_into"), "Step into"),
+  key("<leader>GO", call("config.debug_controls", "step_out"), "Step out"),
+  key("<leader>Gq", call("config.debug_controls", "stop"), "Stop debugging or preparation"),
+  key("<leader>Gu", call("config.debug_controls", "open"), "Show debugger windows"),
+  key("<leader>GU", call("config.debug_controls", "close"), "Hide debugger windows (keep debugging)"),
 }
 ---  ------------- Context-specific manual and assembler actions --------------
 -- Space fm has one consistent purpose, with a provider selected by filetype.
@@ -593,14 +593,15 @@ M.diagnostics = {
   end, "Next diagnostic"),
 }
 -- Refresh debugger ownership after configuration/session changes.
-function M.refresh_debug()
+function M.refresh_debug(buffer)
   local dap = package.loaded.dap
   if not dap then
     return
   end
-  for _, buffer in ipairs(vim.api.nvim_list_bufs()) do
+  for _, buffer in ipairs(buffer and { buffer } or vim.api.nvim_list_bufs()) do
     if vim.api.nvim_buf_is_loaded(buffer) then
-      local available = dap.session() or dap.configurations[vim.bo[buffer].filetype]
+      local controls = package.loaded['config.debug_controls']
+      local available = controls and controls.available(buffer) or dap.session() or dap.configurations[vim.bo[buffer].filetype]
       replace("debug", buffer, available and M.debug or {})
     end
   end
@@ -614,6 +615,10 @@ function M.setup()
   M.apply(M.navigation)
   M.apply(M.diagnostics)
   local group = vim.api.nvim_create_augroup("PhononKeys", { clear = true })
+  vim.api.nvim_create_autocmd("BufEnter", {
+    group = group,
+    callback = function(event) M.refresh_debug(event.buf) end,
+  })
   vim.api.nvim_create_autocmd("FileType", {
     group = group,
     callback = function(event)

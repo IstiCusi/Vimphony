@@ -6,7 +6,7 @@ Diese Datei enthält deine persönlichen Tastenauswahl, englischen Menübeschrei
 
 Es gibt drei Anwendungswege. setup() installiert globale Belegungen und Ereignisbehandlung. Tabellen wie telescope und docpair werden von Lazy gelesen, damit dieselbe Taste zugleich das passende Plugin laden kann. Dateityp- und LSP-Belegungen werden mit Eigentümerkennung pro Puffer ersetzt. Beim Wechsel von C nach Java werden dadurch nur die eigenen C-Tasten entfernt. Fremde Belegungen dürfen dabei nicht gelöscht werden. LSP-Aktionen hängen von den Fähigkeiten der tatsächlich verbundenen Server ab; bei mehreren Clients bleiben weiterhin verfügbare Aktionen erhalten.
 
-Ctrl+h/j/k/l wechselt das Fenster. Space+Tab wechselt den Puffer, Tab im Normalmodus den Reiter. Space pp öffnet vorhandene externe .documented-Notizen direkt in Notes; ohne Notiz bleibt die Textansicht. Space pp öffnet vorhandene externe .documented-Notizen direkt in Notes; ohne Notiz bleibt die Textansicht. Space pp öffnet vorhandene externe .documented-Notizen direkt in Notes; ohne Notiz bleibt die Textansicht. Space pm verändert nur die Docpair-Darstellung. Space GG leert den Puffer über das schwarze Register und erhält die Zwischenablage; u macht den Eingriff rückgängig. K liefert Kontextinformation, F1 die Konfigurationshilfe und Shift+F1 Neovims Hilfe. In Vimwiki haben die ursprünglichen lokalen Space wr/wd Vorrang vor den globalen Sitzungsaktionen. Die Symbole in groups und which_key_icons schmücken vorhandene Aktionen; sie erzeugen keine zusätzlichen Tasten.
+Ctrl+h/j/k/l wechselt das Fenster. Space+Tab wechselt den Puffer, Tab im Normalmodus den Reiter. Space pp öffnet vorhandene externe .documented-Notizen direkt in Notes; ohne Notiz bleibt die Textansicht. Space pm verändert nur die Docpair-Darstellung. Space GG leert den Puffer über das schwarze Register und erhält die Zwischenablage; u macht den Eingriff rückgängig. K liefert Kontextinformation, F1 die Konfigurationshilfe und Shift+F1 Neovims Hilfe. In Vimwiki haben die ursprünglichen lokalen Space wr/wd Vorrang vor den globalen Sitzungsaktionen. Die Symbole in groups und which_key_icons schmücken vorhandene Aktionen; sie erzeugen keine zusätzlichen Tasten.
 
 Eine Änderung benötigt immer den passenden Modus und Geltungsbereich. audit() untersucht doppelte oder mehrdeutige persönliche Definitionen; die Integrationstests prüfen zusätzlich wirkliche Eingaben und Popup-Inhalte. Plugin-eigene Standardbelegungen werden dadurch nicht vollständig inventarisiert. Siehe [Aktionen](../config/actions.lua), [Hilfe](../config/help.lua) und [Tastenreferenz](../../doc/guides/KEYS.md).
 
@@ -48,7 +48,7 @@ Ermittelt die gemeinsamen Fähigkeiten der aktuell gültigen LSP-Clients. Beim D
 
 ### `M.refresh_debug`
 
-Aktualisiert Debug-Tasten entsprechend Dateityp und Sitzungszustand. Space GG bleibt unabhängig davon als globale Pufferaktion erhalten.
+Aktualisiert Debug-Tasten entsprechend Dateityp, laufender Sitzung oder Zigphony-Vorbereitung. Die Aktionen werden von config.debug_controls mit der DAP-Werkzeugleiste geteilt. Gc startet, setzt fort oder hält an; Gu/GU zeigen beziehungsweise verstecken die GUI, ohne die Sitzung zu beenden. Space GG bleibt unabhängig davon als globale Pufferaktion erhalten.
 
 ### `M.setup`
 

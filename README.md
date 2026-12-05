@@ -84,9 +84,10 @@ werden abhängig von den verwendeten Funktionen benötigt.
 | **Space pm** | Dokumentationsansicht wechseln |
 | **Space cf** | Aktuellen Puffer oder die Auswahl formatieren |
 | **Space hg** | LazyGit öffnen |
-| **Space Gb / Gc** | Breakpoint umschalten / Debugging starten oder fortsetzen |
+| **Space Gb / Gc** | Breakpoint umschalten / starten, fortsetzen oder anhalten |
 | **Space Go / Gi / GO** | Debugger: Step over / into / out |
-| **Space Gq** | Debugging beenden |
+| **Space Gq** | Debugging beenden oder Startvorbereitung abbrechen |
+| **Space Gu / GU** | Debug-Fenster zeigen / ausblenden; Sitzung bleibt aktiv |
 | **Space GG** | Puffer leeren, ohne die Zwischenablage zu verändern; `u` macht es rückgängig |
 
 Welche Aktionen verfügbar sind, hängt vom aktuellen Dateityp und den verbundenen
@@ -173,3 +174,5 @@ Das große Archiv früherer Originalstände bleibt außerhalb des Git-Repositori
 wann es für einen Vergleich benötigt wird.
 
 [Repository pflegen und den ersten Stand pushen →](doc/guides/GIT.md)
+
+Die gemeinsame [Debugger-Bedienung](doc/guides/DEBUG.md) gilt mit und ohne Zigphony.

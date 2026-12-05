@@ -44,4 +44,6 @@ opt.smartcase = true
 opt.timeout = true
 opt.timeoutlen = 1000 -- original Neovim timeout; Which-Key has its own display delay
 ---  -------------------------- Session Contents ------------------------------
-opt.sessionoptions = "blank,buffers,curdir,folds,help,tabpages,winsize,winpos,terminal,localoptions"
+-- Tool panels are live views. Saving blank/nofile windows would restore stale
+-- debugger and inspector buffers, including their buffer-local mappings.
+opt.sessionoptions = "buffers,curdir,folds,help,tabpages,winsize,winpos,terminal,localoptions"

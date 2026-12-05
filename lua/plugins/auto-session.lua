@@ -9,7 +9,7 @@ return {
       auto_restore = false,
       auto_save = false,
       suppressed_dirs = { "~/Downloads" },
-      sessionoptions = "blank,buffers,curdir,folds,help,tabpages,winsize,winpos,terminal,localoptions",
+      sessionoptions = "buffers,curdir,folds,help,tabpages,winsize,winpos,terminal,localoptions",
     })
   end,
 }

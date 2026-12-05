@@ -1,0 +1,7 @@
+# debug_controls.lua
+
+Gemeinsame Debug-Aktionen, sichere Quellenfenster und DAP-UI-Lebenszyklus.
+
+Die Datei gehört zur Vimphony-Konfiguration. Sie verbindet vorhandene DAP-Konfigurationen mit den bestehenden Space-G-Tasten und den Knöpfen von nvim-dap-ui. Die ausführliche Bedienung und die Zuständigkeiten stehen in `doc/guides/DEBUG.md`. Eigene Adapterpfade und Space GG bleiben erhalten.
+
+Während einer Sitzung werden Debug-Tasten auch für neu betretene Puffer eingerichtet. Die GUI gehört zur vorhandenen Sitzung und deren Tab. Ein fehlendes Quellenfenster wird im Editorbereich neu angelegt, bevor die Debug-Panels zurückkehren.
