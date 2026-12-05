@@ -139,3 +139,11 @@ Neorg tasks and incremental selection. It reports functional success separately 
 upstream deprecated API calls. It requires the Zig parser in addition to the parsers
 listed above. The standalone Zoxide regression belongs to the published fork's tests;
 its report distinguishes a deterministic CLI subprocess from a real zoxide database.
+
+## Rückkehr nach Debug-Ende
+
+```sh
+nvim --headless -u NONE -i NONE -n -l tests/debug_return.lua
+```
+
+Der Test nutzt echte Neovim-Fenster und kontrolliert ausschließlich die DAP-Transportereignisse. Er benötigt kein Zigphony und keinen Debug-Adapter. Der aktuelle Bericht unter `tests/results/debug-return.json` enthält außerdem die getrennte Bedienprüfung mit echtem GDB/MI an einem QEMU-Ziel sowie die Regressionen für die gemeinsame Debug-Bedienung. Ein nativer Grafikdebug-Lauf ist dadurch nicht ersetzt.

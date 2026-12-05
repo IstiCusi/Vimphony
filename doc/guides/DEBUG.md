@@ -39,6 +39,24 @@ wird anschließend wiederhergestellt;
 Haltepunkte verwenden die Fehlerfarbe des aktiven Themes. Eigene DAP-Markierungen
 und ausdrücklich eingerichtete DAP-Fensterregeln werden beibehalten.
 
+## Zur Quelldatei zurückkehren
+
+Beim Anlegen einer Debug-Sitzung merkt sich Vimphony das ursprüngliche Codefenster,
+den Puffer, die Cursorposition und den sichtbaren Ausschnitt. Nach dem Ende der
+letzten Sitzung führt **Stop (■)** beziehungsweise **Space Gq** dorthin zurück.
+Das gilt auch nach einem Sprung in Bibliothekscode wie Zigs `start.zig` und beim
+normalen Programmende. Verspätete Quellstellen einer geschlossenen Sitzung dürfen
+die wiederhergestellte Ansicht nicht erneut ersetzen.
+
+**Space GU** blendet nur die Debug-Fenster aus und stellt die Quellansicht noch
+nicht zurück. Wird danach gestoppt, folgt die Rückkehr auch bei verborgener GUI.
+Bei mehreren Sitzungen wird erst nach der letzten Sitzung zurückgestellt.
+
+Ein inzwischen geänderter fremder Puffer wird nicht ersetzt. Ein absichtlich
+gelöschter Ausgangspuffer wird nicht neu erzeugt. Endet die Sitzung im Hintergrund,
+bleibt der aktuell benutzte Tab aktiv. Diese Regeln gehören zu Vimphony und
+benötigen kein Zigphony-Plugin.
+
 ## Mit Zigphony
 
 D gilt nur im Zigphony-Inspector; im Quelltext bleibt D der normale Vim-Befehl.

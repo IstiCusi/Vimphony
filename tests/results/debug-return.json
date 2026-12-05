@@ -1,0 +1,344 @@
+{
+  "ok": true,
+  "date": "2026-12-05",
+  "neovim": "0.11.4",
+  "base_commit": "a9692b65de92e50ab99298f2cbe3e770b77455d2",
+  "source_sha256": "d73525df51aa1c5cc80f1e179de458a94a5728253c28b5b7c5048a46ee968ddc",
+  "native_ptrace": false,
+  "real_debug_transport": "GDB/MI over QEMU TCP",
+  "note": "The live test steps into an actual Zig standard-library function, then operates Stop through the UI. Controlled lifecycle tests cover start.zig and late callbacks. No Zigphony plugin is included in this patch.",
+  "checks": {
+    "unit": [
+      "the active code window is the return target when several sources are open",
+      "a closed session still in the DAP registry cannot move the source",
+      "debugger displays runtime source with GUI=false",
+      "Stop restores original buffer with GUI=false",
+      "Stop restores line column and viewport with GUI=false",
+      "a source reply after session close cannot overwrite the restored editor with GUI=false",
+      "debugger displays runtime source with GUI=true",
+      "Stop restores original buffer with GUI=true",
+      "Stop restores line column and viewport with GUI=true",
+      "a source reply after session close cannot overwrite the restored editor with GUI=true",
+      "changing GUI intent does not suppress source restoration",
+      "an unsaved intervening buffer is not replaced",
+      "unsaved text survives Stop",
+      "a recreated debug source window restores the original file",
+      "a protected inspector remains untouched",
+      "a deliberately deleted source buffer is not recreated",
+      "background source is restored in its original tab",
+      "ending a background session does not steal the active tab",
+      "ending one of two sessions does not restore too early",
+      "the final session restores the group original",
+      "queued old cleanup cannot overwrite a replacement session",
+      "replacement session still restores the initial source"
+    ],
+    "ui": [
+      {
+        "name": "D starts the verified m06a program and pauses in its main",
+        "passed": true
+      },
+      {
+        "name": "Real step into reaches Zig standard library before Stop",
+        "passed": true
+      },
+      {
+        "name": "The square toolbar Stop button was clicked",
+        "passed": true
+      },
+      {
+        "name": "Toolbar Stop restores main.zig",
+        "passed": true
+      },
+      {
+        "name": "Toolbar Stop restores cursor and viewport",
+        "passed": true
+      },
+      {
+        "name": "Toolbar Stop removes all DAP panels",
+        "passed": true
+      },
+      {
+        "name": "D starts the verified m06a program and pauses in its main",
+        "passed": true
+      },
+      {
+        "name": "Real step into reaches Zig standard library before Stop",
+        "passed": true
+      },
+      {
+        "name": "Space Gq restores main.zig and its saved view",
+        "passed": true
+      },
+      {
+        "name": "Stop returns keyboard focus to the original code window",
+        "passed": true
+      },
+      {
+        "name": "D starts the verified m06a program and pauses in its main",
+        "passed": true
+      },
+      {
+        "name": "Real step into reaches Zig standard library before Stop",
+        "passed": true
+      },
+      {
+        "name": "GUI Hide keeps the paused runtime and session",
+        "passed": true
+      },
+      {
+        "name": "Stop with hidden GUI also restores main.zig and view",
+        "passed": true
+      },
+      {
+        "name": "Normal program exit restores the original source view",
+        "passed": true
+      },
+      {
+        "name": "No error notifications in real stop/exit workflows",
+        "passed": true
+      }
+    ],
+    "mixed": [
+      {
+        "name": "Space GG clears a scratch buffer without launching debugging",
+        "passed": true
+      },
+      {
+        "name": "D without breakpoints reaches the actual HotZig main source",
+        "passed": true
+      },
+      {
+        "name": "One debug session and exactly six DAP panels",
+        "passed": true
+      },
+      {
+        "name": "Space Go steps the same session while inspector keeps focus",
+        "passed": true
+      },
+      {
+        "name": "Repeated Hide closes panels and keeps the paused session",
+        "passed": true
+      },
+      {
+        "name": "Repeated Show creates no duplicate DAP panels",
+        "passed": true
+      },
+      {
+        "name": "Telescope file selection preserves the protected inspector",
+        "passed": true
+      },
+      {
+        "name": "File selection keeps one HotZig source window",
+        "passed": true
+      },
+      {
+        "name": "Showing debug GUI while file tree is open creates no duplicates",
+        "passed": true
+      },
+      {
+        "name": "Closing file tree leaves the debug session unchanged",
+        "passed": true
+      },
+      {
+        "name": "DocPair and file tree preserve a readable source area",
+        "passed": true
+      },
+      {
+        "name": "DocPair opens alongside debugging without a second session",
+        "passed": true
+      },
+      {
+        "name": "Next debug step restores source after closing its DocPair",
+        "passed": true
+      },
+      {
+        "name": "Which-key exposes debug shortcuts without changing session",
+        "passed": true
+      },
+      {
+        "name": "Breakpoint shortcut places a source breakpoint",
+        "passed": true
+      },
+      {
+        "name": "Space Gc resumes to the new source breakpoint",
+        "passed": true
+      },
+      {
+        "name": "Toolbar Step Into enters the real Rayforma module",
+        "passed": true
+      },
+      {
+        "name": "Space GO returns from module to caller",
+        "passed": true
+      },
+      {
+        "name": "Toolbar Step Over uses the same session as keyboard",
+        "passed": true
+      },
+      {
+        "name": "Rapid step requests never create another debug session",
+        "passed": true
+      },
+      {
+        "name": "Stop removes all debugger panels and releases the session",
+        "passed": true
+      },
+      {
+        "name": "Space Gc fresh start honors the existing breakpoint",
+        "passed": true
+      },
+      {
+        "name": "D and Space Gc do not launch concurrent sessions",
+        "passed": true
+      },
+      {
+        "name": "Breakpoint and source remain after session termination",
+        "passed": true
+      },
+      {
+        "name": "Cancelling missing arguments creates no failed build job",
+        "passed": true
+      },
+      {
+        "name": "Real HotZig job accepts a Unicode filename with spaces",
+        "passed": true
+      },
+      {
+        "name": "Build options precede -- and the output path is one argv entry",
+        "passed": true
+      },
+      {
+        "name": "Repeat preserves the original argv and cwd",
+        "passed": true
+      },
+      {
+        "name": "Inspector output is tied to selected job",
+        "passed": true
+      },
+      {
+        "name": "Normal build starts directly without program argument form",
+        "passed": true
+      },
+      {
+        "name": "Inspector layout remains within 95x32",
+        "passed": true
+      },
+      {
+        "name": "Inspector layout remains within 190x55",
+        "passed": true
+      },
+      {
+        "name": "No error notification during the completed mixed workflow",
+        "passed": true
+      }
+    ],
+    "workspace": [
+      {
+        "name": "Maximize keeps the paused debug session",
+        "passed": true
+      },
+      {
+        "name": "Unmaximize restores six distinct debugger panels",
+        "passed": true
+      },
+      {
+        "name": "Show GUI after unmaximize creates no duplicates",
+        "passed": true
+      },
+      {
+        "name": "Source stepping works after restoring layout",
+        "passed": true
+      },
+      {
+        "name": "Step from Oil preserves its directory buffer",
+        "passed": true
+      },
+      {
+        "name": "Opening another tab keeps the same debug session",
+        "passed": true
+      },
+      {
+        "name": "Repeated Show in another tab does not duplicate panels",
+        "passed": true
+      },
+      {
+        "name": "Closing auxiliary tab leaves original debugger usable",
+        "passed": true
+      },
+      {
+        "name": "Step after tab switches still targets original session",
+        "passed": true
+      },
+      {
+        "name": "Saving workspace does not terminate debugging",
+        "passed": true
+      },
+      {
+        "name": "Workspace restore never resurrects a debugger session",
+        "passed": true
+      },
+      {
+        "name": "Workspace restore does not leave stale debugger panels",
+        "passed": true
+      },
+      {
+        "name": "Fresh start after workspace restore has six unique panels",
+        "passed": true
+      },
+      {
+        "name": "No UI error notification in workspace workflow",
+        "passed": true
+      }
+    ],
+    "plain": [
+      {
+        "name": "Plain Vimphony does not load Zigphony",
+        "passed": true
+      },
+      {
+        "name": "Space Gc starts the existing manual C configuration",
+        "passed": true
+      },
+      {
+        "name": "Space Go steps the same manual debug session",
+        "passed": true
+      },
+      {
+        "name": "Hide keeps manual session active",
+        "passed": true
+      },
+      {
+        "name": "Show creates six unique panels in plain Vimphony",
+        "passed": true
+      },
+      {
+        "name": "Stop in plain Vimphony closes panels without loading Zigphony",
+        "passed": true
+      },
+      {
+        "name": "No error notification in the manual workflow",
+        "passed": true
+      }
+    ]
+  },
+  "baseline_reproduction": [
+    {
+      "name": "D starts the verified m06a program and pauses in its main",
+      "passed": true
+    },
+    {
+      "name": "Real step into reaches Zig standard library before Stop",
+      "passed": true
+    },
+    {
+      "name": "The square toolbar Stop button was clicked",
+      "passed": true
+    },
+    {
+      "name": "Baseline reproduces the reported leftover runtime buffer",
+      "passed": true
+    }
+  ],
+  "focused_checks": 38,
+  "regression_checks": 54
+}

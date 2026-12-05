@@ -34,15 +34,28 @@ local function debugger_buffer(buffer)
   local ft = vim.bo[buffer].filetype
   return ft == 'dap-repl' or ft:match('^dapui_') ~= nil or vim.b[buffer]['dap-type'] ~= nil
 end
-local function source_context()
-  local value, tab = state()
+local function source_context(tab)
+  local value; value, tab = state(tab)
   local function configured(window)
     if not window or not vim.api.nvim_win_is_valid(window) or vim.api.nvim_win_get_tabpage(window) ~= tab then return false end
     local buffer = vim.api.nvim_win_get_buf(window)
-    return vim.bo[buffer].buftype == '' and dap.configurations[vim.bo[buffer].filetype] ~= nil
+    return vim.api.nvim_win_get_config(window).relative == '' and
+      vim.bo[buffer].buftype == '' and dap.configurations[vim.bo[buffer].filetype] ~= nil
   end
+  local current = vim.api.nvim_get_current_win()
+  if configured(current) then return current end
   if configured(value.source) then return value.source end
   for _, window in ipairs(vim.api.nvim_tabpage_list_wins(tab)) do if configured(window) then return window end end
+end
+
+local function remember_source(tab)
+  local value = state(tab)
+  if value.origin then return end
+  local window = source_context(tab)
+  if not window then return end
+  value.origin = { window = window, buffer = vim.api.nvim_win_get_buf(window),
+    view = vim.api.nvim_win_call(window, vim.fn.winsaveview) }
+  value.source = window
 end
 
 ---Serialize step/pause requests until the adapter has supplied the next frame.
@@ -212,6 +225,10 @@ end
 
 ---nvim-dap's documented switchbuf callback: keep control focus, reveal real source.
 function M.show_source(buffer, line, column)
+  local session = current_session()
+  -- Source replies may arrive after terminate/disconnect. They no longer own
+  -- the editor once the session has ended.
+  if not session or session.closed or ended[session.id] then return end
   local current = vim.api.nvim_get_current_win()
   local target = M.source_window(buffer)
   if vim.api.nvim_win_get_buf(target) ~= buffer then vim.api.nvim_win_set_buf(target, buffer) end
@@ -219,6 +236,27 @@ function M.show_source(buffer, line, column)
   local text = vim.api.nvim_buf_get_lines(buffer, line - 1, line, false)[1] or ''
   vim.api.nvim_win_set_cursor(target, { line, math.max(0, math.min(column - 1, #text)) })
   if vim.api.nvim_win_is_valid(current) then vim.api.nvim_set_current_win(current) end
+end
+
+local function restore_source(value, tab)
+  local origin = value.origin
+  value.origin = nil
+  if not origin or not vim.api.nvim_buf_is_valid(origin.buffer) then return end
+  local function usable(window)
+    return suitable(window, origin.buffer) and vim.api.nvim_win_get_tabpage(window) == tab
+  end
+  local target = usable(origin.window) and origin.window or usable(value.source) and value.source
+  if not target then return end
+  local focus = vim.api.nvim_get_current_win()
+  local focus_buffer = vim.api.nvim_win_get_buf(focus)
+  local return_focus = vim.api.nvim_get_current_tabpage() == tab and
+    (focus == target or debugger_buffer(focus_buffer) or vim.bo[focus_buffer].filetype == 'zigphony')
+  if vim.api.nvim_win_get_buf(target) ~= origin.buffer then
+    vim.api.nvim_win_set_buf(target, origin.buffer)
+  end
+  vim.api.nvim_win_call(target, function() vim.fn.winrestview(origin.view) end)
+  value.source = target
+  if return_focus then vim.api.nvim_set_current_win(target) end
 end
 
 local function signs()
@@ -261,10 +299,13 @@ function M.setup(value)
       vim.schedule(function() session_changed(nil, session) end)
       return
     end
-    if session and dap.sessions()[session.id] == session then session_tabs[session.id] = session_tabs[session.id] or vim.api.nvim_get_current_tabpage() end
+    if session and dap.sessions()[session.id] == session then
+      session_tabs[session.id] = session_tabs[session.id] or vim.api.nvim_get_current_tabpage()
+      remember_source(session_tabs[session.id])
+    end
     for id in pairs(session_tabs) do
       if not dap.sessions()[id] then
-        if ui then finish_gui({ id = id }) end
+        finish_gui({ id = id })
         session_tabs[id], ended[id], inflight[id] = nil, nil, nil
       end
     end
@@ -296,12 +337,18 @@ finish_gui = function(session)
   ended[session.id] = true
   local value = state(tab)
   local intent = value.intent
+  local origin = value.origin
   vim.schedule(function()
     if not vim.api.nvim_tabpage_is_valid(tab) then tabs[tab] = nil; return end
     for id in pairs(dap.sessions()) do if session_tabs[id] == tab and not ended[id] then return end end
-    if value.intent ~= intent then return end
-    if vim.api.nvim_get_current_tabpage() == tab then ui.close() end
-    value.visible = nil
+    if value.intent == intent then
+      if ui and vim.api.nvim_get_current_tabpage() == tab then ui.close() end
+      value.visible = nil
+    end
+    -- Restore only after the final session has really closed, never during an
+    -- exit event while a new session or restart may still be taking over.
+    for id in pairs(dap.sessions()) do if session_tabs[id] == tab then return end end
+    if value.origin == origin then restore_source(value, tab) end
     refresh_keys()
   end)
 end

@@ -1,0 +1,3 @@
+# debug_return.lua
+
+Prüft die Rückkehr zum Codefenster mit echten Neovim-Puffern und kontrollierten DAP-Lebenszyklusereignissen: Stop, GUI-Absicht, mehrere Sitzungen, verspätete Antworten, neue Sitzungen, Hintergrund-Tabs sowie geschlossene und bearbeitete Puffer. Ein separater, tatsächlich bedienter GDB-Lauf ist im Prüfbericht benannt.

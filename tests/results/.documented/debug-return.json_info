@@ -1,0 +1,3 @@
+# Debug-Rückkehr: Prüfergebnis
+
+Benannte Lebenszyklusprüfungen, echte Tastatur-/Mausbedienung an GDB/QEMU, Gegenprobe mit dem bisherigen Controller und Regressionen der gemeinsamen Vimphony-Bedienung. Die Felder unterscheiden kontrollierte Ereignisse und reale Debug-Sitzungen.
