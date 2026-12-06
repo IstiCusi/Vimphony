@@ -61,9 +61,12 @@ return {
     dependencies = { "mfussenegger/nvim-dap", "nvim-neotest/nvim-nio" },
     config = function()
       local dapui = require("dapui")
+      require("config.debug_variables").install(require("dap"))
       local controls = require('config.debug_controls')
       local repl_element = require('config.debug_repl').register(require('dap'), dapui)
       dapui.setup({
+        wrap = true,
+        expand_lines = false,
         select_window = controls.source_window,
         icons = { expanded = '▾', collapsed = '▸', current_frame = '▶' },
         controls = { element = repl_element, icons = { play = '▶', pause = 'Ⅱ', step_into = '↓', step_over = '↷',

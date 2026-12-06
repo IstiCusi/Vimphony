@@ -1,0 +1,9 @@
+# debug_variables.lua
+
+Sichere Werteingabe für die gepinnte DAP-Oberfläche. Ersetzt ausschließlich deren Variablen-Komponente vor dapui.setup(); Fenster, Canvas, normale e-/Enter-Bindings und andere DAP-Elemente bleiben bestehen. Es werden keine Dateien unter installations/plugins verändert.
+
+Der Cursor steht im Normalmodus auf der betreffenden Variablenzeile. e öffnet vim.ui.input mit dem bisherigen Wert und dem Zielnamen. Enter sendet genau einen setVariable-Auftrag für Container und Feld; nur wenn dieser Adapterweg fehlt, wird setExpression mit festgehaltenem Frame verwendet. Esc sendet keinen Schreibauftrag. Ein Sitzungs-, Frame- oder Haltwechsel verwirft eine offene Eingabe.
+
+Explizite readOnly-Hinweise, nicht verfügbare Werte und fehlende Schreibfähigkeiten werden grau mit [nur lesen] beziehungsweise [nicht verfügbar] dargestellt. const im Namen eines Pointer-Zieltyps wird nicht als Schreibverbot geraten. Nicht vorher bekannte Ablehnungen werden an der Feldzeile erklärt; ungültige Eingaben machen ein Feld nicht dauerhaft schreibgeschützt.
+
+Nach Erfolg werden Scopes und Watches für denselben Frame neu gelesen. Lange Variablenzeilen bleiben durch das native Umbrechen im Debug-Fenster. GDB erhält bei bool/_Bool für true/false die kompatiblen Werte 1/0; andere Adapter behalten ihre Eingabe.

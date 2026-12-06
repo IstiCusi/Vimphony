@@ -101,8 +101,8 @@
     },
     {
       "path": "README.md",
-      "size": 9771,
-      "sha256": "c4b01250545a46092820d1d2b5cdb50aaae0ca3a90aaa2f7b4b98be5a6e971f4"
+      "size": 10304,
+      "sha256": "8b050b7d37c48f93198ceaa3fe385f994c080897cda649ccb06a780a1afe5432"
     },
     {
       "path": "SCRATCH.md",
@@ -126,8 +126,8 @@
     },
     {
       "path": "doc/documentation-inventory.json",
-      "size": 33212,
-      "sha256": "a4cbcf836e4492f986dd1ff4d6d7cb3ac9380da6da1fd5c097e17cfd1cc39efe"
+      "size": 33754,
+      "sha256": "f8d95650a4792200d4789320c9e757984b2ef15bedb9ed7bf1dc5c222f22bdca"
     },
     {
       "path": "doc/guides/.documented/CLEANUP-AUDIT.md_info",
@@ -196,8 +196,8 @@
     },
     {
       "path": "doc/guides/DEBUG.md",
-      "size": 11505,
-      "sha256": "1dc6600d07374b6bb9e7b756f54066da1bd84946c50a87bcaef8d80913759d9a"
+      "size": 13884,
+      "sha256": "7d2f96e79ed6d79900e280efd4c5fa819ae9b5e37496094584a24191b30e6ddb"
     },
     {
       "path": "doc/guides/GIT.md",
@@ -380,6 +380,11 @@
       "sha256": "6af08b035b5b4cda5e2bfa87f7c2bae6a763b7a4bbaaee13361ba0467aa924ba"
     },
     {
+      "path": "lua/config/.documented/debug_variables.lua_info",
+      "size": 1329,
+      "sha256": "f52a3234b3315badf50eb8a9ba964ac233f5ba185b81d7f10937df3d248456cd"
+    },
+    {
       "path": "lua/config/.documented/debug_workspace.lua_info",
       "size": 587,
       "sha256": "5f6fb90553e54e42d4664c96cd0528f15d97ff4eb15d602e9d978e2980a072b2"
@@ -483,6 +488,11 @@
       "path": "lua/config/debug_toolbar.lua",
       "size": 2139,
       "sha256": "36cb0d325a00aab0c70b065688da89ab5389dc02b7b9546d172aa55c8742a31d"
+    },
+    {
+      "path": "lua/config/debug_variables.lua",
+      "size": 8743,
+      "sha256": "122bbbda774271b553d34805d989e818a3ca2218a0abb97041b02694067389d5"
     },
     {
       "path": "lua/config/debug_workspace.lua",
@@ -641,8 +651,8 @@
     },
     {
       "path": "lua/plugins/.documented/dressing.lua_info",
-      "size": 584,
-      "sha256": "ed8d97eb7a3a2eff540164f9e2b7bc61cba90bb68138b37173d32833cd20f3f7"
+      "size": 889,
+      "sha256": "7653c5ee9a8586d3c84f3795d5471dc3c9ac0cf6568b3045dc8aac60ca26464e"
     },
     {
       "path": "lua/plugins/.documented/formating.lua_info",
@@ -756,8 +766,8 @@
     },
     {
       "path": "lua/plugins/.documented/nvim-dap.lua_info",
-      "size": 1540,
-      "sha256": "e151a020ee2f3da054fe82ff75425d061aa9dab743f5e88c199b3b9bcda14260"
+      "size": 1849,
+      "sha256": "ae6d70820c1d8a8c571a89ed3d968602400eff4f03af24e4f64aea539929e765"
     },
     {
       "path": "lua/plugins/.documented/nvim-tree.lua_info",
@@ -911,8 +921,8 @@
     },
     {
       "path": "lua/plugins/dressing.lua",
-      "size": 61,
-      "sha256": "78ab704bcbcd410085bbbf16076861cb41ece4231b98a7391f29d43da50d888c"
+      "size": 277,
+      "sha256": "90c78f4183bb93168bc1c34fb9a393f6fbcc07588e3df8721a581386d858e58a"
     },
     {
       "path": "lua/plugins/formating.lua",
@@ -1026,8 +1036,8 @@
     },
     {
       "path": "lua/plugins/nvim-dap.lua",
-      "size": 2944,
-      "sha256": "03a6e84ffc818083266fe99e8f13fdae567ee04cc56c0776b2d2ae156e55f38b"
+      "size": 3059,
+      "sha256": "ef217667ef42520054aae74577b763d9ec872de4f8ebc2b900189b34c0016e06"
     },
     {
       "path": "lua/plugins/nvim-tree.lua",
@@ -1180,6 +1190,11 @@
       "sha256": "4fa9aed8859f2cf52d71429d8ffa20eb7afcf89da30a36252fb848ada32d5c8b"
     },
     {
+      "path": "tests/.documented/debug_variables.lua_info",
+      "size": 698,
+      "sha256": "3949d2e3068a010c3028b914e2202412cdf7ebaa9488e3bb260b1ee756eedc54"
+    },
+    {
       "path": "tests/.documented/docpair_navigation.py_info",
       "size": 661,
       "sha256": "fc016622f8a8d61302876c8338034ef1ab31fc8a0c558eea6b2abc976893a188"
@@ -1291,8 +1306,8 @@
     },
     {
       "path": "tests/README.md",
-      "size": 11445,
-      "sha256": "2d5faaaa390c38db68003708c1781b852db64d2974366f9434cb466a2d73e3ad"
+      "size": 11978,
+      "sha256": "00e91e187e9137a731d757aedeff97c8023e5b2da85e9d3f45e1343d6404cadd"
     },
     {
       "path": "tests/baseline/.documented/clective-settings.json_info",
@@ -1363,6 +1378,11 @@
       "path": "tests/debug_return.lua",
       "size": 8933,
       "sha256": "617b60ddac5ebd4db00dcf5bf4e8f21f9610caeebe9c61432c322572b68145e8"
+    },
+    {
+      "path": "tests/debug_variables.lua",
+      "size": 6755,
+      "sha256": "26db1da78c1b3e166827daabb4a65de2609f3a077bd2f8e90fd6b0580f3bc3a7"
     },
     {
       "path": "tests/docpair_navigation.py",
@@ -1473,6 +1493,11 @@
       "path": "tests/results/.documented/debug-return.json_info",
       "size": 281,
       "sha256": "6d8ce00dd8f4d2c16a758cfd29924223f9b17ebe61fc1812ffbd5d0791f36528"
+    },
+    {
+      "path": "tests/results/.documented/debug-variables.json_info",
+      "size": 719,
+      "sha256": "29e12ffeb905aff880ec2498b13da3d2b450af063267a6f121d2656ca60317d9"
     },
     {
       "path": "tests/results/.documented/debug-workspace.json_info",
@@ -1658,6 +1683,11 @@
       "path": "tests/results/debug-return.json",
       "size": 10231,
       "sha256": "312f7bcad3724e4ddb78859309434976616407b6037fa2e85602ff1c86b0142b"
+    },
+    {
+      "path": "tests/results/debug-variables.json",
+      "size": 11853,
+      "sha256": "f5217f4a0dfecc8626a8951fd8bd26b650bb5976acc057a3a1cad246e7707a8f"
     },
     {
       "path": "tests/results/debug-workspace.json",

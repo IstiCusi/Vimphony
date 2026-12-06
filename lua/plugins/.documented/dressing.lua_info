@@ -9,3 +9,6 @@ Aufrufe wie die Auswahl eines Profils können dadurch ein anderes Auswahlfenster
 Weiterführend: [zentrale Tasten](../../keymaps.lua), [Plugin-Quellen und Versionsgrenzen](../../../doc/guides/PLUGIN-QUELLEN.md).
 
 [Quelldatei](../dressing.lua)
+
+
+Die Eingabe mit kind=vimphony-debug-value erhält eine lokale Dressing-Einstellung: Esc schließt sie auch direkt aus dem Insertmodus, ohne einen Wert zu bestätigen. Andere Eingaben behalten ihre bestehenden Einstellungen. Die Zuordnung wird über die get_config-Schnittstelle des Plugins vorgenommen.

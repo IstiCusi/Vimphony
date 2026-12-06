@@ -1,0 +1,7 @@
+# debug_variables.lua
+
+Gezielte kontrollierte Prüfungen für die Variablen-Komponente mit dem wirklichen DAP-UI-Canvas. Sie prüfen readOnly-Färbung, nicht verfügbare Werte, Container-/Feldzuordnung, Escape ohne Schreibauftrag, ungültige Werte, Frame-/Sitzungswechsel und Adapter-Fähigkeiten.
+
+Diese kontrollierten Fälle sind von den echten GDB/MI-Bedienläufen im Bericht getrennt. Dort werden Zahlen, Bool-Werte, Pointeradressen und adressierte Werte in wirklichem Prozessspeicher geändert und zurückgelesen. Die echte Oberfläche wird mit nativer Eingabe und der gepinnten Dressing-Eingabe bedient.
+
+Der Test benötigt VIMPHONY_TEST_ROOT, VIMPHONY_TEST_PLUGINS und VIMPHONY_TEST_REPORT.

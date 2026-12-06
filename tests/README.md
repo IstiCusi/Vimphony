@@ -169,3 +169,8 @@ OpenGL; eine bestimmte GPU oder alle verfügbaren Adapter sind damit nicht gepr�
 Der Fix für `Invalid buffer id: -1` verwendet die tatsächliche Konsolen-ID aus `dap.repl.open()` statt einer mehrdeutigen Namenssuche. Alte ähnlich benannte Buffer müssen dafür nicht gelöscht werden. Wiederholtes Ein-/Ausblenden, ein weiterer Debug-Start sowie eine gelöschte oder entladene Konsole behalten die sechs vorgesehenen DAP-Fenster. Die Bedienung, Quellenrückkehr, Fensterproportionen und fähigkeitsabhängigen Symbole bleiben erhalten.
 
 `tests/debug_repl.lua` prüft dies mit den wirklichen gepinnten DAP-Modulen. Der Bericht `tests/results/debug-repl.json` ergänzt echte GDB/MI-Bedienläufe: kleines Zig-Projekt, Raylib-Modell ohne Grafikfenster und Vimphony ohne Zigphony. Native Prozessverfolgung ist in der Prüfumgebung gesperrt; der echte Debugger steuert die Programme über QEMU/TCP. Ein Raylib-Grafikfenster und die anderen Adapter wurden für diesen Fix nicht erneut geprüft.
+
+
+### Werte während des Debuggens
+
+Im angehaltenen Programm bearbeitet e die Wertzeile unter dem Cursor im Normalmodus. Ein benannter Dialog übernimmt mit Enter und bricht mit Esc ohne Schreibauftrag ab. Gemeldete readOnly-/nicht verfügbare Werte sind grau und entsprechend beschriftet; konkrete Ablehnungen werden an der Feldzeile erklärt. Lange Pointerwerte bleiben innerhalb des Debug-Fensters. Die Anleitung steht in doc/guides/DEBUG.md, die kontrollierten und echten GDB/MI-Prüfungen in tests/results/debug-variables.json.

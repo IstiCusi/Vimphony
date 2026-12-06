@@ -1,0 +1,5 @@
+# debug-variables.json
+
+Benannter Prüfbericht für die Variableneingabe. Er trennt kontrollierte Adapter-Fälle von tatsächlichen GDB/MI-Schreibaufträgen, die aus der Neovim-Oberfläche bedient und anschließend aus dem wirklichen Prozessspeicher zurückgelesen wurden.
+
+Native Eingabe und der gepinnte Dressing-Dialog wurden geprüft, einschließlich Escape, Bool, Pointeradresse, Pointerinhalt, ungültiger Eingabe und schmalem Layout. Der Zig-Lauf verwendet das reale Raylib-Modell ohne Grafikfenster. Die Prozessverfolgung erfolgt wegen der ptrace-Sperre der Prüfumgebung über QEMU/TCP. Andere Adapter wurden nicht erneut gestartet. Die Grenze vorab bekannter readOnly-Hinweise ist ausdrücklich dokumentiert.

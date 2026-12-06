@@ -11,3 +11,6 @@ Einfache Unicode-Zeichen benötigen keine zusätzlichen Icon-Fonts. Die linke Se
 [Gemeinsame Bedienung](../../../doc/guides/DEBUG.md) · [Zentrale Tasten](../../keymaps.lua) · [Quelldatei](../nvim-dap.lua)
 
 Die REPL wird vor setup() als öffentliches Element `vimphony_repl` registriert und sowohl im unteren Layout als auch für die Toolbar verwendet. Der Provider in config/debug_repl.lua übernimmt die echte von dap.repl.open() gelieferte Buffer-ID. Dadurch führen ähnlich benannte alte Sitzungsbuffer nicht mehr zu -1; es werden keine installierten Plugin-Dateien verändert.
+
+
+Die Variablen-Komponente config/debug_variables.lua wird vor dapui.setup() eingesetzt. wrap=true und expand_lines=false halten lange Zeilen innerhalb des jeweiligen Fensters; die bisherige randlose Vollzeilen-Einblendung entfällt. e bearbeitet die Zeile im Normalmodus über die vorhandene Neovim-Eingabe.

@@ -169,3 +169,18 @@ Gespeicherte Arbeitsflächen enthalten die Dateien und Tabs. Leere Werkzeugfenst
 Der Fix für `Invalid buffer id: -1` verwendet die tatsächliche Konsolen-ID aus `dap.repl.open()` statt einer mehrdeutigen Namenssuche. Alte ähnlich benannte Buffer müssen dafür nicht gelöscht werden. Wiederholtes Ein-/Ausblenden, ein weiterer Debug-Start sowie eine gelöschte oder entladene Konsole behalten die sechs vorgesehenen DAP-Fenster. Die Bedienung, Quellenrückkehr, Fensterproportionen und fähigkeitsabhängigen Symbole bleiben erhalten.
 
 `tests/debug_repl.lua` prüft dies mit den wirklichen gepinnten DAP-Modulen. Der Bericht `tests/results/debug-repl.json` ergänzt echte GDB/MI-Bedienläufe: kleines Zig-Projekt, Raylib-Modell ohne Grafikfenster und Vimphony ohne Zigphony. Native Prozessverfolgung ist in der Prüfumgebung gesperrt; der echte Debugger steuert die Programme über QEMU/TCP. Ein Raylib-Grafikfenster und die anderen Adapter wurden für diesen Fix nicht erneut geprüft.
+
+
+### Variablen, Pointer und Werte ändern
+
+An einer Codezeile anhalten. In DAP Scopes unter Locals einen Eintrag mit Enter aufklappen. Den Cursor im **Normalmodus** auf die gewünschte Wertzeile setzen; eine visuelle Auswahl mit v ist nicht nötig. e öffnet eine benannte Eingabe mit dem bisherigen Wert. Enter übernimmt, Esc verwirft ohne Schreibauftrag. Die Cursor-Spalte innerhalb der Zeile ist dafür unerheblich.
+
+Im Raylib-Beispiel ist world → ball → velocity → x ein geeignetes veränderbares Feld. Beim nächsten Fortsetzen verwendet das Programm den neuen Geschwindigkeitswert. Auch ein aufgeklappter Pointerwert und die Adresse eines Pointers können geändert werden, soweit der konkrete Adapter und Speicher das erlauben. Die Prozessänderung ersetzt keinen Quelltext und wird nicht als Projekteinstellung gespeichert.
+
+Grau mit **[nur lesen]**, **[nicht verfügbar]** oder **[nicht angehalten]** bedeutet: Der Adapter meldet dieses Feld ausdrücklich als readOnly, der Wert ist nicht verfügbar, das Programm ist nicht angehalten oder die nötige Schreibfähigkeit fehlt. Das Wort const in einem zusammengesetzten Typnamen genügt nicht; ein konstanter Pointer-Zieltyp macht nicht zwingend die Pointeradresse unveränderbar. Auch ein Quelltext-const kann im Debugger beschreibbaren Speicher besitzen.
+
+Nicht alle Adapter liefern die Änderbarkeit jedes Felds vorab. Bei einer erst beim Schreiben erkannten Ablehnung bleibt der alte Wert bestehen, und der tatsächliche Grund erscheint direkt an der betreffenden Zeile. Eine falsche Zahl oder ein unbekannter Ausdruck erzeugt kein dauerhaftes Schreibverbot. Bereits berechnete abhängige Variablen werden durch eine Speicheränderung nicht rückwirkend neu berechnet.
+
+Die Eingabe ist an Sitzung, Frame und Halt gebunden. Nach einem Wechsel wird eine noch offene Eingabe verworfen. GDB erhält für bool-Werte true/false intern 1/0. Nach Erfolg werden Variablen und Watches aktualisiert. Lange Zeilen brechen innerhalb der Debug-Fenster um; ein Pointer blendet keine randlose Zeile über den Nachbarfenstern ein.
+
+Die Kontrollfälle und wirklichen GDB-Bedienläufe stehen in tests/results/debug-variables.json. Die native Prozessverfolgung war in der Prüfumgebung gesperrt; die wirklichen Programme wurden über QEMU/TCP gesteuert. Ein Grafikfenster und andere Adapter wurden dafür nicht erneut gestartet.
