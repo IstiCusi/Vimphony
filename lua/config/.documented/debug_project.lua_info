@@ -1,0 +1,5 @@
+# debug_project.lua
+
+Begrenzter DAP-Schritt bis Projektcode.
+
+Verwendet den wirklichen angehaltenen Thread und seinen Stack. Prüft kanonische Projektgrenzen und Cache-Verzeichnisse; führt next oder stepOut aus. Haltepunkte, Fehler, Threadwechsel, manuelle Befehle, 32 Rückkehrschritte oder zehn Sekunden beenden die Folge. Alte Antworten dürfen keine neue Folge beeinflussen.

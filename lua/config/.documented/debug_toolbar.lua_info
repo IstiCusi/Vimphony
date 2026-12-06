@@ -1,0 +1,5 @@
+# debug_toolbar.lua
+
+Fähigkeitsabhängige Debug-Schaltflächen.
+
+Behält die Maus-Dispatch-Schnittstelle der gepinnten nvim-dap-ui bei. Nicht verfügbare Knöpfe erhalten eine graue Darstellung und einen wirkungslosen Callback. Stop und Trennen erscheinen aktiv in der Fehlerfarbe. Rückwärtsschritte benötigen supportsStepBack.

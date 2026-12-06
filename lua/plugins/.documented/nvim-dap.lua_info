@@ -9,3 +9,5 @@ Die manuelle Konfiguration fragt den Programmpfad ab. Mit Zigphony stammen Progr
 Einfache Unicode-Zeichen benötigen keine zusätzlichen Icon-Fonts. Die linke Seitenleiste belegt einen Anteil der Breite. Ein Quelltextschritt verwendet ein geeignetes vorhandenes Fenster; geschützte Inspectorpuffer bleiben stehen. Der bestehende GDB-Terminalhelfer bleibt eingerichtet.
 
 [Gemeinsame Bedienung](../../../doc/guides/DEBUG.md) · [Zentrale Tasten](../../keymaps.lua) · [Quelldatei](../nvim-dap.lua)
+
+Die REPL wird vor setup() als öffentliches Element `vimphony_repl` registriert und sowohl im unteren Layout als auch für die Toolbar verwendet. Der Provider in config/debug_repl.lua übernimmt die echte von dap.repl.open() gelieferte Buffer-ID. Dadurch führen ähnlich benannte alte Sitzungsbuffer nicht mehr zu -1; es werden keine installierten Plugin-Dateien verändert.

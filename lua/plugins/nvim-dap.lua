@@ -62,15 +62,16 @@ return {
     config = function()
       local dapui = require("dapui")
       local controls = require('config.debug_controls')
+      local repl_element = require('config.debug_repl').register(require('dap'), dapui)
       dapui.setup({
         select_window = controls.source_window,
         icons = { expanded = '▾', collapsed = '▸', current_frame = '▶' },
-        controls = { icons = { play = '▶', pause = 'Ⅱ', step_into = '↓', step_over = '↷',
+        controls = { element = repl_element, icons = { play = '▶', pause = 'Ⅱ', step_into = '↓', step_over = '↷',
           step_out = '↑', step_back = '↶', run_last = '↻', terminate = '■', disconnect = '×' } },
         layouts = {
           { elements = { { id = 'scopes', size = 0.35 }, { id = 'breakpoints', size = 0.15 },
               { id = 'stacks', size = 0.30 }, { id = 'watches', size = 0.20 } }, size = 0.20, position = 'left' },
-          { elements = { { id = 'repl', size = 0.60 }, { id = 'console', size = 0.40 } }, size = 0.25, position = 'bottom' },
+          { elements = { { id = repl_element, size = 0.60 }, { id = 'console', size = 0.40 } }, size = 0.25, position = 'bottom' },
         },
       })
       controls.setup_ui(dapui)

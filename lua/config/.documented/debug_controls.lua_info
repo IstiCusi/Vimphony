@@ -7,3 +7,7 @@ Die Datei gehört zur Vimphony-Konfiguration. Sie verbindet vorhandene DAP-Konfi
 Während einer Sitzung werden Debug-Tasten auch für neu betretene Puffer eingerichtet. Die GUI gehört zur vorhandenen Sitzung und deren Tab. Ein fehlendes Quellenfenster wird im Editorbereich neu angelegt, bevor die Debug-Panels zurückkehren.
 
 Die Sitzungsgruppe merkt sich vor dem ersten Debug-Quellensprung das aktive Codefenster mit Puffer und winsaveview(). Nach dem tatsächlichen Schließen der letzten Sitzung wird diese Ansicht wiederhergestellt. GUI-Absicht und Quellenrückkehr werden getrennt geprüft; ein neuer Start verhindert die verspätete Wiederherstellung einer alten Sitzung. Geschlossene Sitzungen liefern keine weiteren Quellenwechsel.
+
+`debug_workspace` speichert den normalen Fensterbaum und seine Größen. `workspace_size()` stellt diese Information einem Inspector zur Verfügung, damit zwei getrennte Rückstellaktionen einander nicht überschreiben. `debug_project` führt begrenzte echte DAP-Schritte bis zur nächsten Projektzeile aus. `debug_toolbar` zeigt verfügbare Aktionen in Themefarben und sperrt nicht verfügbare Knöpfe, einschließlich nicht unterstützter Rückwärtsschritte.
+
+Nach dem Schließen der DAP-Fenster synchronisiert User VimphonyDebugLayoutClosed die zugehörige Inspector-Ansicht, bevor Größen zurückgestellt werden. Die Aktion läuft im Tab der Sitzung und übernimmt keinen anderen aktiven Tab.

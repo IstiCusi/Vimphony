@@ -101,8 +101,8 @@
     },
     {
       "path": "README.md",
-      "size": 8742,
-      "sha256": "4980e2bbe8790b664df4a3a73a2bd63a976417a0c60c3b1785738cd0d6d17687"
+      "size": 9771,
+      "sha256": "c4b01250545a46092820d1d2b5cdb50aaae0ca3a90aaa2f7b4b98be5a6e971f4"
     },
     {
       "path": "SCRATCH.md",
@@ -126,8 +126,8 @@
     },
     {
       "path": "doc/documentation-inventory.json",
-      "size": 32801,
-      "sha256": "71fbcb13615b7d0fe24bfdc88c79ffe148f826af4b0b4b5ce9a64d4f3abf462a"
+      "size": 33212,
+      "sha256": "a4cbcf836e4492f986dd1ff4d6d7cb3ac9380da6da1fd5c097e17cfd1cc39efe"
     },
     {
       "path": "doc/guides/.documented/CLEANUP-AUDIT.md_info",
@@ -146,8 +146,8 @@
     },
     {
       "path": "doc/guides/.documented/DEBUG.md_info",
-      "size": 735,
-      "sha256": "1089e68b4f665bcde50210c92120e69572d33410bb1cf8a44df1f0a37344b9e9"
+      "size": 895,
+      "sha256": "85e03f6eb8571a08d9715714a0af46116ee54bad224f846c43ac81b9e5894c8b"
     },
     {
       "path": "doc/guides/.documented/GIT.md_info",
@@ -196,8 +196,8 @@
     },
     {
       "path": "doc/guides/DEBUG.md",
-      "size": 7007,
-      "sha256": "6f0da050967fac09c8246d69dc828a8d24b61d48cd12633df1075ab11ee394fe"
+      "size": 11505,
+      "sha256": "1dc6600d07374b6bb9e7b756f54066da1bd84946c50a87bcaef8d80913759d9a"
     },
     {
       "path": "doc/guides/GIT.md",
@@ -331,8 +331,8 @@
     },
     {
       "path": "lua/.documented/keymaps.lua_info",
-      "size": 4336,
-      "sha256": "f32fd48f9358fda5547a36205e2f6ed79d3141627f1f03c135fea6a98e10b28c"
+      "size": 4517,
+      "sha256": "36e6c2f135d319dde632e0b4e70a9eeff5c87a04388eff7db10c1a08798aac74"
     },
     {
       "path": "lua/.documented/rootmeta.lua_info",
@@ -361,8 +361,28 @@
     },
     {
       "path": "lua/config/.documented/debug_controls.lua_info",
-      "size": 1057,
-      "sha256": "6a391df79383e021504ed696a4c86a8ec03f056f136469012d3eb826aea5e960"
+      "size": 1757,
+      "sha256": "c3676eb6a7118c829a7753aa3f21356f91a1406819427cb79f486c216156d1bb"
+    },
+    {
+      "path": "lua/config/.documented/debug_project.lua_info",
+      "size": 380,
+      "sha256": "580adf2b6e7d2453ae2390e348f3229760fdd3cf1d0a9620d4f73ee38e87eeff"
+    },
+    {
+      "path": "lua/config/.documented/debug_repl.lua_info",
+      "size": 817,
+      "sha256": "eb3bc5eaaa280030e4e5d424e85336e777555155f82e90110226ca653ee82723"
+    },
+    {
+      "path": "lua/config/.documented/debug_toolbar.lua_info",
+      "size": 332,
+      "sha256": "6af08b035b5b4cda5e2bfa87f7c2bae6a763b7a4bbaaee13361ba0467aa924ba"
+    },
+    {
+      "path": "lua/config/.documented/debug_workspace.lua_info",
+      "size": 587,
+      "sha256": "5f6fb90553e54e42d4664c96cd0528f15d97ff4eb15d602e9d978e2980a072b2"
     },
     {
       "path": "lua/config/.documented/diagnostics.lua_info",
@@ -446,8 +466,28 @@
     },
     {
       "path": "lua/config/debug_controls.lua",
-      "size": 16400,
-      "sha256": "d73525df51aa1c5cc80f1e179de458a94a5728253c28b5b7c5048a46ee968ddc"
+      "size": 20986,
+      "sha256": "4485dd0f9a18df2ad04097d7ddf6347391743c7174754601d87e0fd792a29dab"
+    },
+    {
+      "path": "lua/config/debug_project.lua",
+      "size": 6821,
+      "sha256": "ef83c1ae83f1a8dc4a3b3e0bbb0ac3a4271294e412ec2a74fecd18ac3e48480b"
+    },
+    {
+      "path": "lua/config/debug_repl.lua",
+      "size": 2088,
+      "sha256": "44875ef44a59a2a1eef35ae7fef9ece622d058bcb9bf47503c9eaf21c839e10e"
+    },
+    {
+      "path": "lua/config/debug_toolbar.lua",
+      "size": 2139,
+      "sha256": "36cb0d325a00aab0c70b065688da89ab5389dc02b7b9546d172aa55c8742a31d"
+    },
+    {
+      "path": "lua/config/debug_workspace.lua",
+      "size": 2715,
+      "sha256": "c3002daf12569d6cedf4be83b2280129036fcabc46e154f681a02bfad337ff32"
     },
     {
       "path": "lua/config/diagnostics.lua",
@@ -516,8 +556,8 @@
     },
     {
       "path": "lua/keymaps.lua",
-      "size": 33665,
-      "sha256": "3843500d47973fe9a5d43dd030b55612edaaefd43c8d1ef56b525fef51f4fda6"
+      "size": 33757,
+      "sha256": "a92c54cd77e1a2dd797a816361f6b2a5d079af64ac3a2102a290d6bfe8d50e50"
     },
     {
       "path": "lua/modules/.documented/delete-comment.lua_info",
@@ -716,8 +756,8 @@
     },
     {
       "path": "lua/plugins/.documented/nvim-dap.lua_info",
-      "size": 1163,
-      "sha256": "5120e133ba3dcd81e8853a64430eaadc5f0f507548dce71a216cbe31cef9969e"
+      "size": 1540,
+      "sha256": "e151a020ee2f3da054fe82ff75425d061aa9dab743f5e88c199b3b9bcda14260"
     },
     {
       "path": "lua/plugins/.documented/nvim-tree.lua_info",
@@ -986,8 +1026,8 @@
     },
     {
       "path": "lua/plugins/nvim-dap.lua",
-      "size": 2826,
-      "sha256": "5298f76a38e6f5cbf1b642079ea233772cad08a804faca1c4a3d1bef4e7c1543"
+      "size": 2944,
+      "sha256": "03a6e84ffc818083266fe99e8f13fdae567ee04cc56c0776b2d2ae156e55f38b"
     },
     {
       "path": "lua/plugins/nvim-tree.lua",
@@ -1125,6 +1165,16 @@
       "sha256": "645d6b9e201c6a1934885a24fcda492cfcfc917b295fa3f95cb9fbe378455f07"
     },
     {
+      "path": "tests/.documented/debug_project.lua_info",
+      "size": 322,
+      "sha256": "a67973b3e32fac5d19bbdcd7f38c491093928f259288f10aa42529173d8d7a13"
+    },
+    {
+      "path": "tests/.documented/debug_repl.lua_info",
+      "size": 693,
+      "sha256": "25b915e48648f238e57420bf79e73eb1c10ad738f1f640eaf937a24ab84c5f81"
+    },
+    {
       "path": "tests/.documented/debug_return.lua_info",
       "size": 344,
       "sha256": "4fa9aed8859f2cf52d71429d8ffa20eb7afcf89da30a36252fb848ada32d5c8b"
@@ -1241,8 +1291,8 @@
     },
     {
       "path": "tests/README.md",
-      "size": 9711,
-      "sha256": "a2c1e0f6aeae4b2dace7df781f250bfc08c1b4d7b07f8ba87774c68d8c1edf4c"
+      "size": 11445,
+      "sha256": "2d5faaaa390c38db68003708c1781b852db64d2974366f9434cb466a2d73e3ad"
     },
     {
       "path": "tests/baseline/.documented/clective-settings.json_info",
@@ -1300,9 +1350,19 @@
       "sha256": "cf11fe83c8690ad4c2a7499a96e363cf5893e0dba0c52b9491cda1e89c3b014f"
     },
     {
+      "path": "tests/debug_project.lua",
+      "size": 14420,
+      "sha256": "de6aba7408f42680e38e549ebb871eddc72246c7989990eea3679d845d62fc41"
+    },
+    {
+      "path": "tests/debug_repl.lua",
+      "size": 4589,
+      "sha256": "61befe95f5b78422752283dafe7b8bac227724b06451d8a16550853cfbab14ac"
+    },
+    {
       "path": "tests/debug_return.lua",
-      "size": 8635,
-      "sha256": "0f199040d12c7f3129a5acc4d1f18aa0773b6a34c06c9f25a67fb1155ff0fd53"
+      "size": 8933,
+      "sha256": "617b60ddac5ebd4db00dcf5bf4e8f21f9610caeebe9c61432c322572b68145e8"
     },
     {
       "path": "tests/docpair_navigation.py",
@@ -1405,9 +1465,19 @@
       "sha256": "676fdff4dd9404dff34261543140bd53b7acdb907d72487080ea3b27fe813479"
     },
     {
+      "path": "tests/results/.documented/debug-repl.json_info",
+      "size": 554,
+      "sha256": "e097a9658a51e3533168f9d420e32a1673ba2aa0380c00dc0d411854e51e5ec7"
+    },
+    {
       "path": "tests/results/.documented/debug-return.json_info",
       "size": 281,
       "sha256": "6d8ce00dd8f4d2c16a758cfd29924223f9b17ebe61fc1812ffbd5d0791f36528"
+    },
+    {
+      "path": "tests/results/.documented/debug-workspace.json_info",
+      "size": 309,
+      "sha256": "0248fb3df68119c708279f62234129273d5dbc1e7b8611a116bc7bd6b6e36d7e"
     },
     {
       "path": "tests/results/.documented/docpair-navigation-0.11.4.json_info",
@@ -1580,9 +1650,19 @@
       "sha256": "3db723727be2530d8077055a30c900a0f93d4f768966f194b404a082759bf912"
     },
     {
+      "path": "tests/results/debug-repl.json",
+      "size": 16775,
+      "sha256": "a4de8eed642f70d27bc714fd8390758c6188c4d1a95e7b1230b95200969468aa"
+    },
+    {
       "path": "tests/results/debug-return.json",
       "size": 10231,
       "sha256": "312f7bcad3724e4ddb78859309434976616407b6037fa2e85602ff1c86b0142b"
+    },
+    {
+      "path": "tests/results/debug-workspace.json",
+      "size": 22429,
+      "sha256": "d0b8923751e9877b33c555786618ce716af140d46d70762685ce6f059a171f2f"
     },
     {
       "path": "tests/results/docpair-navigation-0.11.4.json",

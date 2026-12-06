@@ -146,4 +146,26 @@ its report distinguishes a deterministic CLI subprocess from a real zoxide datab
 nvim --headless -u NONE -i NONE -n -l tests/debug_return.lua
 ```
 
-Der Test nutzt echte Neovim-Fenster und kontrolliert ausschließlich die DAP-Transportereignisse. Er benötigt kein Zigphony und keinen Debug-Adapter. Der aktuelle Bericht unter `tests/results/debug-return.json` enthält außerdem die getrennte Bedienprüfung mit echtem GDB/MI an einem QEMU-Ziel sowie die Regressionen für die gemeinsame Debug-Bedienung. Ein nativer Grafikdebug-Lauf ist dadurch nicht ersetzt.
+Der Test nutzt echte Neovim-Fenster und kontrolliert ausschließlich die DAP-Transportereignisse. Er benötigt kein Zigphony und keinen Debug-Adapter. Der Bericht des vorherigen Quellansicht-Fixes unter `tests/results/debug-return.json` enthält außerdem die getrennte Bedienprüfung mit echtem GDB/MI an einem QEMU-Ziel sowie die Regressionen für die gemeinsame Debug-Bedienung. Ein nativer Grafikdebug-Lauf ist dadurch nicht ersetzt.
+
+## Fenstergrößen, Projekt-Schritt und Debug-Leiste
+
+```sh
+nvim --headless -u NONE -i NONE -n -l tests/debug_project.lua
+```
+
+Diese Prüfungen verwenden echte Fenster und kontrollierte DAP-Ereignisse:
+ungleiche Splitgrößen, zusätzliche Fenster, Hintergrund-Tabs, Projektgrenzen,
+symbolische Links, Rückkehr über mehrere Bibliotheksaufrufe, Haltepunkte,
+Fehler, Threadwechsel, Zeit- und Schrittgrenzen sowie Adapterfähigkeiten und
+Schaltflächenfarben. `tests/results/debug-workspace.json` trennt sie von den
+Bedienprüfungen mit echter Zig-Standardbibliothek, echter Raylib-6.2-Grafik unter
+Xvfb und GDB/MI über einen QEMU-TCP-Endpunkt. Die Grafikprüfung benutzt Software-
+OpenGL; eine bestimmte GPU oder alle verfügbaren Adapter sind damit nicht geprüft.
+
+
+### Eindeutige Debug-Konsole
+
+Der Fix für `Invalid buffer id: -1` verwendet die tatsächliche Konsolen-ID aus `dap.repl.open()` statt einer mehrdeutigen Namenssuche. Alte ähnlich benannte Buffer müssen dafür nicht gelöscht werden. Wiederholtes Ein-/Ausblenden, ein weiterer Debug-Start sowie eine gelöschte oder entladene Konsole behalten die sechs vorgesehenen DAP-Fenster. Die Bedienung, Quellenrückkehr, Fensterproportionen und fähigkeitsabhängigen Symbole bleiben erhalten.
+
+`tests/debug_repl.lua` prüft dies mit den wirklichen gepinnten DAP-Modulen. Der Bericht `tests/results/debug-repl.json` ergänzt echte GDB/MI-Bedienläufe: kleines Zig-Projekt, Raylib-Modell ohne Grafikfenster und Vimphony ohne Zigphony. Native Prozessverfolgung ist in der Prüfumgebung gesperrt; der echte Debugger steuert die Programme über QEMU/TCP. Ein Raylib-Grafikfenster und die anderen Adapter wurden für diesen Fix nicht erneut geprüft.

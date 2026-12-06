@@ -1,0 +1,740 @@
+{
+  "ok": true,
+  "date": "2026-12-05",
+  "neovim": "0.11.4",
+  "zig": "0.17.1",
+  "zigphony": "0.1.0-dev.6.7",
+  "raylib": "6.2",
+  "base_commit": "46d9953ae339a6c8c6b01b71a7ba92c3dd180182",
+  "native_ptrace": false,
+  "debug_transport": "GDB/MI over QEMU TCP",
+  "graphics": "Real Raylib 6.2 on Xvfb software OpenGL",
+  "runtime_unchanged_during_tests": true,
+  "scope": "Window sizes, capability-aware controls and bounded stepping to project source",
+  "limitations": [
+    "No native ptrace or specific GPU-driver acceptance",
+    "No new full-backend matrix; positive reverse capability is controlled in the unit fixture",
+    "Retained split trees are restored; added work panes are not removed"
+  ],
+  "checks": {
+    "project_unit": [
+      {
+        "name": "native split restoration restores an unequal source/inspector layout",
+        "passed": true
+      },
+      {
+        "name": "a newly opened workspace pane is preserved",
+        "passed": true
+      },
+      {
+        "name": "restoration works after returning to the original split tree",
+        "passed": true
+      },
+      {
+        "name": "restoring another tab keeps current tab and focus",
+        "passed": true
+      },
+      {
+        "name": "a compact inspector can recreate its pane without losing the saved size",
+        "passed": true
+      },
+      {
+        "name": "an unrelated replacement pane is never mistaken for the inspector",
+        "passed": true
+      },
+      {
+        "name": "project action in own code performs one forward step",
+        "passed": true
+      },
+      {
+        "name": "the next project line ends the operation",
+        "passed": true
+      },
+      {
+        "name": "the completion message names the reached source location",
+        "passed": true
+      },
+      {
+        "name": "two external callers unwind to a real project line",
+        "passed": true
+      },
+      {
+        "name": "a user breakpoint interrupts automatic project stepping",
+        "passed": true
+      },
+      {
+        "name": "an exception is never skipped",
+        "passed": true
+      },
+      {
+        "name": "no project caller leaves the program paused without running blindly",
+        "passed": true
+      },
+      {
+        "name": "Stop or a manual action cancels queued continuation",
+        "passed": true
+      },
+      {
+        "name": "repeated project-step commands never duplicate requests",
+        "passed": true
+      },
+      {
+        "name": "a late stack response cannot continue a closed session",
+        "passed": true
+      },
+      {
+        "name": "a selected second session is never stepped by an old callback",
+        "passed": true
+      },
+      {
+        "name": "the external unwind is bounded to 32 requests",
+        "passed": true
+      },
+      {
+        "name": "generated cache files are not project source",
+        "passed": true
+      },
+      {
+        "name": "a matching path prefix outside the project is excluded",
+        "passed": true
+      },
+      {
+        "name": "relative source paths resolve against the session working directory",
+        "passed": true
+      },
+      {
+        "name": "the time limit requests Pause for an outstanding external step",
+        "passed": true
+      },
+      {
+        "name": "an unrelated stack refresh cannot finish an outstanding step",
+        "passed": true
+      },
+      {
+        "name": "the real stopped event still completes after an unrelated refresh",
+        "passed": true
+      },
+      {
+        "name": "an adapter error cancels further automatic commands",
+        "passed": true
+      },
+      {
+        "name": "an old queued continuation cannot cancel a new operation in the same session",
+        "passed": true
+      },
+      {
+        "name": "a different stopped thread cancels the operation",
+        "passed": true
+      },
+      {
+        "name": "a symlink into an external library is excluded from project source",
+        "passed": true
+      },
+      {
+        "name": "file URI sources retain Unicode project-path identity",
+        "passed": true
+      },
+      {
+        "name": "Stop has an active red highlight while paused",
+        "passed": true
+      },
+      {
+        "name": "Disconnect has an active red highlight while paused",
+        "passed": true
+      },
+      {
+        "name": "unsupported reverse stepping is gray and has no action callback",
+        "passed": true
+      },
+      {
+        "name": "a capable adapter exposes an enabled reverse-step button",
+        "passed": true
+      },
+      {
+        "name": "the project-step button has its own symbol and visible label",
+        "passed": true
+      },
+      {
+        "name": "step buttons are gray while the program runs",
+        "passed": true
+      },
+      {
+        "name": "Stop remains active while the program runs",
+        "passed": true
+      },
+      {
+        "name": "the running program exposes Pause",
+        "passed": true
+      },
+      {
+        "name": "Stop is gray when no debug session exists",
+        "passed": true
+      },
+      {
+        "name": "disabled and active stop colors differ",
+        "passed": true
+      }
+    ],
+    "source_unit": [
+      {
+        "name": "the active code window is the return target when several sources are open",
+        "passed": true
+      },
+      {
+        "name": "a closed session still in the DAP registry cannot move the source",
+        "passed": true
+      },
+      {
+        "name": "debugger displays runtime source with GUI=false",
+        "passed": true
+      },
+      {
+        "name": "Stop restores original buffer with GUI=false",
+        "passed": true
+      },
+      {
+        "name": "Stop restores line column and viewport with GUI=false",
+        "passed": true
+      },
+      {
+        "name": "a source reply after session close cannot overwrite the restored editor with GUI=false",
+        "passed": true
+      },
+      {
+        "name": "debugger displays runtime source with GUI=true",
+        "passed": true
+      },
+      {
+        "name": "Stop restores original buffer with GUI=true",
+        "passed": true
+      },
+      {
+        "name": "Stop restores line column and viewport with GUI=true",
+        "passed": true
+      },
+      {
+        "name": "a source reply after session close cannot overwrite the restored editor with GUI=true",
+        "passed": true
+      },
+      {
+        "name": "changing GUI intent does not suppress source restoration",
+        "passed": true
+      },
+      {
+        "name": "an unsaved intervening buffer is not replaced",
+        "passed": true
+      },
+      {
+        "name": "unsaved text survives Stop",
+        "passed": true
+      },
+      {
+        "name": "a recreated debug source window restores the original file",
+        "passed": true
+      },
+      {
+        "name": "a protected inspector remains untouched",
+        "passed": true
+      },
+      {
+        "name": "a deliberately deleted source buffer is not recreated",
+        "passed": true
+      },
+      {
+        "name": "background source is restored in its original tab",
+        "passed": true
+      },
+      {
+        "name": "ending a background session does not steal the active tab",
+        "passed": true
+      },
+      {
+        "name": "ending one of two sessions does not restore too early",
+        "passed": true
+      },
+      {
+        "name": "the final session restores the group original",
+        "passed": true
+      },
+      {
+        "name": "queued old cleanup cannot overwrite a replacement session",
+        "passed": true
+      },
+      {
+        "name": "replacement session still restores the initial source",
+        "passed": true
+      }
+    ],
+    "ui": [
+      {
+        "name": "GDB adapter advertises no reverse stepping",
+        "passed": true
+      },
+      {
+        "name": "unsupported reverse-step button is gray and dispatches no action",
+        "passed": true
+      },
+      {
+        "name": "clicking disabled reverse-step keeps the same frame and session",
+        "passed": true
+      },
+      {
+        "name": "Space Gp unwinds actual standard-library calls to main.zig",
+        "passed": true
+      },
+      {
+        "name": "project action creates no breakpoints",
+        "passed": true
+      },
+      {
+        "name": "real square Stop button is drawn in the theme error red",
+        "passed": true
+      },
+      {
+        "name": "Stop restores exact pre-debug widths heights and positions",
+        "passed": true
+      },
+      {
+        "name": "Stop restores the original main.zig buffer",
+        "passed": true
+      },
+      {
+        "name": "project toolbar button reaches the same source as Space Gp",
+        "passed": true
+      },
+      {
+        "name": "Hide restores workspace sizes while retaining paused session",
+        "passed": true
+      },
+      {
+        "name": "repeated Show keeps exactly six DAP panels",
+        "passed": true
+      },
+      {
+        "name": "Space Gq restores the same original split sizes",
+        "passed": true
+      },
+      {
+        "name": "source breakpoint remains present before project stepping",
+        "passed": true
+      },
+      {
+        "name": "project stepping returns to source or respects the reached user breakpoint",
+        "passed": true
+      },
+      {
+        "name": "a numeric prefix does not install independent DAP repeat stepping",
+        "passed": true
+      },
+      {
+        "name": "project stepping preserves all user breakpoints",
+        "passed": true
+      },
+      {
+        "name": "the final run restores exact original split geometry",
+        "passed": true
+      },
+      {
+        "name": "UI workflow has no error notifications",
+        "passed": true
+      }
+    ],
+    "compact_ui": [
+      {
+        "name": "GDB adapter advertises no reverse stepping",
+        "passed": true
+      },
+      {
+        "name": "unsupported reverse-step button is gray and dispatches no action",
+        "passed": true
+      },
+      {
+        "name": "clicking disabled reverse-step keeps the same frame and session",
+        "passed": true
+      },
+      {
+        "name": "Space Gp unwinds actual standard-library calls to main.zig",
+        "passed": true
+      },
+      {
+        "name": "project action creates no breakpoints",
+        "passed": true
+      },
+      {
+        "name": "real square Stop button is drawn in the theme error red",
+        "passed": true
+      },
+      {
+        "name": "Stop restores exact pre-debug widths heights and positions",
+        "passed": true
+      },
+      {
+        "name": "Stop restores the original main.zig buffer",
+        "passed": true
+      },
+      {
+        "name": "project toolbar button reaches the same source as Space Gp",
+        "passed": true
+      },
+      {
+        "name": "Hide restores workspace sizes while retaining paused session",
+        "passed": true
+      },
+      {
+        "name": "repeated Show keeps exactly six DAP panels",
+        "passed": true
+      },
+      {
+        "name": "Space Gq restores the same original split sizes",
+        "passed": true
+      },
+      {
+        "name": "source breakpoint remains present before project stepping",
+        "passed": true
+      },
+      {
+        "name": "project stepping returns to source or respects the reached user breakpoint",
+        "passed": true
+      },
+      {
+        "name": "a numeric prefix does not install independent DAP repeat stepping",
+        "passed": true
+      },
+      {
+        "name": "project stepping preserves all user breakpoints",
+        "passed": true
+      },
+      {
+        "name": "the final run restores exact original split geometry",
+        "passed": true
+      },
+      {
+        "name": "UI workflow has no error notifications",
+        "passed": true
+      }
+    ],
+    "raylib_ui": [
+      {
+        "name": "Raylib example executes all 19 real named tests",
+        "passed": true
+      },
+      {
+        "name": "every named Raylib model test passes",
+        "passed": true
+      },
+      {
+        "name": "test result view visibly contains physics and argument test names",
+        "passed": true
+      },
+      {
+        "name": "D starts one verified Raylib debug session and stops in main",
+        "passed": true
+      },
+      {
+        "name": "real graphics startup reaches a source breakpoint in the model",
+        "passed": true
+      },
+      {
+        "name": "graphics debug target uses the live virtual X display",
+        "passed": true
+      },
+      {
+        "name": "Space Gi enters the separate physics module",
+        "passed": true
+      },
+      {
+        "name": "Space Go and Space GO act on the same graphics session",
+        "passed": true
+      },
+      {
+        "name": "adapter accepts a real Raylib C function breakpoint",
+        "passed": true
+      },
+      {
+        "name": "the stopped graphics stack includes the own renderer",
+        "passed": true
+      },
+      {
+        "name": "a function breakpoint stops inside the real Raylib C library",
+        "passed": true
+      },
+      {
+        "name": "project toolbar action returns from real Raylib C to project source",
+        "passed": true
+      },
+      {
+        "name": "Hide/Show retains a single graphics session and six panels",
+        "passed": true
+      },
+      {
+        "name": "graphics Stop restores main and its pre-debug split sizes",
+        "passed": true
+      },
+      {
+        "name": "graphics workflow has no error notifications",
+        "passed": true
+      }
+    ],
+    "plain": [
+      {
+        "name": "Plain Vimphony does not load Zigphony",
+        "passed": true
+      },
+      {
+        "name": "Space Gc starts the existing manual C configuration",
+        "passed": true
+      },
+      {
+        "name": "Space Gp steps own C source without loading Zigphony",
+        "passed": true
+      },
+      {
+        "name": "Space Go steps the same manual debug session",
+        "passed": true
+      },
+      {
+        "name": "Hide keeps manual session active",
+        "passed": true
+      },
+      {
+        "name": "Show creates six unique panels in plain Vimphony",
+        "passed": true
+      },
+      {
+        "name": "Stop in plain Vimphony closes panels without loading Zigphony",
+        "passed": true
+      },
+      {
+        "name": "No error notification in the manual workflow",
+        "passed": true
+      }
+    ],
+    "mixed": [
+      {
+        "name": "Space GG clears a scratch buffer without launching debugging",
+        "passed": true
+      },
+      {
+        "name": "D without breakpoints reaches the actual HotZig main source",
+        "passed": true
+      },
+      {
+        "name": "One debug session and exactly six DAP panels",
+        "passed": true
+      },
+      {
+        "name": "Space Go steps the same session while inspector keeps focus",
+        "passed": true
+      },
+      {
+        "name": "Repeated Hide closes panels and keeps the paused session",
+        "passed": true
+      },
+      {
+        "name": "Repeated Show creates no duplicate DAP panels",
+        "passed": true
+      },
+      {
+        "name": "Telescope file selection preserves the protected inspector",
+        "passed": true
+      },
+      {
+        "name": "File selection keeps one HotZig source window",
+        "passed": true
+      },
+      {
+        "name": "Showing debug GUI while file tree is open creates no duplicates",
+        "passed": true
+      },
+      {
+        "name": "Closing file tree leaves the debug session unchanged",
+        "passed": true
+      },
+      {
+        "name": "DocPair and file tree preserve a readable source area",
+        "passed": true
+      },
+      {
+        "name": "DocPair opens alongside debugging without a second session",
+        "passed": true
+      },
+      {
+        "name": "Next debug step restores source after closing its DocPair",
+        "passed": true
+      },
+      {
+        "name": "Which-key exposes debug shortcuts without changing session",
+        "passed": true
+      },
+      {
+        "name": "Breakpoint shortcut places a source breakpoint",
+        "passed": true
+      },
+      {
+        "name": "Space Gc resumes to the new source breakpoint",
+        "passed": true
+      },
+      {
+        "name": "Toolbar Step Into enters the real Rayforma module",
+        "passed": true
+      },
+      {
+        "name": "Space GO returns from module to caller",
+        "passed": true
+      },
+      {
+        "name": "Toolbar Step Over uses the same session as keyboard",
+        "passed": true
+      },
+      {
+        "name": "Rapid step requests never create another debug session",
+        "passed": true
+      },
+      {
+        "name": "Stop removes all debugger panels and releases the session",
+        "passed": true
+      },
+      {
+        "name": "Space Gc fresh start honors the existing breakpoint",
+        "passed": true
+      },
+      {
+        "name": "D and Space Gc do not launch concurrent sessions",
+        "passed": true
+      },
+      {
+        "name": "Breakpoint and source remain after session termination",
+        "passed": true
+      },
+      {
+        "name": "Cancelling missing arguments creates no failed build job",
+        "passed": true
+      },
+      {
+        "name": "Real HotZig job accepts a Unicode filename with spaces",
+        "passed": true
+      },
+      {
+        "name": "Build options precede -- and the output path is one argv entry",
+        "passed": true
+      },
+      {
+        "name": "Repeat preserves the original argv and cwd",
+        "passed": true
+      },
+      {
+        "name": "Inspector output is tied to selected job",
+        "passed": true
+      },
+      {
+        "name": "Normal build starts directly without program argument form",
+        "passed": true
+      },
+      {
+        "name": "Inspector layout remains within 95x32",
+        "passed": true
+      },
+      {
+        "name": "Inspector layout remains within 190x55",
+        "passed": true
+      },
+      {
+        "name": "No error notification during the completed mixed workflow",
+        "passed": true
+      }
+    ],
+    "workspace": [
+      {
+        "name": "Maximize keeps the paused debug session",
+        "passed": true
+      },
+      {
+        "name": "Unmaximize restores six distinct debugger panels",
+        "passed": true
+      },
+      {
+        "name": "Show GUI after unmaximize creates no duplicates",
+        "passed": true
+      },
+      {
+        "name": "Source stepping works after restoring layout",
+        "passed": true
+      },
+      {
+        "name": "Step from Oil preserves its directory buffer",
+        "passed": true
+      },
+      {
+        "name": "Opening another tab keeps the same debug session",
+        "passed": true
+      },
+      {
+        "name": "Repeated Show in another tab does not duplicate panels",
+        "passed": true
+      },
+      {
+        "name": "Closing auxiliary tab leaves original debugger usable",
+        "passed": true
+      },
+      {
+        "name": "Step after tab switches still targets original session",
+        "passed": true
+      },
+      {
+        "name": "Saving workspace does not terminate debugging",
+        "passed": true
+      },
+      {
+        "name": "Workspace restore never resurrects a debugger session",
+        "passed": true
+      },
+      {
+        "name": "Workspace restore does not leave stale debugger panels",
+        "passed": true
+      },
+      {
+        "name": "Fresh start after workspace restore has six unique panels",
+        "passed": true
+      },
+      {
+        "name": "No UI error notification in workspace workflow",
+        "passed": true
+      }
+    ]
+  },
+  "check_counts": {
+    "project_unit": 39,
+    "source_unit": 22,
+    "ui": 18,
+    "compact_ui": 18,
+    "raylib_ui": 15,
+    "plain": 8,
+    "mixed": 33,
+    "workspace": 14
+  },
+  "raylib_model_tests": 19,
+  "preserved_original_mapping_entries": 149,
+  "source_files": {
+    "vimphony/lua/config/debug_controls.lua": "4485dd0f9a18df2ad04097d7ddf6347391743c7174754601d87e0fd792a29dab",
+    "vimphony/lua/config/debug_workspace.lua": "c3002daf12569d6cedf4be83b2280129036fcabc46e154f681a02bfad337ff32",
+    "vimphony/lua/config/debug_project.lua": "ef83c1ae83f1a8dc4a3b3e0bbb0ac3a4271294e412ec2a74fecd18ac3e48480b",
+    "vimphony/lua/config/debug_toolbar.lua": "36cb0d325a00aab0c70b065688da89ab5389dc02b7b9546d172aa55c8742a31d",
+    "vimphony/lua/keymaps.lua": "a92c54cd77e1a2dd797a816361f6b2a5d079af64ac3a2102a290d6bfe8d50e50",
+    "zigphony/lua/zigphony/ui.lua": "2f2a65a2e378cd078716beafd685d5d2b7dd7e55dd9777315cb036b3e8b00c89",
+    "zigphony/lua/zigphony/status.lua": "792605840efa500afa963543c890a8dedc4a6d257fdc9b230e2a284035182d07",
+    "zigphony/VERSION": "0a956ff9ac2797804b6b8dcd14c8a8866e966d6cd8b269d1a90ed95ff9192bf1",
+    "zigphony/scripts/installer.py": "ca2371317a44623f22fa5cd036212f026fd487ab91f09c656ba49da5d8eb65d4",
+    "zigphony/scripts/update_debug_workspace.sh": "8cb6465309e30cbea242fb6d21c1482a6f8f1d09cdeac24830c93c494fc7dc2a",
+    "zigphony/examples/raylib-workbench/src/input.zig": "945843a48533abf30b04dc36cf0c2b7bf6e7036e97ef927fc5d3aeca9a62b288",
+    "zigphony/examples/raylib-workbench/src/main.zig": "967053a2d7836933540eac742c6e952694c99ff4ea76e4d562e09a22b9a34605",
+    "zigphony/examples/raylib-workbench/src/particles.zig": "826d7f3f826e7577fe8d54006a0fdab73ef7c3a6b1a127f35c87805b3d39e107",
+    "zigphony/examples/raylib-workbench/src/physics.zig": "529750655a76889840515189680c4017827315cd6f7231a48a3a5b9568550e94",
+    "zigphony/examples/raylib-workbench/src/raylib.zig": "81515793b369f79582e84ceead2cdd28196c0410eaf80c825008c8377946f890",
+    "zigphony/examples/raylib-workbench/src/render.zig": "fa5544bf3cc36b272231762ca6e96019f3f2a47807c34050ed9552b79b2b7ecd",
+    "zigphony/examples/raylib-workbench/src/settings.zig": "6664688610ab2be7b28bd7058caf06b9ae63795bfb49cf5b4578798a8105b2c7",
+    "zigphony/examples/raylib-workbench/src/tests.zig": "80ed1835804b4e80823dd7ada7ec640ddbeed0662501de54665346ba746c9f76",
+    "zigphony/examples/raylib-workbench/src/world.zig": "2d139d5058d2224122d7b65eaf384c1681b1ddbf2d7a3273375889cecdcb3ebc",
+    "zigphony/examples/raylib-workbench/build.zig": "fbff81a61b806bfd91d1cda30d29aea3543a48a4c38f6aced741090e0cb9b935",
+    "zigphony/examples/raylib-workbench/zigphony.json": "818263bf6594705fe565d7141b6518e00ffe9430cfa018c5ea2b4124b0b3d6d1"
+  }
+}

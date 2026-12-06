@@ -86,6 +86,7 @@ werden abhängig von den verwendeten Funktionen benötigt.
 | **Space hg** | LazyGit öffnen |
 | **Space Gb / Gc** | Breakpoint umschalten / starten, fortsetzen oder anhalten |
 | **Space Go / Gi / GO** | Debugger: Step over / into / out |
+| **Space Gp / ⇥ Projekt** | Bis zur nächsten eigenen Projektzeile weiterschreiten |
 | **Space Gq** | Debugging beenden oder Startvorbereitung abbrechen |
 | **Space Gu / GU** | Debug-Fenster zeigen / ausblenden; Sitzung bleibt aktiv |
 | **Space GG** | Puffer leeren, ohne die Zwischenablage zu verändern; `u` macht es rückgängig |
@@ -176,3 +177,10 @@ wann es für einen Vergleich benötigt wird.
 [Repository pflegen und den ersten Stand pushen →](doc/guides/GIT.md)
 
 Die gemeinsame [Debugger-Bedienung](doc/guides/DEBUG.md) gilt mit und ohne Zigphony.
+
+
+### Eindeutige Debug-Konsole
+
+Der Fix für `Invalid buffer id: -1` verwendet die tatsächliche Konsolen-ID aus `dap.repl.open()` statt einer mehrdeutigen Namenssuche. Alte ähnlich benannte Buffer müssen dafür nicht gelöscht werden. Wiederholtes Ein-/Ausblenden, ein weiterer Debug-Start sowie eine gelöschte oder entladene Konsole behalten die sechs vorgesehenen DAP-Fenster. Die Bedienung, Quellenrückkehr, Fensterproportionen und fähigkeitsabhängigen Symbole bleiben erhalten.
+
+`tests/debug_repl.lua` prüft dies mit den wirklichen gepinnten DAP-Modulen. Der Bericht `tests/results/debug-repl.json` ergänzt echte GDB/MI-Bedienläufe: kleines Zig-Projekt, Raylib-Modell ohne Grafikfenster und Vimphony ohne Zigphony. Native Prozessverfolgung ist in der Prüfumgebung gesperrt; der echte Debugger steuert die Programme über QEMU/TCP. Ein Raylib-Grafikfenster und die anderen Adapter wurden für diesen Fix nicht erneut geprüft.

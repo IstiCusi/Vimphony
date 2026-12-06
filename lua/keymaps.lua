@@ -329,6 +329,7 @@ M.debug = {
   key("<leader>Go", call("config.debug_controls", "step_over"), "Step over"),
   key("<leader>Gi", call("config.debug_controls", "step_into"), "Step into"),
   key("<leader>GO", call("config.debug_controls", "step_out"), "Step out"),
+  key("<leader>Gp", call("config.debug_controls", "project_step"), "Step to project code"),
   key("<leader>Gq", call("config.debug_controls", "stop"), "Stop debugging or preparation"),
   key("<leader>Gu", call("config.debug_controls", "open"), "Show debugger windows"),
   key("<leader>GU", call("config.debug_controls", "close"), "Hide debugger windows (keep debugging)"),

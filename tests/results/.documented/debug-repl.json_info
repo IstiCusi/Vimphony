@@ -1,0 +1,5 @@
+# debug-repl.json
+
+Prüfbericht zur eindeutigen integrierten Debug-Konsole. Er enthält die benannten Prüfungen mit den tatsächlich gepinnten DAP-Modulen sowie die zusätzlichen echten GDB/MI-Bedienläufe im kleinen Zig-Projekt, im mehrteiligen Raylib-Modell und in Vimphony/C ohne Zigphony.
+
+In der Prüfumgebung ist ptrace gesperrt. Die wirklichen Programme werden deshalb über QEMU/TCP gesteuert. Ein Grafikfenster und andere Adapter wurden für diesen Fix nicht erneut geprüft. Der Bericht unterscheidet die Prüfarten und benennt diese Grenzen.

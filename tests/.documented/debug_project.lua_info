@@ -1,0 +1,5 @@
+# debug_project.lua
+
+Gezielte Fenster-, Projekt-Schritt- und Toolbar-Prüfungen.
+
+Läuft ohne installierte Plugins in Neovim 0.11.4. Fenster und Größen sind echt; die DAP-Ereignisse und Fähigkeiten werden kontrolliert. Die Prüfungen sind von den tatsächlichen GDB-/Raylib-Bedienabläufen im Ergebnisbericht getrennt.

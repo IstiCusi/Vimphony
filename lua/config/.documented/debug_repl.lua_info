@@ -1,0 +1,7 @@
+# debug_repl.lua
+
+Verbindet die integrierte Debug-Konsole über die tatsächliche Buffer-ID mit nvim-dap-ui.
+
+Die gepinnte Oberfläche sucht ihre ursprüngliche REPL mit `bufnr("dap-repl")`. Nach wiederhergestellten Sitzungen können mehrere ähnlich benannte Buffer existieren; diese Suche liefert dann -1. Das registrierte Element `vimphony_repl` nutzt stattdessen den Rückgabewert der öffentlichen Funktion `dap.repl.open()`.
+
+Nur ein dabei neu erzeugtes Hilfsfenster wird geschlossen; seine vorherigen Split-Größen werden anschließend wiederhergestellt. Bereits geöffnete Konsolen, geschützte Zigphony-Fenster und fremde Buffer bleiben erhalten. Nach Löschen oder Entladen wird die Konsole vor dem nächsten Öffnen erneut bezogen. Die normalen dap.repl-Funktionen und Bedienkürzel bleiben unverändert.

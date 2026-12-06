@@ -1,0 +1,493 @@
+{
+  "ok": true,
+  "neovim": "0.11.4+gcec0ecabd8",
+  "locked_plugins": {
+    "nvim-dap": {
+      "repo": "mfussenegger/nvim-dap",
+      "branch": "master",
+      "commit": "cfa2d58f4537aca6ca83e2de1a0d9f1491121264"
+    },
+    "nvim-dap-ui": {
+      "repo": "rcarriga/nvim-dap-ui",
+      "branch": "master",
+      "commit": "cc9dd33aade7f20bae414d0cba163bc60d4d4b43"
+    },
+    "nvim-nio": {
+      "repo": "nvim-neotest/nvim-nio",
+      "branch": "master",
+      "commit": "edcc181a875301dd21840189aa2f2f9ad69fc172"
+    },
+    "gruber-darker.nvim": {
+      "repo": "blazkowolf/gruber-darker.nvim",
+      "branch": "main",
+      "commit": "35cb97959ef01f7193c94c404c13ddb3d4346654"
+    },
+    "vim-tmux-navigator": {
+      "repo": "christoomey/vim-tmux-navigator",
+      "branch": "master",
+      "commit": "fb217852efb294a50a10507fc8d53709696b6e23"
+    },
+    "which-key.nvim": {
+      "repo": "folke/which-key.nvim",
+      "branch": "main",
+      "commit": "3aab2147e74890957785941f0c1ad87d0a44c15a"
+    }
+  },
+  "plugin_lifecycle": {
+    "checks": [
+      "the legacy name lookup really is ambiguous",
+      "the configured REPL is the public Vimphony custom element",
+      "ambiguous old names still yield the actual valid REPL ID",
+      "all six debugger panels are unique",
+      "the source window retains its original buffer",
+      "a protected Inspector retains buffer and winfixbuf",
+      "old matching user buffers are retained unchanged",
+      "the pane uses the exact buffer returned by dap.repl.open",
+      "a manually opened REPL window is not closed by lookup",
+      "a renamed live REPL still resolves by ID",
+      "eight repeated Hide/Show cycles retain six unique panels",
+      "a wiped hidden REPL is recreated with a new valid ID",
+      "resolving a new hidden REPL preserves all original split dimensions",
+      "reopening after a wipe recreates exactly six panels",
+      "an unloaded hidden REPL is reloaded before use",
+      "reopening after unload retains six panels",
+      "no invalid-buffer callback error was recorded"
+    ],
+    "nvim": "0.11.4+gcec0ecabd8",
+    "ok": true
+  },
+  "live": {
+    "ui.json": {
+      "ok": true,
+      "checks": [
+        {
+          "name": "GDB adapter advertises no reverse stepping",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "unsupported reverse-step button is gray and dispatches no action",
+          "passed": true,
+          "detail": "  %#VimphonyDebugActionNC#%0@v:lua._dapui.play@▶%T%*  %#VimphonyDebugActionNC#%0@v:lua._dapui.step_into@↓%T%*  %#VimphonyDebugActionNC#%0@v:lua._dapui.step_over@↷%T%*  %#VimphonyDebugActionNC#%0@v:lua._dapui.step_out@↑%T%*  %#VimphonyDebugActionNC#%0@v:lua._dapui.project_step@⇥ Projekt%T%*  %#VimphonyDebugDisabledNC#%0@v:lua._dapui.unavailable@↶%T%*  %#VimphonyDebugActionNC#%0@v:lua._dapui.run_last@↻%T%*  %#VimphonyDebugStopNC#%0@v:lua._dapui.terminate@■%T%*  %#VimphonyDebugStopNC#%0@v:lua._dapui.disconnect@×%T%*"
+        },
+        {
+          "name": "clicking disabled reverse-step keeps the same frame and session",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Space Gp unwinds actual standard-library calls to main.zig",
+          "passed": true,
+          "detail": {
+            "line": 11,
+            "name": "main.main()",
+            "path": "/tmp/vimphony-workspace-ui-kgxpmvcy/Projekt Ä mit Leerzeichen/main.zig"
+          }
+        },
+        {
+          "name": "project action creates no breakpoints",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "real square Stop button is drawn in the theme error red",
+          "passed": true,
+          "detail": {
+            "bold": true,
+            "foreground": 16005185,
+            "background": 460813
+          }
+        },
+        {
+          "name": "Stop restores exact pre-debug widths heights and positions",
+          "passed": true,
+          "detail": {
+            "before": {
+              "zigphony:1003:list": {
+                "pos": [
+                  0,
+                  107
+                ],
+                "width": 53,
+                "height": 25
+              },
+              "1000": {
+                "pos": [
+                  0,
+                  0
+                ],
+                "width": 106,
+                "height": 46
+              },
+              "zigphony:1003:details": {
+                "pos": [
+                  26,
+                  107
+                ],
+                "width": 53,
+                "height": 20
+              }
+            },
+            "after": {
+              "zigphony:1003:details": {
+                "pos": [
+                  26,
+                  107
+                ],
+                "width": 53,
+                "height": 20
+              },
+              "1000": {
+                "pos": [
+                  0,
+                  0
+                ],
+                "width": 106,
+                "height": 46
+              },
+              "zigphony:1003:list": {
+                "pos": [
+                  0,
+                  107
+                ],
+                "width": 53,
+                "height": 25
+              }
+            }
+          }
+        },
+        {
+          "name": "Stop restores the original main.zig buffer",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "project toolbar button reaches the same source as Space Gp",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Hide restores workspace sizes while retaining paused session",
+          "passed": true,
+          "detail": {
+            "zigphony:1003:details": {
+              "pos": [
+                26,
+                107
+              ],
+              "width": 53,
+              "height": 20
+            },
+            "1000": {
+              "pos": [
+                0,
+                0
+              ],
+              "width": 106,
+              "height": 46
+            },
+            "zigphony:1003:list": {
+              "pos": [
+                0,
+                107
+              ],
+              "width": 53,
+              "height": 25
+            }
+          }
+        },
+        {
+          "name": "repeated Show keeps exactly six DAP panels",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Space Gq restores the same original split sizes",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "source breakpoint remains present before project stepping",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "project stepping returns to source or respects the reached user breakpoint",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "a numeric prefix does not install independent DAP repeat stepping",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "project stepping preserves all user breakpoints",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "the final run restores exact original split geometry",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "UI workflow has no error notifications",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "transport": "GDB/MI over QEMU TCP",
+      "native_ptrace": false
+    },
+    "repl-complex.json": {
+      "ok": true,
+      "checks": [
+        "the complex project actually executes nineteen named passing tests",
+        "real physics test output is attached to its own observed result",
+        "D from the protected Inspector stops the real target in main without breakpoints",
+        "the deliberately ambiguous REPL names still exist",
+        "there are exactly six distinct DAP panes despite old console buffers",
+        "Space Go steps the D-created session from the Inspector",
+        "the mouse next button steps the same session",
+        "D on an active session continues to a real breakpoint in another source file",
+        "Space Gi enters the physics module",
+        "Space GO returns to the model caller",
+        "repeated Hide/Show keeps one paused session and six unique panes",
+        "Stop restores the source and exact pre-debug split geometry",
+        "resolving and wiping the hidden console leaves the previous workspace sizes intact",
+        "a second D start after a wiped console reaches the existing breakpoint",
+        "Space Gq restores the original workspace after the second session",
+        "Space GG still creates an empty buffer rather than starting debugging",
+        "the workflow produces no callback errors or error notifications"
+      ],
+      "transport": "GDB/MI + QEMU TCP; real Raylib model in headless mode",
+      "native_ptrace": false,
+      "before": {
+        "zigphony:1003:details": {
+          "pos": [
+            29,
+            118
+          ],
+          "height": 23,
+          "width": 52
+        },
+        "1000": {
+          "pos": [
+            0,
+            0
+          ],
+          "height": 52,
+          "width": 117
+        },
+        "zigphony:1003:list": {
+          "pos": [
+            0,
+            118
+          ],
+          "height": 28,
+          "width": 52
+        }
+      },
+      "after_first": {
+        "zigphony:1003:list": {
+          "pos": [
+            0,
+            118
+          ],
+          "height": 28,
+          "width": 52
+        },
+        "zigphony:1003:details": {
+          "pos": [
+            29,
+            118
+          ],
+          "height": 23,
+          "width": 52
+        },
+        "1000": {
+          "pos": [
+            0,
+            0
+          ],
+          "height": 52,
+          "width": 117
+        }
+      },
+      "before_second": {
+        "zigphony:1003:list": {
+          "pos": [
+            0,
+            118
+          ],
+          "height": 28,
+          "width": 52
+        },
+        "zigphony:1003:details": {
+          "pos": [
+            29,
+            118
+          ],
+          "height": 23,
+          "width": 52
+        },
+        "1000": {
+          "pos": [
+            0,
+            0
+          ],
+          "height": 52,
+          "width": 117
+        }
+      },
+      "after_second": {
+        "1000": {
+          "pos": [
+            0,
+            0
+          ],
+          "height": 52,
+          "width": 117
+        },
+        "zigphony:1003:list": {
+          "pos": [
+            0,
+            118
+          ],
+          "height": 28,
+          "width": 52
+        },
+        "zigphony:1003:details": {
+          "pos": [
+            29,
+            118
+          ],
+          "height": 23,
+          "width": 52
+        }
+      }
+    },
+    "plain.json": {
+      "ok": true,
+      "checks": [
+        {
+          "name": "Plain Vimphony does not load Zigphony",
+          "passed": true
+        },
+        {
+          "name": "Space Gc starts the existing manual C configuration",
+          "passed": true
+        },
+        {
+          "name": "Space Gp steps own C source without loading Zigphony",
+          "passed": true
+        },
+        {
+          "name": "Space Go steps the same manual debug session",
+          "passed": true
+        },
+        {
+          "name": "Hide keeps manual session active",
+          "passed": true
+        },
+        {
+          "name": "Show creates six unique panels in plain Vimphony",
+          "passed": true
+        },
+        {
+          "name": "Stop in plain Vimphony closes panels without loading Zigphony",
+          "passed": true
+        },
+        {
+          "name": "No error notification in the manual workflow",
+          "passed": true
+        }
+      ]
+    }
+  },
+  "regression": {
+    "debug-return.json": {
+      "ok": true,
+      "checks": [
+        "the active code window is the return target when several sources are open",
+        "a closed session still in the DAP registry cannot move the source",
+        "debugger displays runtime source with GUI=false",
+        "Stop restores original buffer with GUI=false",
+        "Stop restores line column and viewport with GUI=false",
+        "a source reply after session close cannot overwrite the restored editor with GUI=false",
+        "debugger displays runtime source with GUI=true",
+        "Stop restores original buffer with GUI=true",
+        "Stop restores line column and viewport with GUI=true",
+        "a source reply after session close cannot overwrite the restored editor with GUI=true",
+        "changing GUI intent does not suppress source restoration",
+        "an unsaved intervening buffer is not replaced",
+        "unsaved text survives Stop",
+        "a recreated debug source window restores the original file",
+        "a protected inspector remains untouched",
+        "a deliberately deleted source buffer is not recreated",
+        "background source is restored in its original tab",
+        "ending a background session does not steal the active tab",
+        "ending one of two sessions does not restore too early",
+        "the final session restores the group original",
+        "queued old cleanup cannot overwrite a replacement session",
+        "replacement session still restores the initial source"
+      ],
+      "nvim": "0.11.4+gcec0ecabd8"
+    },
+    "debug-project.json": {
+      "ok": true,
+      "checks": [
+        "native split restoration restores an unequal source/inspector layout",
+        "a newly opened workspace pane is preserved",
+        "restoration works after returning to the original split tree",
+        "restoring another tab keeps current tab and focus",
+        "a compact inspector can recreate its pane without losing the saved size",
+        "an unrelated replacement pane is never mistaken for the inspector",
+        "project action in own code performs one forward step",
+        "the next project line ends the operation",
+        "the completion message names the reached source location",
+        "two external callers unwind to a real project line",
+        "a user breakpoint interrupts automatic project stepping",
+        "an exception is never skipped",
+        "no project caller leaves the program paused without running blindly",
+        "Stop or a manual action cancels queued continuation",
+        "repeated project-step commands never duplicate requests",
+        "a late stack response cannot continue a closed session",
+        "a selected second session is never stepped by an old callback",
+        "the external unwind is bounded to 32 requests",
+        "generated cache files are not project source",
+        "a matching path prefix outside the project is excluded",
+        "relative source paths resolve against the session working directory",
+        "the time limit requests Pause for an outstanding external step",
+        "an unrelated stack refresh cannot finish an outstanding step",
+        "the real stopped event still completes after an unrelated refresh",
+        "an adapter error cancels further automatic commands",
+        "an old queued continuation cannot cancel a new operation in the same session",
+        "a different stopped thread cancels the operation",
+        "a symlink into an external library is excluded from project source",
+        "file URI sources retain Unicode project-path identity",
+        "Stop has an active red highlight while paused",
+        "Disconnect has an active red highlight while paused",
+        "unsupported reverse stepping is gray and has no action callback",
+        "a capable adapter exposes an enabled reverse-step button",
+        "the project-step button has its own symbol and visible label",
+        "step buttons are gray while the program runs",
+        "Stop remains active while the program runs",
+        "the running program exposes Pause",
+        "Stop is gray when no debug session exists",
+        "disabled and active stop colors differ"
+      ],
+      "nvim": "0.11.4+gcec0ecabd8"
+    }
+  },
+  "runtime_sources": {
+    "lua/config/debug_repl.lua": "44875ef44a59a2a1eef35ae7fef9ece622d058bcb9bf47503c9eaf21c839e10e",
+    "lua/plugins/nvim-dap.lua": "03a6e84ffc818083266fe99e8f13fdae567ee04cc56c0776b2d2ae156e55f38b",
+    "lua/config/debug_controls.lua": "4485dd0f9a18df2ad04097d7ddf6347391743c7174754601d87e0fd792a29dab",
+    "lua/config/debug_workspace.lua": "c3002daf12569d6cedf4be83b2280129036fcabc46e154f681a02bfad337ff32",
+    "lua/config/debug_project.lua": "ef83c1ae83f1a8dc4a3b3e0bbb0ac3a4271294e412ec2a74fecd18ac3e48480b",
+    "lua/config/debug_toolbar.lua": "36cb0d325a00aab0c70b065688da89ab5389dc02b7b9546d172aa55c8742a31d"
+  },
+  "check_count": 121
+}

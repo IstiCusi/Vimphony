@@ -1,0 +1,7 @@
+# debug_workspace.lua
+
+Fensteraufteilung nach Debug-Ende.
+
+Speichert den normalen Fensterbaum mit Breiten und Höhen nach Fenster-ID. Die Wiederherstellung verändert keine Puffer und greift nur bei erhaltenem Fensterbaum; neu angelegte Arbeitsfenster bleiben bestehen. Eine ersetzte Quellfenster-ID kann gezielt zugeordnet werden.
+
+Ein Inspector darf eigene, vorübergehend geschlossene Teilfenster mit einer stabilen vimphony_workspace_key kennzeichnen. Nur eine eindeutige solche Kennung darf eine verlorene Fenster-ID ersetzen; Benutzerfenster ohne diese Kennung werden nie geraten.

@@ -58,3 +58,5 @@ Registriert globale Tasten und Ereignisse für wechselnde Kontexte. Plugin-Taste
 
 Sucht doppelte beziehungsweise mehrdeutige Präfixe in den persönlichen Modus- und Kontextdefinitionen. Das ersetzt keine Prüfung sämtlicher Drittanbieter-Defaults.
 
+
+Space Gp ergänzt die gemeinsame Debug-Steuerung um den begrenzten Schritt bis zum eigenen Projektcode. Space GG und die bestehenden Fenster- und Debug-Tasten behalten ihre Ziele.

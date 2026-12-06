@@ -7,3 +7,5 @@ Die Datei gehört zur Vimphony-Konfiguration. Sie verbindet vorhandene DAP-Konfi
 Ergänzt: Tab-Zuordnung, neue leere Puffer, DocPair, Maximizer, Dateibaum-Proportionen und gespeicherte Arbeitsflächen ohne alte Werkzeugfenster.
 
 Ergänzt: Rückkehr zur ursprünglichen Datei, Cursorposition und Bildausschnitt nach Stop oder Programmende; Ausblenden bleibt unabhängig, bearbeitete Puffer und aktive fremde Tabs werden respektiert.
+
+Die Ergänzung beschreibt Splitgrößen, jede Schaltfläche und deren Farben, Weiter bis Projektcode mit Grenzen sowie das Zusammenspiel mit Zigphony dev.6.7.

@@ -5,6 +5,9 @@ local finish_gui
 local tabs, session_tabs, ended = {}, {}, {}
 local inflight = {}
 local gutters = {}
+local workspace = require('config.debug_workspace')
+local project_steps
+local refresh_toolbar = function() end
 
 local function state(tab)
   tab = tab or vim.api.nvim_get_current_tabpage()
@@ -53,9 +56,17 @@ local function remember_source(tab)
   if value.origin then return end
   local window = source_context(tab)
   if not window then return end
+  value.layout = value.layout or workspace.capture(tab)
   value.origin = { window = window, buffer = vim.api.nvim_win_get_buf(window),
     view = vim.api.nvim_win_call(window, vim.fn.winsaveview) }
   value.source = window
+end
+
+local function layout_closed(tab)
+  if not vim.api.nvim_tabpage_is_valid(tab) then return end
+  vim.api.nvim_win_call(vim.api.nvim_tabpage_get_win(tab), function()
+    vim.api.nvim_exec_autocmds('User', { pattern = 'VimphonyDebugLayoutClosed', modeline = false, data = { tab = tab } })
+  end)
 end
 
 ---Serialize step/pause requests until the adapter has supplied the next frame.
@@ -75,7 +86,8 @@ function M.command(action)
   if action == 'step_over' then ok, error = pcall(dap[action], { granularity = 'line' })
   else ok, error = pcall(dap[action]) end
   if not ok then inflight[session.id] = nil; notify('Debug-Befehl fehlgeschlagen: ' .. tostring(error)); return false end
-  vim.defer_fn(function() if inflight[session.id] == request then inflight[session.id] = nil end end, 5000)
+  refresh_toolbar()
+  vim.defer_fn(function() if inflight[session.id] == request then inflight[session.id] = nil; refresh_toolbar() end end, 5000)
   return true
 end
 
@@ -85,6 +97,7 @@ function M.play()
   if pending then notify('Debug-Start läuft. Space Gq bricht die Vorbereitung ab.'); return false end
   local session = current_session()
   if session then
+    project_steps.cancel(session)
     if not session.initialized then notify('Der Debugger wird noch initialisiert.'); return false end
     return M.command(session.stopped_thread_id and 'continue' or 'pause')
   end
@@ -106,6 +119,7 @@ end
 ---Step only the existing stopped session. Step keys never launch a program.
 function M.step(action)
   local session = current_session()
+  if session then project_steps.cancel(session) end
   if preparing() then notify('Debug-Start läuft; noch kein Quelltextschritt möglich.'); return false end
   if not session then notify('Keine Debug-Sitzung. Space Gc startet den Debugger.'); return false end
   if not session.initialized then notify('Der Debugger wird noch initialisiert.'); return false end
@@ -115,6 +129,15 @@ end
 function M.step_over() return M.step('step_over') end
 function M.step_into() return M.step('step_into') end
 function M.step_out() return M.step('step_out') end
+function M.project_step()
+  local session = current_session()
+  if preparing() then notify('Debug-Start läuft; noch kein Projekt-Schritt möglich.'); return false end
+  if not session then notify('Keine Debug-Sitzung. Space Gc startet den Debugger.'); return false end
+  if not session.initialized then notify('Der Debugger wird noch initialisiert.'); return false end
+  if not session.stopped_thread_id then notify('Das Programm läuft. Space Gc hält es an.'); return false end
+  if inflight[session.id] then notify('Der letzte Debug-Befehl wird noch ausgeführt.'); return false end
+  return project_steps.start(session)
+end
 function M.step_back()
   local session = current_session()
   if session and not session.capabilities.supportsStepBack then
@@ -129,13 +152,16 @@ function M.stop()
   if pending and project.cancel(pending.root) then
     notify('Debug-Vorbereitung abgebrochen.'); refresh_keys(); return true
   end
-  if not current_session() then notify('Keine Debug-Sitzung aktiv.'); return false end
+  local session = current_session()
+  if not session then notify('Keine Debug-Sitzung aktiv.'); return false end
+  project_steps.cancel(session)
   dap.terminate()
   return true
 end
 function M.restart()
   if preparing() then notify('Debug-Start läuft. Space Gq bricht ihn ab.'); return false end
   local session, project = current_session(), bridge()
+  if session then project_steps.cancel(session) end
   if session and session.config.__zigphony and project then
     if type(project.restart) ~= 'function' then notify('Für den Neustart Zigphony aktualisieren; Space Gq beendet die Sitzung.'); return false end
     local value = state()
@@ -147,6 +173,13 @@ function M.restart()
     return accepted
   end
   if session then dap.restart() else dap.run_last() end
+  return true
+end
+function M.disconnect()
+  local session = current_session()
+  if not session then notify('Keine Debug-Sitzung aktiv.'); return false end
+  project_steps.cancel(session)
+  dap.disconnect()
   return true
 end
 
@@ -162,6 +195,7 @@ function M.open()
     vim.api.nvim_set_current_tabpage(owner)
   end
   local value = state(); value.intent = value.intent + 1; value.visible = true
+  value.layout = value.layout or workspace.capture(vim.api.nvim_get_current_tabpage())
   ui.open(); refresh_keys()
 end
 function M.close()
@@ -172,6 +206,10 @@ function M.close()
   local value = state(owner and vim.api.nvim_tabpage_is_valid(owner) and owner or nil)
   value.intent = value.intent + 1; value.visible = false
   ui.close(); refresh_keys()
+  local tab = owner and vim.api.nvim_tabpage_is_valid(owner) and owner or vim.api.nvim_get_current_tabpage()
+  layout_closed(tab)
+  workspace.restore(value.layout, tab)
+  if not value.origin then value.layout = nil end
 end
 
 local function suitable(window, buffer)
@@ -257,6 +295,7 @@ local function restore_source(value, tab)
   vim.api.nvim_win_call(target, function() vim.fn.winrestview(origin.view) end)
   value.source = target
   if return_focus then vim.api.nvim_set_current_win(target) end
+  return target
 end
 
 local function signs()
@@ -288,12 +327,30 @@ function M.available(buffer)
     dap.configurations[vim.bo[buffer].filetype] ~= nil
 end
 
+---Allow a project inspector to use the same pre-debug width snapshot.
+function M.workspace_size(window)
+  if not window or not vim.api.nvim_win_is_valid(window) then return end
+  local value = state(vim.api.nvim_win_get_tabpage(window))
+  local size = value.layout and value.layout.sizes[window]
+  return size and size.width, size and size.height
+end
+
 function M.setup(value)
   dap = value
+  project_steps = require('config.debug_project').new(dap, {
+    command = M.command, notify = notify, refresh = function() refresh_toolbar() end,
+    root = function(session)
+      local project = bridge()
+      local status = project and project.status()
+      if session.config.__zigphony and status and status.session_id == session.id then return status.root end
+    end,
+  })
   if dap.defaults.fallback.switchbuf == nil then dap.defaults.fallback.switchbuf = M.show_source end
   signs()
   local group = vim.api.nvim_create_augroup('VimphonyDebugControls', { clear = true })
-  vim.api.nvim_create_autocmd('ColorScheme', { group = group, callback = signs })
+  vim.api.nvim_create_autocmd('ColorScheme', { group = group, callback = function()
+    signs(); require('config.debug_toolbar').colors(); refresh_toolbar()
+  end })
   local function session_changed(_, session)
     if vim.in_fast_event() then
       vim.schedule(function() session_changed(nil, session) end)
@@ -305,6 +362,7 @@ function M.setup(value)
     end
     for id in pairs(session_tabs) do
       if not dap.sessions()[id] then
+        project_steps.cancel({ id = id })
         finish_gui({ id = id })
         session_tabs[id], ended[id], inflight[id] = nil, nil, nil
       end
@@ -316,6 +374,7 @@ function M.setup(value)
       end
     end
     refresh_keys()
+    refresh_toolbar()
   end
   dap.listeners.on_session.vimphony_controls = session_changed
   local function continued(session)
@@ -323,17 +382,31 @@ function M.setup(value)
     if request and request.action == 'continue' then
       inflight[session.id] = nil
     end
+    refresh_toolbar()
   end
   dap.listeners.after.event_continued.vimphony_controls = function(session) continued(session) end
   dap.listeners.after.continue.vimphony_controls = continued
-  dap.listeners.after.stackTrace.vimphony_controls = function(session)
+  dap.listeners.after.stackTrace.vimphony_controls = function(session, error)
     if session.stopped_thread_id then inflight[session.id] = nil end
+    if error then project_steps.failed(session, error) else project_steps.stack(session) end
+    refresh_toolbar()
+  end
+  dap.listeners.before.event_stopped = dap.listeners.before.event_stopped or {}
+  dap.listeners.before.event_stopped.vimphony_controls = function(session, body) project_steps.stopped(session, body) end
+  dap.listeners.after.event_capabilities = dap.listeners.after.event_capabilities or {}
+  dap.listeners.after.event_capabilities.vimphony_controls = function() refresh_toolbar() end
+  for _, request in ipairs({ 'next', 'stepOut' }) do
+    dap.listeners.after[request] = dap.listeners.after[request] or {}
+    dap.listeners.after[request].vimphony_project = function(session, error)
+      if error then inflight[session.id] = nil; project_steps.failed(session, error); refresh_toolbar() end
+    end
   end
 end
 
 finish_gui = function(session)
   local tab = session_tabs[session.id]
   if not tab then return end
+  project_steps.cancel(session)
   ended[session.id] = true
   local value = state(tab)
   local intent = value.intent
@@ -348,7 +421,20 @@ finish_gui = function(session)
     -- Restore only after the final session has really closed, never during an
     -- exit event while a new session or restart may still be taking over.
     for id in pairs(dap.sessions()) do if session_tabs[id] == tab then return end end
-    if value.origin == origin then restore_source(value, tab) end
+    if value.origin == origin then
+      layout_closed(tab)
+      local snapshot = value.layout
+      local target = restore_source(value, tab)
+      local replacements = origin and target and { [origin.window] = target } or nil
+      value.layout = nil
+      workspace.restore(snapshot, tab, replacements)
+      if target then vim.api.nvim_win_call(target, function() vim.fn.winrestview(origin.view) end) end
+      -- dap-ui and inspector resize callbacks are scheduled too. Apply once
+      -- more after that queue, unless a new session has acquired the workspace.
+      vim.schedule(function()
+        if value.origin == nil and value.layout == nil then workspace.restore(snapshot, tab, replacements) end
+      end)
+    end
     refresh_keys()
   end)
 end
@@ -371,7 +457,12 @@ function M.setup_ui(value)
     _G._dapui.step_over, _G._dapui.step_into, _G._dapui.step_out = M.step_over, M.step_into, M.step_out
     _G._dapui.step_back = M.step_back
     _G._dapui.run_last, _G._dapui.terminate = M.restart, M.stop
+    _G._dapui.project_step, _G._dapui.disconnect = M.project_step, M.disconnect
   end
+  refresh_toolbar = require('config.debug_toolbar').install(dap, {
+    project_active = project_steps.active, preparing = preparing,
+    inflight = function(session) return session and inflight[session.id] ~= nil end,
+  })
 end
 
 return M

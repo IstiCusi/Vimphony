@@ -11,6 +11,7 @@ stehen weiterhin in `lua/plugins/nvim-dap.lua`.
 | Nächste Zeile | Space Go | Führt die aktuelle Zeile aus und bleibt in derselben Funktion. |
 | In Funktion hinein | Space Gi | Folgt dem nächsten Funktionsaufruf. |
 | Aus Funktion heraus | Space GO | Läuft bis zum Aufrufer oder einem früher erreichten Haltepunkt. |
+| Weiter bis Projektcode | Space Gp oder ⇥ Projekt | Schreitet im Projekt einmal weiter oder kehrt aus Bibliotheksaufrufen zum eigenen Aufrufer zurück. |
 | Beenden | Space Gq oder Stop | Beendet die Sitzung; mit Zigphony auch deren Startvorbereitung. |
 | Fenster zeigen | Space Gu | Zeigt die vorhandene Debug-Ansicht; aus einem anderen Tab führt die Taste zum Tab dieser Sitzung. |
 | Fenster ausblenden | Space GU | Blendet die Debug-Fenster aus und lässt die Sitzung bestehen. |
@@ -24,6 +25,44 @@ Ein Schritt startet kein Programm. Solange ein Debug-Befehl noch bearbeitet wird
 werden weitere widersprechende Befehle mit einem kurzen Hinweis abgewiesen.
 Nicht unterstütztes Rückwärtsschreiten wird nicht an den Adapter gesendet.
 Space GG behält seine bisherige Funktion; es gehört nicht zu diesen Debug-Aktionen.
+
+## Schaltflächen und Farben
+
+Die Leiste enthält in dieser Reihenfolge: **▶ / Ⅱ** Start/Fortsetzen/Pause,
+**↓** Hineinschreiten, **↷** nächste Zeile, **↑** aus der Funktion heraus,
+**⇥ Projekt** weiter bis Projektcode, **↶** Rückwärtsschritt, **↻** Neustart,
+**■** Beenden und **×** Verbindung trennen. Das Trennen ist kein bloßes
+Ausblenden; dafür dient Space GU. Ob ein getrenntes Programm weiterläuft,
+hängt von Adapter und Startart ab.
+
+Bedienbare Stop- und Trennaktionen sind **rot**, andere aktive Aktionen in der
+Warnfarbe des Themes (bei Gruber gelb). **Grau bedeutet nicht verfügbar**;
+ein Klick führt dann keinen Befehl aus. Rückwärtsschritte werden nur angeboten,
+wenn die angehaltene Sitzung `supportsStepBack` meldet. Entscheidend ist die
+Fähigkeit des Debug-Adapters, nicht die Compiler-Version. Während das Programm
+läuft oder ein Schritt noch bearbeitet wird, sind die Schrittknöpfe grau.
+
+## Weiter bis zum eigenen Code
+
+**⇥ Projekt / Space Gp** verwendet den wirklichen Stack des angehaltenen Threads.
+Im Projekt führt es einen normalen Schritt über die aktuelle Zeile aus. In einer
+Bibliothek kehrt es so lange aus Funktionen zurück, bis wieder eine eigene
+Quellzeile erreicht ist. Ein neuer Haltepunkt, ein Fehler oder ein Threadwechsel
+unterbricht die Folge. Stop beendet sie; eine manuelle Aktion ersetzt sie.
+Benutzer-Haltepunkte werden dabei weder gelöscht noch vorübergehend ersetzt.
+
+Bei Zigphony gilt dessen Projektordner. Sonst wird der Projektordner anhand von
+`build.zig`, `.git`, `CMakeLists.txt`, `Cargo.toml` oder `pyproject.toml` ermittelt;
+ohne Marker gilt das konfigurierte `cwd`. Cache- und Installationsdateien aus
+`.zig-cache` und `zig-out` zählen nicht als eigener Code. Relative Quellpfade
+werden gegen das Arbeitsverzeichnis der Sitzung aufgelöst, symbolische Links
+gegen ihre tatsächlichen Ziele geprüft.
+
+Ohne eigenen Aufrufer im Stack bleibt das Programm angehalten. Die Aktion läuft
+nicht blind durch den Programmstart oder das Programmende. Sie ist auf 32
+Rückkehrschritte und zehn Sekunden begrenzt; ein noch laufender Schritt erhält
+danach eine Pause-Anforderung. Das ist ein echter Ausführungsschritt, kein
+Wechsel auf einen älteren Stackeintrag.
 
 ## Fenster und Quellen
 
@@ -52,6 +91,19 @@ die wiederhergestellte Ansicht nicht erneut ersetzen.
 nicht zurück. Wird danach gestoppt, folgt die Rückkehr auch bei verborgener GUI.
 Bei mehreren Sitzungen wird erst nach der letzten Sitzung zurückgestellt.
 
+Vimphony merkt sich auch den ursprünglichen Baum der normalen Fenster mit ihren
+Breiten und Höhen. Nach dem Schließen der Debug-Panels werden diese Größen
+wiederhergestellt. Beim Ausblenden der GUI werden die Größen ebenfalls
+zurückgestellt; die aktuell angehaltene Quellstelle bleibt sichtbar. Schwebende
+Werkzeugleisten werden nicht als zusätzliche Quellfenster behandelt. Auch ein
+vom Inspector für die kompakte Ansicht neu angelegtes Detailfenster erhält
+seine zuvor eingestellte Größe zurück.
+
+Das Wiederherstellen verändert keine Pufferinhalte. Bewusst neu angelegte oder
+geschlossene Arbeitsfenster werden nicht entfernt oder rekonstruiert; wenn der
+ursprüngliche Fensterbaum nicht mehr besteht, wird keine alte Aufteilung
+erzwungen. Eine Größenänderung des Terminals kann die erreichbaren Maße begrenzen.
+
 Ein inzwischen geänderter fremder Puffer wird nicht ersetzt. Ein absichtlich
 gelöschter Ausgangspuffer wird nicht neu erzeugt. Endet die Sitzung im Hintergrund,
 bleibt der aktuell benutzte Tab aktiv. Diese Regeln gehören zu Vimphony und
@@ -71,6 +123,11 @@ Programm und Adapter und baut aus dem aktuellen gespeicherten Quellstand neu.
 Projekt-/Profilwechsel und ungespeicherte Dateien verhindern einen überraschenden
 Neustart. Ausblenden während der Vorbereitung wird auch nach der Initialisierung
 respektiert. Das Ende der letzten Sitzung schließt deren Debug-Fenster.
+
+Der Größenfix arbeitet mit Zigphony **0.1.0-dev.6.7** zusammen. Der Inspector
+übernimmt beim Debuggen die von Vimphony gespeicherte Breite und überschreibt
+beim Ende nicht mehr die gemeinsame Fensterwiederherstellung. Daher gehören zu
+diesem Fix der reine Vimphony-Patch und die aktualisierte Zigphony-Version.
 
 ## Ohne Zigphony
 
@@ -105,3 +162,10 @@ Debug-Tasten stehen während einer Sitzung auch in neu angelegten, noch leeren P
 Space mm maximiert das aktuelle Fenster; dieselbe Taste stellt die Ansicht auch dann wieder her, wenn ein Plugin zwischenzeitlich Größen angepasst hat. Beim Schließen des Dateibaums werden die vorherigen Proportionen wiederhergestellt, solange keine weiteren Fenster angelegt oder geschlossen wurden.
 
 Gespeicherte Arbeitsflächen enthalten die Dateien und Tabs. Leere Werkzeugfenster werden neu von ihrem Plugin aufgebaut; eine alte Debug-Sitzung wird nicht wiederhergestellt. Die bisherige Option zum Speichern unbenannter Leerfenster ist dafür entfernt.
+
+
+### Eindeutige Debug-Konsole
+
+Der Fix für `Invalid buffer id: -1` verwendet die tatsächliche Konsolen-ID aus `dap.repl.open()` statt einer mehrdeutigen Namenssuche. Alte ähnlich benannte Buffer müssen dafür nicht gelöscht werden. Wiederholtes Ein-/Ausblenden, ein weiterer Debug-Start sowie eine gelöschte oder entladene Konsole behalten die sechs vorgesehenen DAP-Fenster. Die Bedienung, Quellenrückkehr, Fensterproportionen und fähigkeitsabhängigen Symbole bleiben erhalten.
+
+`tests/debug_repl.lua` prüft dies mit den wirklichen gepinnten DAP-Modulen. Der Bericht `tests/results/debug-repl.json` ergänzt echte GDB/MI-Bedienläufe: kleines Zig-Projekt, Raylib-Modell ohne Grafikfenster und Vimphony ohne Zigphony. Native Prozessverfolgung ist in der Prüfumgebung gesperrt; der echte Debugger steuert die Programme über QEMU/TCP. Ein Raylib-Grafikfenster und die anderen Adapter wurden für diesen Fix nicht erneut geprüft.

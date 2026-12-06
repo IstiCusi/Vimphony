@@ -1,0 +1,7 @@
+# debug_repl.lua
+
+Prüft die wirklichen gepinnten Module nvim-dap, nvim-dap-ui und nvim-nio in Neovim 0.11.4. Zwei alte ähnlich benannte REPL-Buffer erzeugen absichtlich die mehrdeutige Suche.
+
+Die Prüfungen kontrollieren die tatsächliche Konsolen-ID, sechs eindeutige Debug-Fenster, einen geschützten Inspector, erhaltene Benutzerbuffer, acht Öffnen-/Schließen-Zyklen, eine manuell geöffnete Konsole sowie das Löschen, Entladen und Umbenennen der Konsole. Der Begleittest in Zigphony startet wirkliche GDB/MI-Sitzungen und steuert Tasten und Maus.
+
+Aufruf mit VIMPHONY_TEST_ROOT, VIMPHONY_TEST_PLUGINS (Unterverzeichnisse nvim-dap, nvim-dap-ui und nvim-nio) und VIMPHONY_TEST_REPORT.

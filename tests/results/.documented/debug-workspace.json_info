@@ -1,0 +1,5 @@
+# debug-workspace.json
+
+Ergebnisse der Fenster- und Projekt-Schritt-Runde.
+
+Enthält die tatsächlichen Prüfnamen, Versionen, Testtransport und Quellprüfsummen. Trennt kontrollierte Lebenszyklen von echten Neovim-/GDB-/Raylib-Läufen. Keine Behauptung einer erneuten nativen Vier-Backend- oder GPU-Abnahme.

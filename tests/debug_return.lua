@@ -1,6 +1,11 @@
 -- Source-view lifecycle regression using real Neovim windows. Only DAP event
 -- transport is controlled here; the companion UI test uses real GDB/QEMU.
 local root = vim.env.VIMPHONY_TEST_ROOT or vim.fn.getcwd()
+vim.opt.rtp:prepend(root)
+-- The window-lifecycle fixture does not load an installed UI plugin.
+package.preload['dapui.controls'] = function() return { refresh_control_panel = function() end } end
+package.preload['dapui.config'] = function() return { controls = { icons = {} } } end
+_G._dapui = {}
 local report = { ok = false, checks = {}, nvim = tostring(vim.version()) }
 local function check(name, value) assert(value, name); report.checks[#report.checks + 1] = name end
 local ok, failure = xpcall(function()
