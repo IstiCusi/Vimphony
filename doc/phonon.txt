@@ -116,6 +116,15 @@ selected compile flags. A .h header's language is resolved by Clective.
 
 EDITING                                                  *phonon-editing*
 
+Termux with a hardware keyboard:
+  Insert mode: the backtick key leaves Insert mode. Shift with this key types
+  ~ on a US layout. On the : command line, backtick cancels the command.
+  Ctrl-V then backtick types a literal backtick in Insert mode and after :.
+  The / and ? search prompts accept backtick directly.
+  Install the Termux:API Android add-on from the same source as Termux and
+  run "pkg install termux-api". Restart Vimphony. Use y or yy to copy to the
+  Android clipboard and p to paste from it.
+
   <Space>ss / sl  Surround motion / current line
   <Space>sc / sd  Change / delete surrounding pair
   <Space>sv      Surround visual selection

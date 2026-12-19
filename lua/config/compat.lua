@@ -7,6 +7,16 @@ function M.supported()
   return vim.fn.has("nvim-" .. M.minimum_version) == 1
 end
 
+function M.is_termux()
+  if vim.fn.has("termux") == 1 then
+    return true
+  end
+  -- Neovim 0.11 has no Termux feature flag. Check the local Termux install
+  -- as well as PREFIX, which can also be forwarded to a remote shell.
+  local prefix = "/data/data/com.termux/files/usr"
+  return vim.env.PREFIX == prefix and vim.fn.executable(prefix .. "/bin/pkg") == 1
+end
+
 function M.check_version()
   if not M.supported() then
     error(string.format(

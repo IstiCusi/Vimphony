@@ -52,7 +52,7 @@ Aktualisiert Debug-Tasten entsprechend Dateityp, laufender Sitzung oder Zigphony
 
 ### `M.setup`
 
-Registriert globale Tasten und Ereignisse für wechselnde Kontexte. Plugin-Tastentabellen, die Lazy besitzt, werden nicht nochmals global installiert.
+Registriert globale Tasten und Ereignisse für wechselnde Kontexte. Unter Termux wechselt die Backtick-Taste vom Einfüge- in den Normalmodus. In der Befehlszeile nach : verwirft dieselbe Taste die Eingabe. Für ein wörtliches Backtick in diesen beiden Modi zuerst Strg+V drücken. In der Suche mit / oder ? lässt sich das Zeichen direkt eingeben. Plugin-Tastentabellen, die Lazy besitzt, werden nicht nochmals global installiert.
 
 ### `M.audit`
 

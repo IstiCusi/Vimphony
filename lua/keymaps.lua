@@ -616,6 +616,23 @@ function M.setup()
   M.apply(M.navigation)
   M.apply(M.diagnostics)
   local group = vim.api.nvim_create_augroup("PhononKeys", { clear = true })
+  if require("config.compat").is_termux() then
+    vim.keymap.set("c", "`", function()
+      -- A mapped <Esc> can execute an Ex command. Ctrl-C discards it.
+      return vim.fn.getcmdtype() == ":" and "<C-c>" or "`"
+    end, { expr = true, nowait = true, desc = "Termux: cancel Ex command" })
+    local function bind_escape(buf)
+      if vim.api.nvim_buf_is_valid(buf) and vim.api.nvim_buf_is_loaded(buf) then
+        vim.keymap.set("i", "`", "<Esc>", { buffer = buf, nowait = true, desc = "Termux-Esc" })
+      end
+    end
+    bind_escape(vim.api.nvim_get_current_buf())
+    -- Insert-mode plugins may install a buffer-local mapping on first use.
+    vim.api.nvim_create_autocmd({ "BufEnter", "InsertEnter" }, {
+      group = group,
+      callback = vim.schedule_wrap(function(event) bind_escape(event.buf) end),
+    })
+  end
   vim.api.nvim_create_autocmd("BufEnter", {
     group = group,
     callback = function(event) M.refresh_debug(event.buf) end,

@@ -12,6 +12,10 @@ cmp_documentation() ist nur ab Neovim 0.12 aktiv und passt die Dokumentationsdar
 
 ## Einzelne Funktionen
 
+### `M.is_termux`
+
+Erkennt Termux über Neovims Plattformmerkmal. Ältere Versionen benötigen das passende PREFIX und den lokalen Termux-Paketmanager. Diese Prüfung steuert die Tablet-Taste und die Android-Zwischenablage.
+
 ### `M.supported`
 
 Prüft die Mindestversion und gibt einen Wahrheitswert zurück. Eine Fehlermeldung erzeugt erst check_version.

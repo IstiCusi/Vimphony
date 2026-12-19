@@ -24,8 +24,28 @@ if python ~= "" then
 end
 
 ---  ----------------------------- Clipboard ----------------------------------
-opt.clipboard:append("unnamedplus")
-vim.g.clipboard = "osc52"
+if require("config.compat").is_termux() then
+  if vim.fn.executable("termux-clipboard-set") == 1 and vim.fn.executable("termux-clipboard-get") == 1 then
+    local copy = { "termux-clipboard-set" }
+    local paste = { "termux-clipboard-get" }
+    vim.g.clipboard = {
+      name = "Android",
+      copy = { ["+"] = copy, ["*"] = copy },
+      paste = { ["+"] = paste, ["*"] = paste },
+      cache_enabled = 0,
+    }
+    opt.clipboard:append("unnamedplus")
+  else
+    opt.clipboard:remove({ "unnamed", "unnamedplus" })
+    vim.schedule(function()
+      vim.notify("Android clipboard: install Termux:API and run pkg install termux-api, then restart Vimphony.",
+        vim.log.levels.WARN)
+    end)
+  end
+else
+  vim.g.clipboard = "osc52"
+  opt.clipboard:append("unnamedplus")
+end
 opt.backspace = "indent,eol,start"
 ---  ---------------------- Line Numbers and Display --------------------------
 opt.relativenumber = true
