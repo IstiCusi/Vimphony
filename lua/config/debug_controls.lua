@@ -415,7 +415,14 @@ finish_gui = function(session)
     if not vim.api.nvim_tabpage_is_valid(tab) then tabs[tab] = nil; return end
     for id in pairs(dap.sessions()) do if session_tabs[id] == tab and not ended[id] then return end end
     if value.intent == intent then
-      if ui and vim.api.nvim_get_current_tabpage() == tab then ui.close() end
+      -- dap-ui stores actual window handles, so it can close the owning tab
+      -- without selecting it. A background exit must not leave orphan panes.
+      -- Do not close a different, still live session's shared GUI.
+      local other_live = false
+      for id in pairs(dap.sessions()) do
+        if session_tabs[id] ~= tab and not ended[id] then other_live = true end
+      end
+      if ui and not other_live then ui.close() end
       value.visible = nil
     end
     -- Restore only after the final session has really closed, never during an

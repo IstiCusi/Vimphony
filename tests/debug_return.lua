@@ -57,7 +57,8 @@ local ok, failure = xpcall(function()
       return true
     end
     return { main = main, window = window, tab = tab, view = view, controls = controls, dap = dap,
-      start = start, close = close, library = library, same_view = same_view }
+      start = start, close = close, library = library, same_view = same_view,
+      closes = function() return closes end }
   end
   do
     local f = fixture(true)
@@ -117,6 +118,22 @@ local ok, failure = xpcall(function()
     vim.cmd('tabnew'); local other = vim.api.nvim_get_current_tabpage(); f.close(s)
     check('background source is restored in its original tab', vim.api.nvim_win_get_buf(f.window) == f.main and f.same_view())
     check('ending a background session does not steal the active tab', vim.api.nvim_get_current_tabpage() == other)
+    check('background termination closes the old debug GUI', f.closes() > 0)
+  end
+  do
+    local f = fixture(true); local a = f.start()
+    vim.cmd('tabnew'); vim.bo.filetype = 'zig'; local other = vim.api.nvim_get_current_tabpage()
+    local b = f.start(); f.close(a)
+    check('old background cleanup retains another live session GUI', f.closes() == 0)
+    check('old cleanup retains the newer session active tab', vim.api.nvim_get_current_tabpage() == other)
+    f.close(b)
+  end
+  do
+    local f = fixture(true); local a = f.start()
+    vim.cmd('tabnew'); vim.bo.filetype = 'zig'; local b = f.start()
+    vim.api.nvim_set_current_tabpage(f.tab); f.close(a)
+    check('cleanup in the old owner tab also retains a foreign live GUI', f.closes() == 0)
+    f.close(b)
   end
   do
     local f = fixture(true); local a = f.start(); local b = f.start(); local runtime = f.library(); f.controls.show_source(runtime, 100, 1)

@@ -109,6 +109,12 @@ gelöschter Ausgangspuffer wird nicht neu erzeugt. Endet die Sitzung im Hintergr
 bleibt der aktuell benutzte Tab aktiv. Diese Regeln gehören zu Vimphony und
 benötigen kein Zigphony-Plugin.
 
+Auch die Debug-Panels im ursprünglichen Tab werden beim Hintergrundende
+geschlossen. Eine inzwischen in einem anderen Tab gestartete Sitzung behält
+ihre Oberfläche. Mit Zigphony 0.2.2 bleibt beim Aus- und Einklappen des Inspectors
+die Höhe von Quelltext und Debug-Konsole erhalten; der Inspector öffnet sich
+neben dem Code oberhalb der Konsole.
+
 ## Mit Zigphony
 
 D gilt nur im Zigphony-Inspector; im Quelltext bleibt D der normale Vim-Befehl.

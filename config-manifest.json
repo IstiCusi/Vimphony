@@ -196,8 +196,8 @@
     },
     {
       "path": "doc/guides/DEBUG.md",
-      "size": 13884,
-      "sha256": "7d2f96e79ed6d79900e280efd4c5fa819ae9b5e37496094584a24191b30e6ddb"
+      "size": 14235,
+      "sha256": "04a9af8b9a388b3f83ddb3c6af33403c9bd1efd88eb5aa173ab8b32ee8e82005"
     },
     {
       "path": "doc/guides/GIT.md",
@@ -361,8 +361,8 @@
     },
     {
       "path": "lua/config/.documented/debug_controls.lua_info",
-      "size": 1757,
-      "sha256": "c3676eb6a7118c829a7753aa3f21356f91a1406819427cb79f486c216156d1bb"
+      "size": 1911,
+      "sha256": "a8c771d61322d1c25daa6c6d409c8cd76ef95d85c952002c53155a96a572aa46"
     },
     {
       "path": "lua/config/.documented/debug_project.lua_info",
@@ -471,8 +471,8 @@
     },
     {
       "path": "lua/config/debug_controls.lua",
-      "size": 20986,
-      "sha256": "4485dd0f9a18df2ad04097d7ddf6347391743c7174754601d87e0fd792a29dab"
+      "size": 21344,
+      "sha256": "ff6b196db24092d8dda025056b6f455e0068bedb652a67d50fe182d1cef76f73"
     },
     {
       "path": "lua/config/debug_project.lua",
@@ -1186,8 +1186,8 @@
     },
     {
       "path": "tests/.documented/debug_return.lua_info",
-      "size": 344,
-      "sha256": "4fa9aed8859f2cf52d71429d8ffa20eb7afcf89da30a36252fb848ada32d5c8b"
+      "size": 501,
+      "sha256": "29e4e0126c09ce1a5f3c5ebc918af5a0010d6410d728322a7f05735e616edf43"
     },
     {
       "path": "tests/.documented/debug_variables.lua_info",
@@ -1376,8 +1376,8 @@
     },
     {
       "path": "tests/debug_return.lua",
-      "size": 8933,
-      "sha256": "617b60ddac5ebd4db00dcf5bf4e8f21f9610caeebe9c61432c322572b68145e8"
+      "size": 9746,
+      "sha256": "1056b58bc94c670f73f5e1a0bd2ebd02ffe72f3cf7d4657ff90355c4008708a0"
     },
     {
       "path": "tests/debug_variables.lua",

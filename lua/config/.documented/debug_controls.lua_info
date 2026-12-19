@@ -11,3 +11,6 @@ Die Sitzungsgruppe merkt sich vor dem ersten Debug-Quellensprung das aktive Code
 `debug_workspace` speichert den normalen Fensterbaum und seine Größen. `workspace_size()` stellt diese Information einem Inspector zur Verfügung, damit zwei getrennte Rückstellaktionen einander nicht überschreiben. `debug_project` führt begrenzte echte DAP-Schritte bis zur nächsten Projektzeile aus. `debug_toolbar` zeigt verfügbare Aktionen in Themefarben und sperrt nicht verfügbare Knöpfe, einschließlich nicht unterstützter Rückwärtsschritte.
 
 Nach dem Schließen der DAP-Fenster synchronisiert User VimphonyDebugLayoutClosed die zugehörige Inspector-Ansicht, bevor Größen zurückgestellt werden. Die Aktion läuft im Tab der Sitzung und übernimmt keinen anderen aktiven Tab.
+
+Auch beim Sitzungsende in einem Hintergrund-Tab werden die gespeicherten
+GUI-Fenster geschlossen. Eine andere noch aktive Sitzung wird dabei geschützt.
